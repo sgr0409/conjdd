@@ -21,19 +21,60 @@ These are three different minimization targets over the same search space, and n
 
 Reuse OKF-Bench's own definitions where they apply:
 - Corpus $Z$, consumer set $J$, per-consumer acceptance $A_j$, exact transport $X_{c,k,j}$, decision preservation — all already formalized in the OKF-Bench paper (Eqs. 9–12). This new paper should cite that formalization rather than redefine it, and extend it with a **minimization operator**.
-- Given a document $d$ and a target predicate $\phi(d)$ (one of the three shapes above, or a general boolean combination), find $d' \sqsubseteq d$ (a "smaller" document under some order — see open question below) such that $\phi(d')$ still holds and no proper sub-reduction of $d'$ also satisfies $\phi$ (1-minimality, in ddmin's sense).
-- The open, unresolved design question: what does "$\sqsubseteq$" (smaller) mean for a structured YAML+Markdown document? Classic ddmin operates on a flat sequence (chars, lines, tokens) and removes contiguous chunks. Removing arbitrary lines from YAML frontmatter usually produces invalid YAML, not a smaller *valid* variant — so the reduction operators need to be **structure-aware** (e.g., operating over the parsed YAML tree: drop an optional key, shorten a string value, change wrap width, flip quote style) rather than naive line deletion. This is the first real design decision and probably the crux of the algorithm.
+- Given a document $d$ and a target predicate $\phi(d)$ (one of the three shapes above, or a general boolean combination), find $d' \sqsubseteq d$ (a "smaller" document under some order — see below) such that $\phi(d')$ still holds and no proper sub-reduction of $d'$ also satisfies $\phi$ (1-minimality, in ddmin's sense).
+- What does "$\sqsubseteq$" (smaller) mean for a structured YAML+Markdown document? Classic ddmin operates on a flat sequence (chars, lines, tokens) and removes contiguous chunks. Removing arbitrary lines from YAML frontmatter usually produces invalid YAML, not a smaller *valid* variant — so the reduction operators need to be **structure-aware** (e.g., operating over the parsed YAML tree: drop an optional key, shorten a string value, change wrap width, flip quote style) rather than naive line deletion.
+
+**Resolved (2026-09-21), from two worked traces against the real validator source and real KEV data — see Section 3a:** $\phi$ must be defined over the *rendered* frontmatter's line structure (a sequence of `(indent, looks-like-a-key, looks-like-an-item)` per physical line), not over the document's abstract tree or its requested serialization style. Requested style and actually-rendered style diverge (PyYAML silently downgrades `literal` to `double_quoted` when source content has trailing whitespace — confirmed on a real KEV record, not hypothesized), and the two real trigger mechanisms found are the same tree-level defect surfacing through different rendered line structures. This settles the representation question: $\sqsubseteq$ needs a **two-level model** — a structured tree (mapping/sequence/scalar nodes, each carrying a value and a style annotation) plus a rendering function to text, with reduction operators acting on the tree but $\phi$ always evaluated on the rendered output.
+
+### 3a. Two worked traces (2026-09-21)
+
+Done against the actual `okf-conformance` validator logic (`yamlDefect` in `okf-validate.mjs`, ported line-for-line to Python and checked against the known hand-found reproducer before trusting it on new cases) and real CISA KEV records, not hypothetical examples. Full session transcript has the exact commands; this records the findings.
+
+**Root defect, confirmed from source:** the checker tracks "inside a `\|`/`>` block scalar" explicitly (`blockScalarIndent`) but has no equivalent state for "inside an open single- or double-quoted multi-line scalar." A continuation line matching `word: rest` gets misread as a new mapping key, which raises `lastStructIndent` to that continuation's own indent — so the *next* same-indent continuation then fails the "must be more indented than the last key" fallback check. Confirmed empirically: a colon *not* followed by whitespace or end-of-line never triggers this (`"a\nb:c\nd"` is safe; `"a\nb: c\nd"` and `"a\nb:\nd"` both trigger) — matches the validator's own key regex exactly.
+
+**Trace A — single-quoted, `CVE-2008-4128`, `single_quoted_width_80`.** Starting point: 42 frontmatter lines, 27 fields, confirmed triggering (defect isolated to the `notes` field, an "; BOD 26-04: ..." continuation).
+- `drop-optional-field`, applied greedily (keep only `notes`, drop the other 26 fields including the `x_cisa_kev` wrapper): **42 lines → 4 lines**, still triggers.
+- `reflow-scalar` (direct newline placement, not width-driven auto-wrap) + `shrink-scalar-content`, searched down by hand to a floor:
+  ```yaml
+  n: '
+
+    b:
+
+    '
+  ```
+  **15 characters, 5 lines.** Smaller and structurally different from the hand-found reproducer (~140 chars, 6 lines) — confirms Section 5's evaluation outcome (b) is real, not just plausible.
+- **A trap, found by running it, not predicted:** shrinking the trailing content to fully empty (value `"a\nb: \nc"`, i.e. a trailing space landing immediately before a newline) does not fail gracefully — PyYAML's emitter silently switches from multi-line folded single-quoted rendering to a **single physical line, backslash-escaped double-quoted string** (`"a\nb: \nc"` on one line). A single physical line has zero continuation lines, so the bug becomes structurally unreachable. This is not a boundary effect on $\phi$; it's a discontinuous jump in which *rendering path* the emitter takes, outside the minimizer's direct control. Confirms the risk flagged before tracing: `shrink-scalar-content` and the renderer's own style decisions are not independent.
+
+**Trace B — double-quoted, from `CVE-2023-4911`'s real trigger (found by sweeping all 398 envelope documents under `literal_width_80` with the ported checker: exactly 4 failures, matching OKF-Bench's own reported count).** Root cause of *why* a `literal`-style request produced a double-quoted rendering: the real `notes` field in CISA's data has trailing whitespace, and PyYAML's block-scalar analysis refuses literal style for that (confirmed by testing the exact source string against a minimal literal-style dumper in isolation).
+- The same false-key-then-continuation shape triggers under double-quoted style too — confirms $\phi$ really is style-agnostic at the mechanism level.
+- But minimizing it hits a wall single-quoted didn't: double-quoted style does **not** fold an embedded `\n` into a real line break (it escapes it inline on one physical line instead — `"\nb:\n"` stayed one line and did not trigger). Physical breaks only appear via width-driven word-wrap, so reaching the trigger shape requires enough real word content to exceed `width=80` before *and* after the false key. Binary search over filler length found a floor of **173 characters, 3 lines** — roughly 11x larger than the single-quoted floor for the logically identical trigger.
+
+### 3b. What the traces settle, and what they open up
+
+Settled: the tree+renderer representation for $\sqsubseteq$ (3, above); that $\phi$ is style-agnostic at the mechanism level; that the operator set from Section 4 (as revised below) is expressive enough to reach a smaller-than-hand-found minimum on a real example.
+
+Opened, not yet resolved: **minimal size is not a property of $(d, \phi)$ alone — it's entangled with which serialization style the search is minimizing within**, because styles have different "folding economies" (15 chars single-quoted vs. 173 chars double-quoted for the same logical trigger, on real data). Consequences for Section 4:
+- `flip-quote-style` is not a peer of the other operators. Applying it *before* content-shrinking can open a dramatically smaller achievable floor than shrinking first and flipping later — search *order*, not just the operator set, materially affects the result.
+- Unresolved: should 1-minimality be defined globally (try every style, report the global smallest), or per-style (styles aren't reachable from each other by monotonic shrinking, only by a lateral jump, so maybe they shouldn't be compared as if they were))? This needs a decision before Section 4's algorithm sketch can be made precise, and it's a legitimate methodological question worth stating explicitly in the eventual paper, not just an implementation detail to paper over.
 
 ## 4. Candidate algorithm sketch
 
-Not committing to this yet, but the shape that seems right:
-1. Parse the input into a structured representation (YAML tree over frontmatter, not raw text).
-2. Define a set of structure-aware reduction operators, each independently value-preserving in OKF-Bench's sense (e.g., "reduce wrap width," "drop optional key," "simplify a list to a single element," "flip quote style") — this set is itself worth enumerating carefully, since it defines the whole search space.
-3. Run a ddmin-style partition-and-test search over *sequences of operator applications* rather than over raw byte ranges, querying the oracle set $J$ after each candidate reduction.
-4. Terminate at 1-minimality with respect to the operator set (no single remaining operator application preserves $\phi$).
-5. Report the minimal document plus the *sequence of oracle results* that got there — this trace is itself useful output (it's effectively an automatically-derived explanation, not just a minimized example).
+Revised operator set, grounded in Section 3a rather than speculated:
 
-Complexity and termination need a real argument once the operator set is fixed — ddmin's own worst-case bound is well known, but the structure-aware operator set changes the analysis.
+1. `drop-optional-field(key)` — remove a non-required mapping key. Confirmed to do most of the work in Trace A (42 → 4 lines alone).
+2. `simplify-list-to-one(node)` — as originally sketched, not yet exercised on a real example.
+3. `shrink-scalar-content(node, target)` — must be trigger-aware, not naive truncation: the bug depends on *which characters* land at a continuation boundary, and (per the Trace A trap) shrinking into certain content shapes can silently flip the emitter to a different, non-triggering rendering path. Needs an explicit guard against that phase change, not just a length target.
+4. `reflow-scalar(node, breakpoints)` — generalizes "reduce wrap width" to placing a break at a *specific* position rather than only searching uniform widths (7 discrete widths in OKF-Bench's own envelope sweep). Behaves very differently by style: near-free for single-quoted (embeds a real `\n` directly), requires enough real content to force width-driven word-wrap for double-quoted (no equivalent cheap move).
+5. `flip-quote-style(node, style)` — as planned, but now known to be the highest-leverage, order-sensitive operator (Section 3b), not an equal peer of 1–4.
+6. `strip-trailing-whitespace(node)` — needed if the algorithm should control whether a `literal` request actually renders as literal, or silently downgrades (Trace B's root cause).
+
+Search shape (unchanged from the original sketch, still not committed):
+1. Parse the input into the tree representation (3, above), not raw text.
+2. Run a ddmin-style partition-and-test search over *sequences of operator applications*, querying the oracle set $J$ after each candidate reduction, evaluating $\phi$ on the *rendered* output.
+3. Terminate at 1-minimality with respect to the operator set (no single remaining operator application preserves $\phi$) — modulo the per-style-vs-global question in 3b, which changes what "terminate" means.
+4. Report the minimal document plus the *sequence of oracle results* that got there.
+
+Complexity and termination still need a real argument once 3b is resolved — ddmin's own worst-case bound is well known, but a style-flip operator that can discontinuously change the reachable minimum doesn't fit that analysis cleanly and needs its own treatment.
 
 ## 5. Evaluation plan
 
@@ -62,4 +103,6 @@ This is a testing-methodology contribution, not an evaluation-methodology one �
 
 ## 9. Immediate next step, when this is picked back up
 
-Work out Section 3's open question first (what "$\sqsubseteq$" means for a structured document, and the reduction operator set) with a handful of concrete worked examples — including the KEV wrapped-scalar bug and at least one other real trigger from the KEV corpus — before writing any algorithm code. If the operator set can't be made to work cleanly on 2–3 real examples by hand, that's a sign the formalization needs to change before implementation starts.
+~~Work out Section 3's open question first... with a handful of concrete worked examples — including the KEV wrapped-scalar bug and at least one other real trigger from the KEV corpus...~~ **Done (2026-09-21) — see Section 3a.** The operator set held together on both real examples; the representation question ($\sqsubseteq$ over a tree+renderer model) is resolved. It did not reveal the idea doesn't hold together, but it did reveal a real, unresolved methodological question (3b) that the original plan didn't anticipate.
+
+Actual next step now: resolve 3b (per-style vs. global 1-minimality) before writing the search loop, since it changes what the algorithm's termination condition even means. Candidate way to make progress: trace a *third* real example — ideally one where `flip-quote-style` alone (no content shrinking) is what makes the difference between triggering and not — to see whether a global-smallest search is tractable by hand or whether the per-style framing is forced by some case neither trace above surfaced. Only after that should implementation start, per Section 8's original scope boundary.
