@@ -35,3 +35,45 @@ Not vendored into this repository. Clone each pinned commit locally under
 running any oracle queries. `okf-bench` already has working local checkouts
 at these same commits — point at those instead of re-cloning if working on
 the same machine.
+
+## Section 5 generalization target: JSON Schema
+
+A second, independent format and consumer set (`docs/research-plan.md`
+Section 5), so this project's evidence isn't "the OKF-Bench bug,
+packaged differently." Four genuinely independent implementations, not
+vendored (installed via pip/gem, pinned by version rather than commit,
+same convention `okf-gem`'s version pin already uses above):
+
+- **Python `jsonschema`** — the canonical pure-Python implementation.
+  `pip install jsonschema==4.26.0` (not implicated in the bug this
+  project uses; any recent version should do, pinned here only for
+  reproducibility).
+- **Python `fastjsonschema`** — compiles the schema to Python source
+  ahead of time; a different codebase from `jsonschema` despite the
+  shared language, and the buggy target this project's real trigger
+  uses (`js_oracles.PythonFastJsonschemaOracle`). **`pip install
+  fastjsonschema==2.21.2` — load-bearing, not incidental.** Confirmed
+  from source that the bug (`const` compared via Python's native `!=`,
+  so `0 != False` is `False`) was fixed in 2.22.2 (a new
+  `_enum_value_matches` helper replaces the raw `!=`); a bare
+  `pip install fastjsonschema` today no longer reproduces this.
+- **Rust `jsonschema-rs`** — a completely independent codebase, via its
+  Python bindings. `pip install jsonschema-rs==0.34.0`.
+- **Ruby `json_schemer`** — `gem install json_schemer -v 2.2.1` (needs
+  Ruby >= 2.7; the system Ruby here is 2.6.10, so this and its
+  dependencies were installed with `--user-install` rather than as a
+  system gem). Shelled out per call, same convention as `okf-gem`
+  above.
+
+## Public test corpus (Section 5 generalization target)
+
+- Official JSON Schema Test Suite:
+  `https://github.com/json-schema-org/JSON-Schema-Test-Suite`, pinned at
+  `5b0ee1613e45fcc2bddac00e07c19cd49b00d8a8`. Cloned to
+  `data/upstream/json-schema-test-suite/` (git-ignored, same convention
+  as above). Used to search for the real cross-validator disagreement
+  (`benchmarks/json_schema_sweep.py`), not as the trigger itself — the
+  trigger this project actually minimizes is a larger, more realistic
+  composite document (`tests/test_js_minimize.py`), built once the
+  sweep identified the mechanism, the same relationship the KEV corpus
+  has to Trace A's hand-found reproducer.
