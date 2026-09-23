@@ -68,12 +68,13 @@ def _seed_reflow(value: str, width: int) -> str:
 
 
 class MinimizeResult:
-    def __init__(self, tree, oracle_calls: int):
+    def __init__(self, tree, oracle_calls: int, render_fn=None):
         self.tree = tree
         self.oracle_calls = oracle_calls
+        self._render_fn = render_fn or render_frontmatter
 
     def rendered(self, style: str, width: int) -> str:
-        return render_frontmatter(self.tree, style, width)
+        return self._render_fn(self.tree, style, width)
 
 
 class BudgetExceeded(RuntimeError):
@@ -98,10 +99,11 @@ def minimize(
     verbose: bool = False,
     max_oracle_calls: int = 20_000,
     shrink_strategy: Callable[[str, Callable[[str], bool]], str] | None = None,
+    render_fn: Callable[[dict, str, int], str] | None = None,
 ) -> MinimizeResult:
     """1-minimize tree under a fixed (style, width) profile such that
-    oracle.triggers(render_frontmatter(tree, style, width)) stays True
-    throughout, per Question 1 in docs/research-plan.md Section 3b.
+    oracle.triggers(render_fn(tree, style, width)) stays True throughout,
+    per Question 1 in docs/research-plan.md Section 3b.
 
     max_oracle_calls is a defensive cap, not a tuned budget: a genuine
     non-terminating oscillation should raise BudgetExceeded loudly rather
@@ -114,8 +116,19 @@ def minimize(
     ddmin.naive_1_minimize and get a genuinely apples-to-apples
     comparison -- identical field-dropping, hoisting, list-simplifying,
     whitespace-stripping, and reflow-seeding, differing only in the one
-    piece being measured."""
+    piece being measured.
+
+    render_fn is pluggable too (default: render.render_frontmatter),
+    added for the Section 5 TOML generalization target
+    (toml_render.render_toml): this entire search loop -- not just the
+    generic operators and ddmin core JSON Schema's generalization
+    already reused -- turns out to need nothing format-specific beyond
+    "a function from (tree, style, width) to text," so it's exposed as a
+    parameter rather than duplicated into a second search-loop module
+    the way js_minimize.py had to be (that domain has two correlated
+    trees, schema and instance, not one; this one doesn't)."""
     shrink_strategy = shrink_strategy or _default_shrink
+    render_fn = render_fn or render_frontmatter
     calls = 0
 
     def triggers(candidate_tree) -> bool:
@@ -128,7 +141,7 @@ def minimize(
         # actually intended (exact transport, Section 2 shape 2) -- not
         # just check accept/reject on the text alone. Existing oracles
         # accept and ignore it.
-        return oracle.triggers(render_frontmatter(candidate_tree, style, width), tree=candidate_tree)
+        return oracle.triggers(render_fn(candidate_tree, style, width), tree=candidate_tree)
 
     assert triggers(tree), "starting tree must already trigger phi"
 
@@ -204,7 +217,7 @@ def minimize(
                 if verbose:
                     print(f"shrink_scalar{path}: {len(value)} -> {len(minimized_value)} chars")
 
-    return MinimizeResult(tree, calls)
+    return MinimizeResult(tree, calls, render_fn=render_fn)
 
 
 def _set_at(tree, path, value):

@@ -264,4 +264,30 @@ code and `RealNodeConformanceOracle` itself. Every real number this
 project reports now rests on a directly-confirmed-correct port, not an
 assumed one.
 
+**A third generalization target closes the "N=2" gap too.** Added
+specifically to answer the "how do you know this isn't cherry-picked"
+objection two targets invites — TOML, with three genuinely independent
+implementations (Python `tomllib`, Ruby `tomlrb`, Node.js `smol-toml`; a
+fourth, the outdated PyPI `toml` package, swept for transparency and
+excluded, since it predates TOML 1.0 and disagrees on nearly everything
+for one uninteresting reason, not a real bug). Sweeping the official
+`toml-test` suite (777 real cases) found a real, source-verified
+disagreement: `smol-toml` wrongly rejects a valid int64-range integer
+that `tomllib` and `tomlrb` both correctly accept, traced to
+`Number.isSafeInteger` in its own source — JavaScript's native number
+type can't exactly represent integers beyond ±(2⁵³−1), a real,
+principled design choice, and the test suite's own comment on this
+exact case independently confirms it's a known hazard, not invented.
+
+Unlike JSON Schema, this target needed **no new search loop**: TOML has
+one correlated tree, the same shape OKF's own frontmatter has, so
+`minimize.minimize` gained a `render_fn` parameter (backward compatible,
+defaults to the YAML renderer) instead of a third `_minimize.py`, and
+`oracles.ConjunctiveOracle` itself is reused unmodified. Minimizing a
+realistic billing-service config (`tests/test_toml_minimize.py`)
+converged in **37 characters, 16 calls, under a second**:
+`last_invoice_id = 9223372036854775807` — the whole fixed-profile
+search loop, not just the generic operators and `ddmin` core, now
+verified to generalize across three structurally different targets.
+
 Nothing the plan currently flags as required remains unbuilt.

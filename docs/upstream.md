@@ -86,3 +86,49 @@ same convention `okf-gem`'s version pin already uses above):
   composite document (`tests/test_js_minimize.py`), built once the
   sweep identified the mechanism, the same relationship the KEV corpus
   has to Trace A's hand-found reproducer.
+
+## Section 5 generalization target: TOML
+
+A third, independent format and consumer set, added specifically to
+answer the "N=2, how do you know this generalizes" question a
+two-target evaluation invites. Three genuinely independent
+implementations used as the actual oracle set (a fourth swept for
+transparency, then excluded — see below):
+
+- **Python `tomllib`** — standard library (Python >= 3.11; used via
+  `okf-bench`'s own `.venv`, which runs 3.12). Not vendored or pinned by
+  version; it's the standard library.
+- **Ruby `tomlrb`** — pure Ruby, no native extensions (the `toml-rb`
+  gem, a different project despite the similar name, failed to build
+  here: a native `racc` extension needs Ruby headers this system's old
+  Ruby 2.6 doesn't have — a real environment limitation, not a design
+  choice). `gem install tomlrb -v 2.0.4 --user-install`.
+- **Node.js `smol-toml`** — a modern, actively maintained JS
+  implementation, via the Node runtime already vendored for the M2
+  Node-port verification work above. Installed as a small local npm
+  project at `.tools/toml-node/` (git-ignored; `npm install smol-toml`
+  from that directory pins `package-lock.json`'s own resolved version).
+  This project's real trigger's target
+  (`toml_oracles.NodeSmolTomlOracle`).
+- **Python `toml`** (PyPI, v0.10.2) — swept
+  (`benchmarks/toml_sweep.py`) for transparency, then excluded from the
+  actual oracle set: it predates TOML 1.0's finalization and disagrees
+  on the overwhelming majority of the conformance suite, not because of
+  one clean, explainable bug but because it simply doesn't implement
+  the current spec. Recorded as an honest negative finding, not hidden;
+  "genuinely independent" doesn't mean "any package with the right name
+  on PyPI."
+
+## Public test corpus (Section 5 TOML generalization target)
+
+- Official `toml-test` conformance suite:
+  `https://github.com/toml-lang/toml-test`, pinned at
+  `ff49d109861c1ad25af53f687f2aef19ab650600`. Cloned to
+  `data/upstream/toml-test/` (git-ignored, same convention as above).
+  777 real conformance cases (266 valid, 511 invalid) used to search for
+  the real cross-implementation disagreement
+  (`benchmarks/toml_sweep.py`), not as the trigger itself — the trigger
+  this project actually minimizes is a realistic composite application
+  config file (`tests/test_toml_minimize.py`), built once the sweep
+  identified the mechanism, same relationship as the other two
+  generalization targets' own corpora to their own triggers.
