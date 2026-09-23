@@ -309,4 +309,22 @@ win: raw character count alone doesn't reliably separate the two
 approaches, but structural fidelity to the real document does, and only
 the tree-based operators guarantee it by construction.
 
+**Per-document distributional statistics for the single-quoted cost
+sweep** (`benchmarks/efficiency_distribution.py`,
+`tests/test_efficiency_distribution.py`), closing an EMSE review point:
+mean/median/stdev/min/max of oracle calls (129.78 / 124.0 / 126.95 / 87 /
+1896) and wall-clock time across the 198 real documents that trigger.
+Built-in correctness check (the new per-document sum must reproduce the
+already-published 94.5%/11.6% figures exactly) caught a real off-by-198
+bug in the new script before anything was reported — a missing per-
+document pre-check call, fixed and reconciled exactly. Search cost turns
+out to correlate strongly with the achieved floor size ($r=0.97$) and
+barely at all with starting document size ($r=-0.08$) — genuinely
+informative, not just box-checking. The one real outlier
+(CVE-2026-28318, 1896 calls) is traced to a real cause, not left as an
+unexplained footnote: its greedy field-drop order locks onto a different,
+real-prose field than the `notes` field most documents converge through,
+the same "1-minimality is local, not global" property already discussed
+in the efficiency comparison, landing harder on this one document.
+
 Nothing the plan currently flags as required remains unbuilt.
