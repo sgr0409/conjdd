@@ -19,6 +19,15 @@ Pinned commit: `ad30107c31c06aec8a7d5636e0d1058118604e6f`. Version 0.2, `SPEC.md
   pinned at `3e958ae965bf9673fc291859a44feb05a60a9748`, MIT. This is the
   validator with the wrapped-scalar/colon-continuation bug that motivates
   this project (see `research-plan.md`, Section 1). Validator only.
+  **A real Node.js runtime is now vendored** (`.tools/node/`, v20.18.1,
+  `https://nodejs.org/dist/v20.18.1/node-v20.18.1-darwin-arm64.tar.gz`,
+  git-ignored, not previously available in any environment this project
+  was developed in): `RealNodeConformanceOracle` and
+  `tests/test_real_node_validator.py` use it directly. Confirmed exact
+  fidelity between `PortedNodeConformanceOracle` and the real CLI across
+  the entire live 1,713-document KEV corpus, all 5 styles Table 1
+  reports on (8,565 documents checked, batched into 5 real Node
+  invocations, not a sample) — zero mismatches.
 - **Ruby `okf-gem`** — `https://github.com/serradura/okf-gem`, v2.2.0.
   Exposes a parsed mapping (contributes to exact-transport checks, not just
   acceptance), via `okf-bench`'s `tools/okf_gem_exact_transport.rb`.

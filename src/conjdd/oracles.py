@@ -185,17 +185,30 @@ class RealNodeConformanceOracle:
         with tempfile.TemporaryDirectory() as tmp:
             bundle = Path(tmp)
             (bundle / "doc.md").write_text(document, encoding="utf-8")
-            result = subprocess.run(
-                [
-                    self.node_bin,
-                    str(self.repo / "validator" / "okf-validate.mjs"),
-                    str(bundle),
-                    "--json",
-                ],
-                capture_output=True,
-                text=True,
-            )
-            report = json.loads(result.stdout)
+            # Capture stdout via a real temp file, not a pipe: the CLI can
+            # emit a JSON report larger than a pipe buffer (confirmed
+            # directly -- a full-corpus verification run against this same
+            # CLI hit exactly this truncation, JSONDecodeError at the 64KiB
+            # boundary, before this fix). Harmless for this class's normal
+            # one-document-per-bundle usage, since those reports stay small,
+            # but a real, documented risk (okf-bench's own kev_portability.py
+            # hits the identical issue and works around it the same way)
+            # worth closing here too rather than leaving latent.
+            with tempfile.TemporaryFile(mode="w+", encoding="utf-8") as stdout_f:
+                subprocess.run(
+                    [
+                        self.node_bin,
+                        str(self.repo / "validator" / "okf-validate.mjs"),
+                        str(bundle),
+                        "--json",
+                    ],
+                    stdout=stdout_f,
+                    stderr=subprocess.PIPE,
+                    text=True,
+                )
+                stdout_f.seek(0)
+                output = stdout_f.read()
+            report = json.loads(output)
             return any(e.get("rule") == "M2" for e in report.get("errors", []))
 
 

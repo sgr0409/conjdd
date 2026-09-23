@@ -250,8 +250,18 @@ in 47 calls, with `simplify_list_to_one` firing twice, successfully: a
 3-element schema array and a 5-element instance array both reduced to
 exactly 1 element while preserving the trigger.
 
-Not yet built: nothing the plan currently flags as required. The one
-remaining open item is `RealNodeConformanceOracle`'s verification
-against an actual Node binary — still unrun, since no Node runtime has
-been available anywhere this project has run; every OKF-side result in
-this project has gone through the verified port instead.
+**The one remaining open item is now closed too.** A real Node.js
+runtime is vendored (`docs/upstream.md`) and `PortedNodeConformanceOracle`
+is verified directly against the real `okf-conformance` CLI: both of
+the project's headline results (19-char single-oracle-minimal, 29-char
+true conjunctive minimum) confirmed individually, and — not just a
+sample — all 1,713 real documents across all 5 styles Table 1 reports
+on, batched into 5 real Node invocations, zero mismatches
+(`tests/test_real_node_validator.py`). Found and fixed a real
+pipe-buffer-truncation bug along the way (a second instance of one
+`okf-bench` itself already documents), in both the new verification
+code and `RealNodeConformanceOracle` itself. Every real number this
+project reports now rests on a directly-confirmed-correct port, not an
+assumed one.
+
+Nothing the plan currently flags as required remains unbuilt.
