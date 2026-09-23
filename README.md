@@ -290,4 +290,23 @@ converged in **37 characters, 16 calls, under a second**:
 search loop, not just the generic operators and `ddmin` core, now
 verified to generalize across three structurally different targets.
 
+**The "isn't this just `ddmin` with a compound boolean" objection is now
+answered with running code, not just prose**
+(`benchmarks/representational_ablation.py`,
+`src/conjdd/naive_flat_baseline.py`,
+`tests/test_representational_ablation.py`): the exact same oracle this
+project's own `minimize()` uses, handed straight to unmodified `ddmin`
+over already-rendered flat text, no tree, no operators, no renderer. On
+the TOML target it loses on every axis (49 vs. 37 chars, 674 vs. 16
+oracle calls, and none of its 8 result keys are real fields). On the OKF
+flagship case it's genuinely more interesting: it actually reaches a
+*smaller* raw character count than the tree-based pipeline (19 vs. 29)
+— but only by splicing a fragment of a real field's quoted value into a
+new key (`e`) that never existed in the source document, confirmed by
+parsing the result and checking its keys against the real document's
+actual field set. Reported honestly rather than smoothed into a clean
+win: raw character count alone doesn't reliably separate the two
+approaches, but structural fidelity to the real document does, and only
+the tree-based operators guarantee it by construction.
+
 Nothing the plan currently flags as required remains unbuilt.
