@@ -1,0 +1,125 @@
+\subsection{RQ1: Source fidelity and retained debugging evidence}
+\label{sec:rq1}
+Source constraints make occurrence and structural requirements explicit; upstream assertion checks separately test whether reductions retain specified regression observations.
+
+\subsubsection{Comparative source-fidelity controls}
+\label{sec:source-controls}
+Table~\ref{tab:source-fidelity} reports the source-fidelity comparison. We construct 96 controlled fixtures: 12 noise/size variations of four families in each of JSON and YAML. The families exercise wrapper removal, replacement of a collection at the root of a value with one of its descendants, scalar-type changes, and repeated key names under different parents. These are designed contract tests, not independently occurring bugs or a representative population. Each method uses the same interestingness predicate: an accepted mapping containing the sentinel value BUG, original key vocabulary, and a retained measure field in the type-change family. It does not itself enforce association, hierarchy, or types.
+
+Flat-K and CST-K are compared with a strict source-region CST constraint, hoisting-enabled Tree, and no-hoist Tree. The strict constraint checks complete recognized key spans, value bytes inside their original value region, unchanged collection kind and explicit root delimiters where present, original parent-key spans, and scalar types. YAML implicit collections have no unique delimiter identity: their association check is a source-region property, not the tree engine's stronger edge--child UID invariant. The table counts outputs with at least one detected violation and reports only verified units; it does not equate the two association notions. Source bridges are checked against unique parsed key paths in these mapping-only fixtures; duplicate source paths require abstention.
+
+\begin{table*}[t]\centering\small
+\caption{Detected violations on 96 controlled fixtures. Region association for byte methods and edge identity for tree methods have different scopes, as defined in the text. These are designed fixtures with correlated variations, not 96 defects.}
+\label{tab:source-fidelity}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule Method & Valid & Association & Parent & Scalar type & Median bytes & Median requests\\\midrule
+Flat-K & 96 & 36 & 20 & 31 & 38 & 259.5\\
+CST-K & 96 & 12 & 36 & 24 & 32.5 & 101.5\\
+Strict source CST & 96 & 0 & 0 & 0 & 58 & 20\\
+Tree with hoisting & 96 & 0 & 72 & 0 & 16 & 30.5\\
+Tree without hoisting & 96 & 0 & 0 & 0 & 26 & 32\\
+\bottomrule\end{tabular}\end{table*}
+Vocabulary and recognized-key preservation leave association, parent and type changes possible. The strict source and no-hoist configurations eliminate the measured violations by imposing the corresponding contracts. The verified source bridges cover 96 unique-path fixtures. Across both tree configurations, 720 native scalar-type checks in Python, Ruby and Node.js detect zero changes and zero unverified checks. These finite forward-rendering observations supplement the construction invariants; each applies to its stated representation and consumers.
+
+An eight-task top-level JSON selection control in the artifact distinguishes byte-identical outputs with different source traces. Section~\ref{sec:expanded-source} provides the direct nested JSON/YAML comparison with a published trace-enabled reducer.
+
+
+\subsubsection{Matched source-occurrence reduction}
+\label{sec:expanded-source}
+The nested selection study has 48 designed tasks: four shapes (nested duplicate fields, duplicate parents, sequence-contained mappings, and simultaneous cross-branch selections), three harmless contexts, two selections, and JSON or block/flow YAML. The common contract requires selected original key spans, complete original selected scalar bytes, and the strict source-region and mapping-parent audit. It does not preserve sequence indices. Pair-source uses the optional recursive pair prepass and token/byte finish. The actual Picireny implementation receives the same callback through the lossless Tree-sitter adapter. Picireny-source performs HDD without a byte finish; Picireny-source+bytes additionally composes original offsets through a single-byte finish. Defaults and earlier comparisons are unchanged.
+
+All methods have a 3,000 consumer-predicate request limit and a 12,000 constraint-attempt limit; constraints run before the consumer predicate, and their rejections do not count as consumer requests. No full-predicate byte cache is used. Each trace-dependent callback is evaluated for its own producer trace. Table~\ref{tab:expanded-occurrence} separates requests from constraint attempts and certificates. All methods retain the requested selections on all 48 tasks; the two byte-finishing methods additionally receive independently replayed single-byte certificates. Picireny without that finish is not assigned our byte-neighborhood certificate. This directly demonstrates that a published configurable structured reducer can realize the central contract when its adapter exposes source identities.
+\begin{table*}[t]\centering\small
+\caption{Exact same source-occurrence contract on 48 correlated designed tasks. Medians are requests, constraint attempts and output bytes; certificates refer only to single-byte deletion.}
+\label{tab:expanded-occurrence}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule Configuration & Retained & Bytes & Requests & Constraint attempts & Capped & Byte certificates\\\midrule
+Pair-source & 48/48 & 21 & 7 & 113.5 & 0 & 48\\
+Picireny-source & 48/48 & 33.5 & 46 & 224 & 0 & 0\\
+Picireny-source+bytes & 48/48 & 32.5 & 49 & 366 & 0 & 48\\
+\bottomrule\end{tabular}\end{table*}
+Pair-source is smaller than Picireny-source+bytes on 24 tasks, ties on 18 and is larger on six. Both producers enforce the same admissibility relation, so the differences characterize search schedules under a portable contract. The earlier Pair-K control retains 9/48 requested selections, showing why the occurrence requirement must be checked explicitly rather than inferred from a retained disagreement.
+
+
+\subsubsection{Rule-selected upstream source witnesses}
+\label{sec:upstream-census}
+To remove hand selection of witness regions, we apply a fixed executable rule to every literal input in the previously frozen js-yaml regression extraction. The corpus has 91 inputs from issue-named upstream tests, with its checksum recorded before reductions. Eligibility requires an disagreement between the earlier and fixed releases and a source location available through one of two rules: select the first recognized pair whose key links to a differing accepted value, or, when one version rejects, its marked original nonempty source line (backtracking blank lines). The complete selected interval is required to survive contiguously with original offsets. There are no added noise variants. This is a census with an automatic selector, not selection by an independent human investigator; all exclusions are retained.
+
+Ten inputs from six issue files (80, 164, 301, 321, 418 and 576) qualify. Under the same outcome-partition predicate and 3,000-request budget, ordinary reduction retains only 2/10 complete selected source regions, compared with 10/10 under the explicit witness constraint; neither configuration is capped. For regression investigation, this keeps the original selected field/value pair or diagnostic source line available for inspection even when disagreement alone permits its removal. Seventy-one inputs have no measured disagreement between the earlier and fixed releases and ten lack the selector's source-value link. Two eligible witnesses are differing-value source pairs and eight are reported-error lines. This measures source-evidence retention, rather than root-cause preservation or developer productivity. Source association outside the selected interval, including malformed syntax, remains outside this byte-witness guarantee.
+
+For issue 164, the rule selects the original prototype-key pair. Conventional reduction keeps \texttt{\{\_\_proto\_\_:\{\}\}}, retaining disagreement but dropping \texttt{foo: bar}; the constrained result retains the original payload and the inherited-property observation exercised by the upstream test. For issue 301 the selected anchor relation already survives the control. Error-line witnesses in the tab/comma/indentation cases preserve the upstream diagnostic context, whereas the control can change its spelling or remove adjacent source values while retaining the coarse outcome partition. The artifact provides each test title, input, selection, before/after outcomes and exclusion. These are source-localization observations, not measurements of diagnosis time or patch quality; regression provenance alone is not proof that every reduced output retains its original mechanism.
+
+The JSON5 advisory supplies a cross-project application witness~\cite{json5advisory}. Under the same recursive pair-deletion schedule, the unconstrained producer returns \texttt{\{"\_\_proto\_\_":\{\}\}}, retaining disagreement but losing the advisory's inherited \texttt{isAdmin} observation. The source-constrained result retains \texttt{\{"\_\_proto\_\_":\{"isAdmin":true\}\}}, which exposes that flag in the old release but not the fixed release. The leaf-CST control also retains the payload. The observed benefit is reliable retention when the task requests this evidence; diagnosis time and patch quality were not measured.
+
+
+\input{revision5-rq1}
+\input{revision6-rq1}
+\subsection{RQ2: Representation and semantic applicability}
+\label{sec:rq2}
+Rendering can erase a distinguishing source representation even when a decoded value is preserved. Applicability therefore depends on the reference/profile contract as well as the search strategy.
+
+\subsubsection{Attribution of rendering instability}
+\label{sec:instability}
+The initial Python-reference split is 123 rejections, 37 render-unstable inputs and 20 stable inputs. To distinguish failure stages, we try each accepted native representation, record conversion failures and rendered outcomes, and choose the canonical attempt minimizing changed status/partition indicators, with reference order breaking ties. Among all 180 inputs, 20 are canonical-stable, 146 have both status-vector and outcome-partition changes in the best canonical attempt, 12 change only the partition, and two lack a usable converted tree. Status-vector and partition changes are not independent causes; these are observable consequences of the rendering intervention. They must not be relabeled as 158 distinct parser bugs.
+
+There are 158 reference-specific witness pairs where canonical rendering preserves an exactly typed reference value tree (159 under the weaker semantic encoding) while changing the multi-consumer signature. The exact check distinguishes list/tuple and set/map representations, float bits and key order, and abstains on unsupported or shared/cyclic container graphs. This count can include cases stable under another reference. Such a pair directly shows that the reference tree has lost distinguishing representation information. Recovering a particular source occurrence or lexical spelling requires additional source information, not merely a better search order over that tree.
+
+We also expand the bounded profile grid with YAML block/flow style and explicit version directives, wider layouts, JSON ASCII/non-ASCII escaping, compact/pretty layout and UTF-8 BOM, and TOML line-ending variants. The expanded profile grid identifies 42 inputs with stable renderings, compared with 20 under the original grid. For each applicable input, a selected rendering is verified to preserve its strictly typed reference tree. Counts rise from 3 to 21 for YAML, remain at 1 for TOML and rise from 16 to 20 for JSON. However, both the outcome partition and unlimited class/path proxy can survive a change of rejection reason. For example an unknown-directive rejection can become an incompatible-version rejection in Psych while its exception class stays the same.
+
+Using the same location-normalized diagnostic-reason guard on both grids gives the fairer comparison: 17 inputs are stable under the original grid and 26 under the expanded grid. All 26 undergo actual tree reduction and finish with valid reason-preserving outputs and local certificates under the 2,000-request budget. Nine are newly covered relative to the original grid. The optional expanded profile API therefore improves observable applicability, but 154/180 still lack a reason-preserving tested rendering. Reason equality is still an observable constraint rather than proof of common cause; changing an encoding or version directive is not automatically a faithful reproduction of the original mechanism.
+
+\input{revision5-rq2}
+\input{revision6-rq2}
+\subsubsection{Cost and role of profile discovery}
+\label{sec:discovery-cost}
+We time complete original and expanded profile grids on all 180 primary disagreements under the same unlimited reason guard and exact reference-tree check. Each grid starts fresh workers and empty caches, and grid order alternates by input. Timings include worker construction, baseline/reference observations, all rendering attempts, consumer calls and exact-tree checks; they exclude worker shutdown and reducer search. The experiment is one paired pass over the corpus, not a repeated service-latency benchmark. Full enumeration is measured even after finding a stable profile, while first-success costs are separately recorded.
+\begin{table*}[t]\centering\small
+\caption{Full-grid discovery under the same reason/reference contract on 180 inputs. Parser invocations include baseline and validation; profile attempts include duplicate renderings and failures.}
+\label{tab:discovery-cost}
+\begin{tabular}{@{}lrrrrr@{}}\toprule Grid & Applicable & Median ms & Total s & Profile attempts & Parser invocations\\\midrule
+Original & 17/180 & 66.44 & 12.32 & 2256 & 2019\\
+Expanded & 26/180 & 74.48 & 14.14 & 19944 & 10371\\
+\bottomrule\end{tabular}\end{table*}
+The expanded grid gains nine cases under this common contract (17 to 26), while raising discovery work (Table~\ref{tab:discovery-cost}). These costs are additional to reducer timings reported earlier, not silently included in those library/cold-search measurements. Semantic reduction is therefore an optional route for typed edits, scalar shrinking, or deliberate hoisting when a profile is found, rather than a universal default. For one-shot small inputs or size-only tasks, the syntax baseline avoids discovery and has the better measured memory/size trade-off on much of the primary cohort. Reusing a profile is safe only after rechecking the new input's target observations and reference equality; a successful profile for one input is not a certificate for another.
+
+
+\subsection{RQ3: Failure observations and regression assertions}
+\label{sec:rq3}
+Diagnostic and execution signals retain different subsets of documented witness observations. The following panels distinguish assertion retention, documented mechanism examples and method-independent mutation checks.
+
+\subsubsection{Additional projects and a reason-guard counterexample}
+\label{sec:additional-guard}
+The documented project panel contains five regression mechanisms in three projects: JSON5 prototype-key assignment; TOMLKit opening carriage-return/line-feed (CRLF) trimming and empty quoted table names; and MarkupSafe multiline-markup removal and post-strip whitespace normalization~\cite{json5advisory,tomlkit262,tomlkit258,markupsafe310,markupsafe417}. Pinned pairs are JSON5 2.2.1/2.2.2, TOMLKit 0.11.6/0.11.8, and MarkupSafe 2.1.1/2.1.5 or 2.1.4/2.1.5. Each upstream base example has two context variants, yielding 15 inputs from five regressions. MarkupSafe consumes an HTML string in a JSON wrapper, extending the consumer operations beyond parsing. Native prototype observations, documented input constructs and a fixed-release reference provide witnesses independently of diagnostic messages.
+
+All 15 original inputs reproduce the expected discrepancies between the selected software releases. Partition-only, unlimited class/path and reason guards retain the specified mechanism witnesses on all 15 reductions without caps. For four of the five regression mechanisms, both releases accept the inputs and emit no rejection reason. Together with the mechanism cohorts detailed in Supplementary Methods, the evaluation covers thirteen project-specific regression mechanisms across five projects; context variants are counted separately. The following fixed-consumer example establishes a mechanism change that the complete reason proxy admits.
+
+Fix MarkupSafe 2.1.1 and 2.1.4 as the compared consumers, and use 2.1.5 as an independent reference. For \texttt{x<!--\textbackslash n<br\textbackslash n>\textbackslash n-->}, 2.1.1 incorrectly retains markup while 2.1.4 matches the reference. Deleting original characters produces \texttt{x\textbackslash n<>}; now 2.1.1 matches the reference while 2.1.4 leaves trailing whitespace. The source JSON wrapper also permits this as a strictly increasing original-byte deletion trace. Both states have two accepting, unequal string results, the same divergent path/type, no exception classes and no diagnostic reasons: even the unlimited reason proxy is identical, while the independently checked documented mechanism changes. The artifact records all three release outcomes and the exact trace. This is an admissible contraction counterexample; on three context variants the default searches instead retain the multiline-markup mechanism. Mechanism-specific predicates reject the counterexample.
+
+
+\input{revision5-rq3}
+\input{revision6-rq3}
+\subsection{RQ4: Reduction cost, baselines and bounded scalability}
+\label{sec:rq4}
+Reduction quality, verification and cost depend on the required preservation scope. Matched comparisons isolate search differences, while bounded studies measure applicability, overhead and incomplete runs.
+
+\subsubsection{Direct Hybrid--CST comparison and uncertainty}
+\label{sec:paired-uncertainty}
+On the same 180 inputs and original profile policy, Hybrid and CST-K have equal output sizes in 175 cases; Hybrid is smaller in two and larger in three. Request counts favor Hybrid in 15, tie in 160, and favor CST-K in five. On all 160 fallback cases their searches and outputs coincide. The sparse difference is attributable to the 20 semantic-tree cases, not a general advantage over syntax-based reduction.
+
+For the principal paired comparisons we bootstrap 4,000 times within format, with seed 20261211. The estimand is the median paired ratio conditional on these inputs and configurations. It is not uncertainty over independent bugs. Table~\ref{tab:paired-ci} also gives the first method's fraction of cases with a smaller size or fewer requests and a Wilson interval as a descriptive sensitivity calculation; correlated test-suite cases limit a population interpretation. Degenerate median-ratio intervals arise because ties dominate and must not be interpreted as proof of algorithmic equivalence.
+
+\begin{table*}[t]\centering\small
+\caption{Paired size and request uncertainty on jointly applicable inputs. Ratios below one favor the first method. Intervals are conditional input-level summaries.}
+\label{tab:paired-ci}\begin{tabular}{@{}lrrrr@{}}\toprule Pair & $n$ & Smaller / tie / larger & Median ratio [95\% CI] & Smaller frequency [95\% CI]\\\midrule
+Hybrid / Flat-K (bytes) & 180 & 30/125/25 & 1.00 [1.00, 1.00] & 0.167 [0.119, 0.228]\\
+Hybrid / Flat-K (requests) & 180 & 100/3/77 & 0.89 [0.75, 1.01] & 0.556 [0.483, 0.626]\\
+Hybrid / CST-K (bytes) & 180 & 2/175/3 & 1.00 [1.00, 1.00] & 0.011 [0.003, 0.040]\\
+Hybrid / CST-K (requests) & 180 & 15/160/5 & 1.00 [1.00, 1.00] & 0.083 [0.051, 0.133]\\
+Tree / HDD-RS (bytes) & 20 & 0/20/0 & 1.00 [1.00, 1.00] & 0.000 [0.000, 0.161]\\
+Tree / HDD-RS (requests) & 20 & 20/0/0 & 0.88 [0.85, 0.91] & 1.000 [0.839, 1.000]\\
+\bottomrule\end{tabular}\end{table*}
+
+\input{revision5-rq4}
+\input{revision6-rq4}
+\subsubsection{Executable invariant and certificate verification}
+\label{sec:artifact-verification}
+Supplementary Material~1 includes \path{scripts/verify_provenance_artifact.py}. Run it offline from the extracted software root with \texttt{PYTHONPATH=src} and the declared Python environment. It exercises the declared operators, adversarial identity/type/trace corruption, actual reducer use with a memoized consumer, different trace decisions for identical candidate bytes, and a deliberately unsafe byte-only cache of the full predicate. It checks unknown alias-dependent associations cause abstention. It reconstructs all 144 matched outputs from original offsets and independently tests all 2,508 single-byte neighbors of the 96 byte-certified outputs. It separately replays 44 final tree neighbors, checks 79 generated operator neighbors, and confirms that capped or verification-disabled states receive no certificate. The report records counts and scope. This finite implementation check supports the proof obligations in Section~\ref{sec:proofs}; it is not a machine-checked universal proof or failure-causality certificate.
+

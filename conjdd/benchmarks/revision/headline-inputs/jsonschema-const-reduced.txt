@@ -1,0 +1,12 @@
+{
+  "schema": {
+    "properties": {
+      "canary": {
+        "const": false
+      }
+    }
+  },
+  "instance": {
+    "canary": 0
+  }
+}

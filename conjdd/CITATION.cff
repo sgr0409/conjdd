@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software when using conjdd or its benchmark results."
+title: "conjdd: Delta Debugging and Test-Case Reduction for Differential Testing"
+type: software
+authors:
+  - family-names: Chaudhari
+    given-names: Sagar Pradip
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/sgr0409/conjdd"
+keywords:
+  - delta debugging
+  - differential testing
+  - test-case reduction
+  - software testing
+  - reproducible benchmarks

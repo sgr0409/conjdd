@@ -1,0 +1,9 @@
+# Install each independently into the target recorded in benchmarks/revision4/provenance.json.
+# These are regression targets; use the main lock for the evaluation/verification environment.
+# ms211: MarkupSafe==2.1.1
+# ms214: MarkupSafe==2.1.4
+# ms215: MarkupSafe==2.1.5
+# tk116: tomlkit==0.11.6
+# tk118: tomlkit==0.11.8
+# Node targets: json5-old = json5@2.2.1; json5-fixed = json5@2.2.2.
+# Recreate Node targets with npm ci --ignore-scripts using the frozen package-lock.json.

@@ -1,0 +1,32 @@
+type: CISA KEV Record
+title: 'CVE-2024-44309: Apple Multiple Products Cross-Site Scripting (XSS) Vulnerability'
+description: Apple iOS, macOS, and other Apple products contain an unspecified vulnerability
+  when processing maliciously crafted web content that may lead to a cross-site scripting
+  (XSS) attack.
+resource: urn:cve:CVE-2024-44309
+tags:
+- cisa-kev
+- known-exploited-vulnerability
+generated:
+  by: process:okf-bench-kev-importer/v1
+  at: '2026-12-11'
+sources:
+- resource: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  last_modified: '2026-12-11'
+x_cisa_kev:
+  cveID: CVE-2024-44309
+  vendorProject: Apple
+  product: Multiple Products
+  vulnerabilityName: Apple Multiple Products Cross-Site Scripting (XSS) Vulnerability
+  dateAdded: '2024-11-21'
+  shortDescription: Apple iOS, macOS, and other Apple products contain an unspecified
+    vulnerability when processing maliciously crafted web content that may lead to
+    a cross-site scripting (XSS) attack.
+  requiredAction: Apply mitigations per vendor instructions or discontinue use of
+    the product if mitigations are unavailable.
+  dueDate: '2024-12-12'
+  knownRansomwareCampaignUse: Unknown
+  forensicTriage: 'No'
+  notes: 121752,
+  cwes:
+  - CWE-79

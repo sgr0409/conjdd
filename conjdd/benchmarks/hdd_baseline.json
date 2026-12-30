@@ -1,0 +1,107 @@
+[
+  {
+    "name": "TOML (billing-service config)",
+    "starting_chars": 286,
+    "rows": {
+      "picireny prune": {
+        "text": "\n- = 9223372036854775807",
+        "calls": 33,
+        "elapsed_s": 3.5973511659540236,
+        "chars": 24,
+        "fidelity": {
+          "parses": true,
+          "found_keys": [
+            "-"
+          ],
+          "invented_keys": [
+            "-"
+          ],
+          "faithful": false
+        }
+      },
+      "picireny coarse-prune": {
+        "text": "\nlast_invoice_id = 9223372036854775807",
+        "calls": 22,
+        "elapsed_s": 2.2541525843553245,
+        "chars": 38,
+        "fidelity": {
+          "parses": true,
+          "found_keys": [
+            "last_invoice_id"
+          ],
+          "invented_keys": [],
+          "faithful": true
+        }
+      },
+      "picireny prune+hoist": {
+        "text": "\n- = 9223372036854775807",
+        "calls": 33,
+        "elapsed_s": 3.032504624687135,
+        "chars": 24,
+        "fidelity": {
+          "parses": true,
+          "found_keys": [
+            "-"
+          ],
+          "invented_keys": [
+            "-"
+          ],
+          "faithful": false
+        }
+      },
+      "picireny coarse-prune+hoist": {
+        "text": "\nlast_invoice_id = 9223372036854775807",
+        "calls": 22,
+        "elapsed_s": 2.2409682078287005,
+        "chars": 38,
+        "fidelity": {
+          "parses": true,
+          "found_keys": [
+            "last_invoice_id"
+          ],
+          "invented_keys": [],
+          "faithful": true
+        }
+      }
+    }
+  },
+  {
+    "name": "OKF (CVE-2008-4128, single_quoted)",
+    "starting_chars": 2250,
+    "rows": {
+      "HDD* (YAML node tree)": {
+        "text": "type: 'CISA KEV Record'\nx_cisa_kev:\n  notes: 'https://www.cisco.com/c/en/us/obsolete/ios-nx-os-software/cisco-ios-software-releases-12-4-mainline.html\n    ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\n    ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\n    ; https://nvd.nist.gov/vuln/detail/CVE-2008-4128'",
+        "chars": 472,
+        "calls": 25,
+        "elapsed_s": 0.8711605840362608,
+        "fidelity": {
+          "parses": true,
+          "found_keys": [
+            "notes",
+            "type",
+            "x_cisa_kev"
+          ],
+          "invented_keys": [],
+          "faithful": true
+        }
+      },
+      "HDD* + flat ddmin": {
+        "text": "type: d\ns: '\n s:\n '",
+        "chars": 19,
+        "calls": 342,
+        "elapsed_s": 3.9351802500896156,
+        "fidelity": {
+          "parses": true,
+          "found_keys": [
+            "s",
+            "type"
+          ],
+          "invented_keys": [
+            "s"
+          ],
+          "faithful": false
+        }
+      }
+    }
+  }
+]

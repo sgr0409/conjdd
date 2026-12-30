@@ -1,0 +1,1 @@
+Draft selection/API error-handling scenario; not an unambiguous schema-specification violation

@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "file": ".tools/revision-sources/js-yaml-4.1.0/test/issues/0164.js",
+      "sha256": "2bff80401fdd2e7382188f872bc4dc88535542df7e096c1d1b27ecb1286fd2d0",
+      "upstream": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0164.js"
+    },
+    {
+      "file": ".tools/revision-sources/js-yaml-4.1.0/test/issues/0301.js",
+      "sha256": "94ee682c53f676e1604ccf7da92335a4f89cb9a25c715054a5b6a05f07183330",
+      "upstream": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0301.js"
+    },
+    {
+      "file": ".tools/revision-sources/js-yaml-4.1.0/test/issues/0335.js",
+      "sha256": "f22880346554b41e9f54d1d1dad260393cb764ddaba72d562d06455a40414bd9",
+      "upstream": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0335.js"
+    },
+    {
+      "file": ".tools/revision-sources/js-yaml-4.1.0/test/issues/0418.js",
+      "sha256": "e3b18b584bb7efaf4a2630d7ef3e4b06471f7b5080a9ea3c0a4d634f59e0e024",
+      "upstream": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0418.js"
+    },
+    {
+      "file": "benchmarks/revision3/fastjsonschema-v2.22.0-CHANGELOG.txt",
+      "sha256": "b3968e6009877616e9030545ef44945421de1c42df39933d88f8e862bba22170",
+      "upstream": "https://raw.githubusercontent.com/horejsek/python-fastjsonschema/v2.22.0/CHANGELOG.txt"
+    }
+  ],
+  "packages": {
+    "yaml-old": "3.14.1",
+    "yaml-fixed": "4.1.0",
+    "yaml-int-old": "3.8.2",
+    "yaml-int-fixed": "3.8.3"
+  },
+  "fastjsonschema_versions": [
+    "2.21.2",
+    "2.22.0"
+  ],
+  "selection": "Author-selected upstream regression witnesses; context variants are adapted, not independent bugs. Mechanism labels use release-documented constructs, not diagnostic-reason equality."
+}

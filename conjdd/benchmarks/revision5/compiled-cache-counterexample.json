@@ -1,0 +1,41 @@
+{
+  "schemas": [
+    {
+      "properties": {
+        "a": {
+          "const": false
+        },
+        "b": {
+          "const": false
+        }
+      }
+    },
+    {
+      "properties": {
+        "b": {
+          "const": false
+        },
+        "a": {
+          "const": false
+        }
+      }
+    }
+  ],
+  "instance": {
+    "a": 0,
+    "b": 0
+  },
+  "outcomes": [
+    {
+      "accept": false,
+      "message": "data.a must be same as const definition: False"
+    },
+    {
+      "accept": false,
+      "message": "data.b must be same as const definition: False"
+    }
+  ],
+  "same_sorted_schema_key": true,
+  "different_diagnostic": true,
+  "scope": "validity-only schema equivalence is insufficient when first-error diagnostics are observable; census compilation keys now retain order"
+}

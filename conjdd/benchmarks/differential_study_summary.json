@@ -1,0 +1,401 @@
+{
+  "sizes": {
+    "yaml": {
+      "corpus": 402,
+      "disagreements": 107
+    },
+    "toml": {
+      "corpus": 777,
+      "disagreements": 35
+    },
+    "json": {
+      "corpus": 318,
+      "disagreements": 38
+    }
+  },
+  "all": {
+    "cases": 180,
+    "reject_disagreements": 159,
+    "value_disagreements": 21,
+    "reducers": {
+      "tree": {
+        "applicable": 20,
+        "valid": 20,
+        "faithful": 20,
+        "unfaithful": 0,
+        "capped": 0,
+        "chars_median": 10.0,
+        "calls_median": 8.0,
+        "calls_mean": 19.15,
+        "not_applicable": {
+          "disagreement does not survive rendering": 37,
+          "python consumer rejects input": 123
+        }
+      },
+      "flat": {
+        "applicable": 180,
+        "valid": 180,
+        "faithful": 118,
+        "unfaithful": 62,
+        "capped": 0,
+        "chars_median": 5.0,
+        "calls_median": 29.5,
+        "calls_mean": 75.20555555555555,
+        "not_applicable": {}
+      },
+      "hdd": {
+        "applicable": 94,
+        "valid": 94,
+        "faithful": 66,
+        "unfaithful": 28,
+        "capped": 0,
+        "chars_median": 16.0,
+        "calls_median": 8.0,
+        "calls_mean": 19.96808510638298,
+        "not_applicable": {
+          "PyYAML cannot compose input": 56,
+          "picireny could not parse input with the grammar": 30
+        }
+      },
+      "hdd+flat": {
+        "applicable": 94,
+        "valid": 94,
+        "faithful": 47,
+        "unfaithful": 47,
+        "capped": 0,
+        "chars_median": 5.0,
+        "calls_median": 43.5,
+        "calls_mean": 53.0531914893617,
+        "not_applicable": {
+          "PyYAML cannot compose input": 56,
+          "picireny could not parse input with the grammar": 30
+        }
+      }
+    },
+    "render_stable": 20,
+    "render_stable_value": 9,
+    "head_to_head_on_render_stable": {
+      "flat": {
+        "n": 20,
+        "tree_smaller": 0,
+        "equal": 14,
+        "other_smaller": 6,
+        "other_smaller_and_faithful": 3,
+        "other_unfaithful": 3
+      },
+      "hdd": {
+        "n": 17,
+        "tree_smaller": 10,
+        "equal": 6,
+        "other_smaller": 1,
+        "other_smaller_and_faithful": 0,
+        "other_unfaithful": 1
+      },
+      "hdd+flat": {
+        "n": 17,
+        "tree_smaller": 0,
+        "equal": 12,
+        "other_smaller": 5,
+        "other_smaller_and_faithful": 3,
+        "other_unfaithful": 2
+      }
+    },
+    "hybrid_tree_else_flat": {
+      "applicable": 180,
+      "valid": 180,
+      "faithful": 121,
+      "unfaithful": 59,
+      "capped": 0,
+      "chars_median": 5.0,
+      "calls_median": 27.0,
+      "calls_mean": 62.416666666666664
+    }
+  },
+  "yaml": {
+    "cases": 107,
+    "reject_disagreements": 93,
+    "value_disagreements": 14,
+    "reducers": {
+      "tree": {
+        "applicable": 3,
+        "valid": 3,
+        "faithful": 3,
+        "unfaithful": 0,
+        "capped": 0,
+        "chars_median": 7,
+        "calls_median": 16,
+        "calls_mean": 15.333333333333334,
+        "not_applicable": {
+          "disagreement does not survive rendering": 32,
+          "python consumer rejects input": 72
+        }
+      },
+      "flat": {
+        "applicable": 107,
+        "valid": 107,
+        "faithful": 76,
+        "unfaithful": 31,
+        "capped": 0,
+        "chars_median": 3,
+        "calls_median": 27,
+        "calls_mean": 38.33644859813084,
+        "not_applicable": {}
+      },
+      "hdd": {
+        "applicable": 51,
+        "valid": 51,
+        "faithful": 51,
+        "unfaithful": 0,
+        "capped": 0,
+        "chars_median": 23,
+        "calls_median": 3,
+        "calls_mean": 4.137254901960785,
+        "not_applicable": {
+          "PyYAML cannot compose input": 56
+        }
+      },
+      "hdd+flat": {
+        "applicable": 51,
+        "valid": 51,
+        "faithful": 32,
+        "unfaithful": 19,
+        "capped": 0,
+        "chars_median": 4,
+        "calls_median": 29,
+        "calls_mean": 36.09803921568628,
+        "not_applicable": {
+          "PyYAML cannot compose input": 56
+        }
+      }
+    },
+    "render_stable": 3,
+    "render_stable_value": 3,
+    "head_to_head_on_render_stable": {
+      "flat": {
+        "n": 3,
+        "tree_smaller": 0,
+        "equal": 0,
+        "other_smaller": 3,
+        "other_smaller_and_faithful": 1,
+        "other_unfaithful": 2
+      },
+      "hdd": {
+        "n": 3,
+        "tree_smaller": 3,
+        "equal": 0,
+        "other_smaller": 0,
+        "other_smaller_and_faithful": 0,
+        "other_unfaithful": 0
+      },
+      "hdd+flat": {
+        "n": 3,
+        "tree_smaller": 0,
+        "equal": 0,
+        "other_smaller": 3,
+        "other_smaller_and_faithful": 2,
+        "other_unfaithful": 1
+      }
+    },
+    "hybrid_tree_else_flat": {
+      "applicable": 107,
+      "valid": 107,
+      "faithful": 78,
+      "unfaithful": 29,
+      "capped": 0,
+      "chars_median": 3,
+      "calls_median": 26,
+      "calls_mean": 37.67289719626168
+    }
+  },
+  "toml": {
+    "cases": 35,
+    "reject_disagreements": 35,
+    "value_disagreements": 0,
+    "reducers": {
+      "tree": {
+        "applicable": 1,
+        "valid": 1,
+        "faithful": 1,
+        "unfaithful": 0,
+        "capped": 0,
+        "chars_median": 33,
+        "calls_median": 85,
+        "calls_mean": 85,
+        "not_applicable": {
+          "python consumer rejects input": 34
+        }
+      },
+      "flat": {
+        "applicable": 35,
+        "valid": 35,
+        "faithful": 6,
+        "unfaithful": 29,
+        "capped": 0,
+        "chars_median": 12,
+        "calls_median": 59,
+        "calls_mean": 187.22857142857143,
+        "not_applicable": {}
+      },
+      "hdd": {
+        "applicable": 27,
+        "valid": 27,
+        "faithful": 0,
+        "unfaithful": 27,
+        "capped": 0,
+        "chars_median": 14,
+        "calls_median": 43,
+        "calls_mean": 53.592592592592595,
+        "not_applicable": {
+          "picireny could not parse input with the grammar": 8
+        }
+      },
+      "hdd+flat": {
+        "applicable": 27,
+        "valid": 27,
+        "faithful": 0,
+        "unfaithful": 27,
+        "capped": 0,
+        "chars_median": 9,
+        "calls_median": 82,
+        "calls_mean": 91.66666666666667,
+        "not_applicable": {
+          "picireny could not parse input with the grammar": 8
+        }
+      }
+    },
+    "render_stable": 1,
+    "render_stable_value": 0,
+    "head_to_head_on_render_stable": {
+      "flat": {
+        "n": 1,
+        "tree_smaller": 0,
+        "equal": 0,
+        "other_smaller": 1,
+        "other_smaller_and_faithful": 0,
+        "other_unfaithful": 1
+      },
+      "hdd": {
+        "n": 1,
+        "tree_smaller": 0,
+        "equal": 0,
+        "other_smaller": 1,
+        "other_smaller_and_faithful": 0,
+        "other_unfaithful": 1
+      },
+      "hdd+flat": {
+        "n": 1,
+        "tree_smaller": 0,
+        "equal": 0,
+        "other_smaller": 1,
+        "other_smaller_and_faithful": 0,
+        "other_unfaithful": 1
+      }
+    },
+    "hybrid_tree_else_flat": {
+      "applicable": 35,
+      "valid": 35,
+      "faithful": 7,
+      "unfaithful": 28,
+      "capped": 0,
+      "chars_median": 12,
+      "calls_median": 59,
+      "calls_mean": 187.31428571428572
+    }
+  },
+  "json": {
+    "cases": 38,
+    "reject_disagreements": 31,
+    "value_disagreements": 7,
+    "reducers": {
+      "tree": {
+        "applicable": 16,
+        "valid": 16,
+        "faithful": 16,
+        "unfaithful": 0,
+        "capped": 0,
+        "chars_median": 10.0,
+        "calls_median": 7.0,
+        "calls_mean": 15.75,
+        "not_applicable": {
+          "disagreement does not survive rendering": 5,
+          "python consumer rejects input": 17
+        }
+      },
+      "flat": {
+        "applicable": 38,
+        "valid": 38,
+        "faithful": 36,
+        "unfaithful": 2,
+        "capped": 0,
+        "chars_median": 8.0,
+        "calls_median": 22.0,
+        "calls_mean": 75.84210526315789,
+        "not_applicable": {}
+      },
+      "hdd": {
+        "applicable": 16,
+        "valid": 16,
+        "faithful": 15,
+        "unfaithful": 1,
+        "capped": 0,
+        "chars_median": 12.0,
+        "calls_median": 8.0,
+        "calls_mean": 13.6875,
+        "not_applicable": {
+          "picireny could not parse input with the grammar": 22
+        }
+      },
+      "hdd+flat": {
+        "applicable": 16,
+        "valid": 16,
+        "faithful": 15,
+        "unfaithful": 1,
+        "capped": 0,
+        "chars_median": 10.0,
+        "calls_median": 37.0,
+        "calls_mean": 41.9375,
+        "not_applicable": {
+          "picireny could not parse input with the grammar": 22
+        }
+      }
+    },
+    "render_stable": 16,
+    "render_stable_value": 6,
+    "head_to_head_on_render_stable": {
+      "flat": {
+        "n": 16,
+        "tree_smaller": 0,
+        "equal": 14,
+        "other_smaller": 2,
+        "other_smaller_and_faithful": 2,
+        "other_unfaithful": 0
+      },
+      "hdd": {
+        "n": 13,
+        "tree_smaller": 7,
+        "equal": 6,
+        "other_smaller": 0,
+        "other_smaller_and_faithful": 0,
+        "other_unfaithful": 0
+      },
+      "hdd+flat": {
+        "n": 13,
+        "tree_smaller": 0,
+        "equal": 12,
+        "other_smaller": 1,
+        "other_smaller_and_faithful": 1,
+        "other_unfaithful": 0
+      }
+    },
+    "hybrid_tree_else_flat": {
+      "applicable": 38,
+      "valid": 38,
+      "faithful": 36,
+      "unfaithful": 2,
+      "capped": 0,
+      "chars_median": 8.0,
+      "calls_median": 12.0,
+      "calls_mean": 17.05263157894737
+    }
+  }
+}

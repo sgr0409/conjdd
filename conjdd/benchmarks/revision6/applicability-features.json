@@ -1,0 +1,3981 @@
+{
+  "rows": [
+    {
+      "file": "yaml-test-suite/27NA/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": true
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/2EBW/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2,
+        "decode": 1
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/2LFX/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": true
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/2SXE/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/3GZX/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": true,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/3HFZ/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/4ABK/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/4FJ6/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/4JVG/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/58MP/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/5T43/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/5TYM/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/652Z/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/6BCT/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/6BFJ/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1,
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/6CA3/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/6CK3/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/6HB6/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/6LVF/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": true
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/6PBE/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1,
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/6WLZ/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/6ZKB/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/7FWL/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/7Z25/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/82AN/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": true
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/8G76/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/8XYN/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/96NN/00/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/96NN/01/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/98YD/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/9DXL/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/9HCY/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/9KAX/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/9KBC/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/9MMW/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1,
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/9WXW/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/A2M4/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/BEC7/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": true
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/C4HZ/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": true,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/CC74/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/CFD4/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/CUP7/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": true,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/CXX2/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/DBG4/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/DC7X/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/DK95/00/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/DK95/03/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/DK95/04/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/DK95/05/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/DK95/07/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/EB22/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/FBC9/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2,
+        "decode": 1
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/FRK4/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/G5U8/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/H7J7/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/HM87/00/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/HM87/01/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/HS5T/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/HWV9/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/J3BT/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/J7PZ/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/JEF9/02/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/JR7V/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/K54U/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/KK5P/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1,
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/L24T/01/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/LX3P/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1,
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/M2N8/01/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1,
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/M5C3/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/M5DY/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1,
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/MUS6/00/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/MUS6/01/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/MUS6/03/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/MUS6/05/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": true
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/MUS6/06/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": true
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/NB6Z/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/P76L/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/PW8X/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/Q5MG/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/Q9WF/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1,
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/QT73/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/R4YG/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/RHX7/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/RTP8/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": true
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/RZP5/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1,
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/S4JQ/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/S7BG/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2,
+        "decode": 1
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/SBG9/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1,
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/U99R/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/U9NS/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/UDM2/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/UGM3/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": true,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/UV7Q/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/V9D5/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1,
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/W5VH/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/X38W/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": true,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/X4QW/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/XW4D/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "decode": 1,
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/Y2GN/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2,
+        "decode": 1
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/Y79Y/000/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/Y79Y/001/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/Y79Y/002/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/Y79Y/003/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/Y79Y/010/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/YJV2/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/Z67P/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "yaml-test-suite/Z9M4/in.yaml",
+      "fmt": "yaml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/control/multi-cr.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/control/rawmulti-cr.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/datetime/feb-29.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/datetime/feb-30.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/datetime/no-secs.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/encoding/bad-codepoint.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/encoding/bad-utf8-in-comment.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/encoding/bad-utf8-in-multiline-literal.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/encoding/bad-utf8-in-multiline.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/encoding/bad-utf8-in-string-literal.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/encoding/bad-utf8-in-string.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/inline-table/linebreak-01.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/inline-table/linebreak-02.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/inline-table/linebreak-03.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/inline-table/linebreak-04.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/inline-table/trailing-comma.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/local-date/feb-29.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/local-date/feb-30.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/local-datetime/feb-29.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/local-datetime/feb-30.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/local-datetime/no-secs.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/local-time/no-secs.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/invalid/string/basic-byte-escapes.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/valid/datetime/no-seconds.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/valid/inline-table/newline-comment.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/valid/inline-table/newline.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/valid/integer/long.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/valid/key/empty-05.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/valid/spec-1.1.0/common-12.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/valid/spec-1.1.0/common-29.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/valid/spec-1.1.0/common-31.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/valid/spec-1.1.0/common-34.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/valid/spec-1.1.0/common-47.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/valid/string/escape-esc.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "toml-test/tests/valid/string/hex-escape.toml",
+      "fmt": "toml",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "source-anchored bridge implemented only for JSON"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_number_too_big_neg_int.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": true,
+      "anchored_smaller": true,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_number_very_big_negative_int.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": true,
+      "anchored_smaller": true,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_object_key_lone_2nd_surrogate.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": true,
+      "anchored_smaller": false,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_1st_surrogate_but_2nd_missing.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": true,
+      "anchored_smaller": false,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_1st_valid_surrogate_2nd_invalid.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": true,
+      "anchored_smaller": false,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_UTF-16LE_with_BOM.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "ValueError: source CST has errors"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_UTF-8_invalid_sequence.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xfa in position 7: invalid start byte"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_UTF8_surrogate_U+D800.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xed in position 2: invalid continuation byte"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_incomplete_surrogate_and_escape_valid.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": true,
+      "anchored_smaller": false,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_incomplete_surrogate_pair.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": true,
+      "anchored_smaller": true,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_incomplete_surrogates_escape_valid.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": true,
+      "anchored_smaller": true,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_invalid_lonely_surrogate.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": true,
+      "anchored_smaller": false,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_invalid_surrogate.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": true,
+      "anchored_smaller": false,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_invalid_utf-8.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 2: invalid start byte"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_inverted_surrogates_U+1D11E.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": true,
+      "anchored_smaller": false,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_iso_latin_1.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe9 in position 2: invalid continuation byte"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_lone_second_surrogate.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 3
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": true,
+      "anchored_smaller": false,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_lone_utf8_continuation_byte.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0x81 in position 2: invalid start byte"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_not_in_unicode_range.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf4 in position 2: invalid continuation byte"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_overlong_sequence_2_bytes.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xc0 in position 2: invalid start byte"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_overlong_sequence_6_bytes.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xfc in position 2: invalid start byte"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_overlong_sequence_6_bytes_null.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xfc in position 2: invalid start byte"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_truncated-utf-8.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe0 in position 2: invalid continuation byte"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_utf16BE_no_BOM.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "ValueError: source CST has errors"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_string_utf16LE_no_BOM.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "ValueError: source CST has errors"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_structure_500_nested_arrays.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 2
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": true,
+      "anchored_smaller": true,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/i_structure_UTF-8_BOM_empty_object.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": true,
+      "anchored_initial": true,
+      "anchored_smaller": false,
+      "anchored_abstention": null
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/n_number_NaN.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "ValueError: source CST has errors"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/n_number_infinity.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "ValueError: source CST has errors"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/n_number_minus_infinity.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": true,
+        "native_decode_error": false,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": false,
+      "partition_changed_in_any_attempt": false,
+      "reason_guard_original": true,
+      "reason_guard_expanded": true,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "ValueError: source CST has errors"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/n_object_trailing_comment.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "JSONDecodeError: Extra data: line 1 column 10 (char 9)"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/n_string_escape_x.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "JSONDecodeError: Invalid \\escape: line 1 column 3 (char 2)"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/n_string_escaped_emoji.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "JSONDecodeError: Invalid \\escape: line 1 column 3 (char 2)"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/n_string_incomplete_surrogate_escape_invalid.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "JSONDecodeError: Invalid \\escape: line 1 column 15 (char 14)"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/n_string_invalid_backslash_esc.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "JSONDecodeError: Invalid \\escape: line 1 column 3 (char 2)"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/n_string_invalid_utf8_after_escape.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe5 in position 3: invalid continuation byte"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/n_string_unicode_CapitalU.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": true,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "JSONDecodeError: Invalid \\escape: line 1 column 2 (char 1)"
+    },
+    {
+      "file": "JSONTestSuite/test_parsing/n_structure_object_with_comment.json",
+      "fmt": "json",
+      "features": {
+        "cst_error": false,
+        "duplicate_keys": false,
+        "alias_references": false,
+        "numeric_native_values": false,
+        "native_decode_error": true,
+        "native_scalar_root": false
+      },
+      "canonical_attempt_stages": {
+        "canonical": 1
+      },
+      "status_changed_in_any_attempt": true,
+      "partition_changed_in_any_attempt": true,
+      "reason_guard_original": false,
+      "reason_guard_expanded": false,
+      "anchored_initial": false,
+      "anchored_smaller": false,
+      "anchored_abstention": "JSONDecodeError: Expecting value: line 1 column 6 (char 5)"
+    }
+  ],
+  "scope": "Independent native-parser/CST features and previously measured discovery outcomes. Feature counts overlap and do not attribute disagreement causally; numeric presence is not proof of numeric-normalization failure. Original and expanded refer to the same unlimited reason/reference guard."
+}

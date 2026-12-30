@@ -1,0 +1,706 @@
+[
+  {
+    "case": "extra-flow-comma-0",
+    "original_mechanism": "extra-flow-comma",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "extra-flow-comma-0",
+    "original_mechanism": "extra-flow-comma",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "extra-flow-comma-0",
+    "original_mechanism": "extra-flow-comma",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "extra-flow-comma-1",
+    "original_mechanism": "extra-flow-comma",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "extra-flow-comma-1",
+    "original_mechanism": "extra-flow-comma",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "extra-flow-comma-1",
+    "original_mechanism": "extra-flow-comma",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "extra-flow-comma-2",
+    "original_mechanism": "extra-flow-comma",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "extra-flow-comma-2",
+    "original_mechanism": "extra-flow-comma",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "extra-flow-comma-2",
+    "original_mechanism": "extra-flow-comma",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "extra-flow-comma-3",
+    "original_mechanism": "extra-flow-comma",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "extra-flow-comma-3",
+    "original_mechanism": "extra-flow-comma",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "extra-flow-comma-3",
+    "original_mechanism": "extra-flow-comma",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "tab-indentation-0",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "other",
+    "gold_preserved": null,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "tab-indentation-0",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "tab-indentation-0",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "tab-indentation-1",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "other",
+    "gold_preserved": null,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "tab-indentation-1",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "tab-indentation-1",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "tab-indentation-2",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "other",
+    "gold_preserved": null,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "tab-indentation-2",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "tab-indentation-2",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "tab-indentation-3",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "other",
+    "gold_preserved": null,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "tab-indentation-3",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "tab-indentation-3",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "prototype-key-setter-0",
+    "original_mechanism": "prototype-key-setter",
+    "result_mechanism": "prototype-key-setter",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "prototype-key-setter-0",
+    "original_mechanism": "prototype-key-setter",
+    "result_mechanism": "prototype-key-setter",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "prototype-key-setter-1",
+    "original_mechanism": "prototype-key-setter",
+    "result_mechanism": "prototype-key-setter",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "prototype-key-setter-1",
+    "original_mechanism": "prototype-key-setter",
+    "result_mechanism": "prototype-key-setter",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "prototype-key-setter-2",
+    "original_mechanism": "prototype-key-setter",
+    "result_mechanism": "prototype-key-setter",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "prototype-key-setter-2",
+    "original_mechanism": "prototype-key-setter",
+    "result_mechanism": "prototype-key-setter",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "prototype-key-setter-3",
+    "original_mechanism": "prototype-key-setter",
+    "result_mechanism": "prototype-key-setter",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "prototype-key-setter-3",
+    "original_mechanism": "prototype-key-setter",
+    "result_mechanism": "prototype-key-setter",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "empty-anchor-binding-0",
+    "original_mechanism": "empty-anchor-binding",
+    "result_mechanism": "empty-anchor-binding",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "empty-anchor-binding-1",
+    "original_mechanism": "empty-anchor-binding",
+    "result_mechanism": "empty-anchor-binding",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "empty-anchor-binding-2",
+    "original_mechanism": "empty-anchor-binding",
+    "result_mechanism": "empty-anchor-binding",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "empty-anchor-binding-3",
+    "original_mechanism": "empty-anchor-binding",
+    "result_mechanism": "empty-anchor-binding",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "trailing-numeric-underscore-0",
+    "original_mechanism": "trailing-numeric-underscore",
+    "result_mechanism": "trailing-numeric-underscore",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "trailing-numeric-underscore-0",
+    "original_mechanism": "trailing-numeric-underscore",
+    "result_mechanism": "trailing-numeric-underscore",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "trailing-numeric-underscore-1",
+    "original_mechanism": "trailing-numeric-underscore",
+    "result_mechanism": "trailing-numeric-underscore",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "trailing-numeric-underscore-1",
+    "original_mechanism": "trailing-numeric-underscore",
+    "result_mechanism": "trailing-numeric-underscore",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "trailing-numeric-underscore-2",
+    "original_mechanism": "trailing-numeric-underscore",
+    "result_mechanism": "trailing-numeric-underscore",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "trailing-numeric-underscore-2",
+    "original_mechanism": "trailing-numeric-underscore",
+    "result_mechanism": "trailing-numeric-underscore",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "trailing-numeric-underscore-3",
+    "original_mechanism": "trailing-numeric-underscore",
+    "result_mechanism": "trailing-numeric-underscore",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "trailing-numeric-underscore-3",
+    "original_mechanism": "trailing-numeric-underscore",
+    "result_mechanism": "trailing-numeric-underscore",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "boolean-number-equality-0",
+    "original_mechanism": "boolean-number-equality",
+    "result_mechanism": "boolean-number-equality",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "boolean-number-equality-1",
+    "original_mechanism": "boolean-number-equality",
+    "result_mechanism": "boolean-number-equality",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "boolean-number-equality-2",
+    "original_mechanism": "boolean-number-equality",
+    "result_mechanism": "boolean-number-equality",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "boolean-number-equality-3",
+    "original_mechanism": "boolean-number-equality",
+    "result_mechanism": "boolean-number-equality",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "compound-0",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": false,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "compound-0",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": false,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": false
+    }
+  },
+  {
+    "case": "compound-0",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "compound-0",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "compound-1",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": false,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "compound-1",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": false,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": false
+    }
+  },
+  {
+    "case": "compound-1",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "compound-1",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "compound-2",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": false,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "compound-2",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": false,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": false
+    }
+  },
+  {
+    "case": "compound-2",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "compound-2",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "compound-3",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": false,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  },
+  {
+    "case": "compound-3",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "extra-flow-comma",
+    "gold_preserved": false,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": false
+    }
+  },
+  {
+    "case": "compound-3",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": true,
+      "all": true,
+      "reason": true
+    }
+  },
+  {
+    "case": "compound-3",
+    "original_mechanism": "tab-indentation",
+    "result_mechanism": "tab-indentation",
+    "gold_preserved": true,
+    "proxy_retained": {
+      "32": false,
+      "all": false,
+      "reason": false
+    }
+  }
+]

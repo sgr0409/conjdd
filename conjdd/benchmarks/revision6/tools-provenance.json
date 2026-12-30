@@ -1,0 +1,69 @@
+{
+  "sources": [
+    {
+      "repository": "ProbDD",
+      "commit": "b01969ebf47fc35cb9cbd4c074227d84c097794e",
+      "files": {
+        "ProbDD/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "ProbDD/README.md": "8d335c9bbd161aaa2399c1660032254efad0dd888892535d2ad4f661b4d4ec94",
+        "ProbDD/hdd_ProbDD/picire/LICENSE.rst": "d713e50d263ca9e3bfda1fd7a54ef351ec237abff72e9e931aba5bee59c24356",
+        "ProbDD/hdd_ProbDD/picire/picire/logging.py": "60dd6a292510f92bd5619e808c44b91721b71487f0cda68420808d13ae56791b",
+        "ProbDD/hdd_ProbDD/picire/picire/config_splitters.py": "cb667dd8bb9a861e275ad0162686928fb2f850dce37b63fe6ebb15f2d70bc489",
+        "ProbDD/hdd_ProbDD/picire/picire/combined_parallel_dd.py": "6c8c4fad39a0d4e717fcf87d5a1d5d259e4e437cc814eb6e45d121ac2cc5540f",
+        "ProbDD/hdd_ProbDD/picire/picire/shared_cache.py": "ddd6fd17107bbb744bd8a3a8f8d8f004f933254fc8048341cd1be7d1e5d11187",
+        "ProbDD/hdd_ProbDD/picire/picire/parallel_dd.py": "90d9431ea6fc1d569127c8c121fcc0230e67833eff58c6e7e412769b8725f83f",
+        "ProbDD/hdd_ProbDD/picire/picire/light_dd.py": "c7852ef279f7bd6df3e9ff7e4477f571f41bd3ed23b51047c7a0e53f8f158613",
+        "ProbDD/hdd_ProbDD/picire/picire/__init__.py": "77642db8b3a155f870eaa71b2ec8add73c983e2902ee262ffb8a1ef16cc1fa7c",
+        "ProbDD/hdd_ProbDD/picire/picire/combined_iterator.py": "89921f62b57a90664e6b3269d31c7a33360b39b80494912e7040d849d6bee4e4",
+        "ProbDD/hdd_ProbDD/picire/picire/subprocess_test.py": "3c42e4d25f0f73415b447cf94bb50f93bf4e3d432b0981556efe1f184c573c60",
+        "ProbDD/hdd_ProbDD/picire/picire/prob_dd.py": "d933f33f827782cd225485507388d001160fc8bb03002641fd79cad74c119269",
+        "ProbDD/hdd_ProbDD/picire/picire/cli.py": "822ffab810b2ee2a283e1b9fad69ff1cfb61e27221d04d86354712924875866d",
+        "ProbDD/hdd_ProbDD/picire/picire/outcome_cache.py": "5925b8a8985792d2641f1cdc73a5fb93afd1785c3904d974e452ec42d687ce07",
+        "ProbDD/hdd_ProbDD/picire/picire/abstract_probdd.py": "127c57674b79b491060d1ffa4b8587a578cc5479f8c6da18c9ff275d006cbfb1",
+        "ProbDD/hdd_ProbDD/picire/picire/parallel_loop.py": "0cc7273e1a3d3757b0b318a01a0a37e02ae30b090dc70ad0764562a523e0c116",
+        "ProbDD/hdd_ProbDD/picire/picire/abstract_dd.py": "08ed1d5dff8bb9894f52b7267133cf8e18143f7eab29f40b75b3879404020992",
+        "ProbDD/hdd_ProbDD/picire/picire/__main__.py": "930c63b8a89464c83b64be82f84592de3be43d73db193a9f50f775f845014c5a",
+        "ProbDD/hdd_ProbDD/picire/picire/config_iterators.py": "03154813e7e0cbd31fb2744687e2b6be3c6f7d009ebe68e18059c7b8232674c1",
+        "ProbDD/hdd_ProbDD/picire/picire/abstract_parallel_dd.py": "218c35456207f56a7297eb9618dcc271bd8e054aa0570fa3d6e71aa25ee02d2a"
+      }
+    },
+    {
+      "repository": "GTR",
+      "commit": "32e3a0e614a771707c533b8404f9ff8086c1ba0e",
+      "files": {
+        "GTR/README.md": "9c0b20f2f51cb1a5bd4147df31015e05455f618535837d5dad7379fb887b5aa8",
+        "GTR/package-lock.json": "198ca7e934e8764c86162e8b9e02b82fb4361d04b04e045b92059c807f78a697",
+        "GTR/package.json": "1db1adde3c0afa129262b7f7ab1290f57522cff6e56c0f9aa59706af0a5ba92e",
+        "GTR/gtr/package.json": "368d76fd8c1191a6472282c24982fba5180077d2a82cb2b642aaf2c81f21afe1",
+        "GTR/gtr/tree-reducer/createStats.js": "20af1e8baaacd02373c97c3dd3096d890d333480160a7982c58c87c227aad914",
+        "GTR/gtr/tree-reducer/ddMinChar.js": "21b9fe64e3ccab8dbf6d74a1705030d27360df7e3023526c1b9a5bbc3fe5f4a5",
+        "GTR/gtr/tree-reducer/ddMinLine.js": "d8a6894d34116bc9f6474d47f593563a1ae9087184b246112a053a213c6d52e4",
+        "GTR/gtr/tree-reducer/inputTester.js": "4b763a7f2c2ee978fed58f003d06673804d4822ecdeec9907ccef15cc8c7cbe4",
+        "GTR/gtr/tree-reducer/rdd.js": "6d5087062416442d318bc4071f3ae1cba154c8957ebf5c14612d73e91c3dc5f7",
+        "GTR/gtr/tree-reducer/bt.js": "75b692056f8db3cc6440c4e9c3c5cce4d528ef542b45ab27373a70c5a9c3fd96",
+        "GTR/gtr/tree-reducer/ddMin.js": "3d3bad5c145a22525e3359d23ddd2ddd0da52863af91e51047430e9cd563d3ed",
+        "GTR/gtr/tree-reducer/treeCache.js": "0fe93d6f12bc53905f889403fd2a6965e0e8a2a593939a301910f1e1fca38042",
+        "GTR/gtr/tree-reducer/gtr.js": "b0a342a81bab5c01fc2baef5424fa35e60a9bc1a714250eb758a849648e2c715",
+        "GTR/gtr/tree-reducer/ddMinTree.js": "a0ec9c440ea232a1415d10b252903d1bcf5030172efe514411485c859b94fd7f",
+        "GTR/gtr/tree-reducer/transformations.js": "4c3116547e7c8eca9714482b869ad3d3e380b4f43adde62c0143c2e069d321b0",
+        "GTR/gtr/tree-reducer/ddInput.js": "fc96634e6844bacda4bd65e085e9c3602cbd8409d136ba857920c06b5d722c44",
+        "GTR/gtr/tree-reducer/hdd.js": "9aca5c471ee16a5cbaa1ae1bdfbed16e153a42f2609c16c09cea189b080ef760",
+        "GTR/gtr/tree-reducer/btLine.js": "0cb2ab41d639cadb28c52291d296a14ec7856cbfa9bf7662bb1480a700a044e4",
+        "GTR/program-generation/util.js": "2c626b760f5cddb905a7a0b1b90e18cf2dd642987fce9555129f10b6619088d0",
+        "GTR/program-generation/labeledOrderedTrees.js": "191a755280ee5568bd30af17266f3e787a26b8e094177986434d41975eff22a2",
+        "GTR/program-generation/config.js": "89c88d2cd8437856fa47c8bee5a3171947ecae66bca94dd1b00e0b775672cb39",
+        "GTR/program-generation/efficientSubsets.js": "e22d802796ad762a4fffaf47fac630853efae5254c87957567878fe6b9de6532"
+      }
+    }
+  ],
+  "port": "Python standard lib2to3 syntax conversion only; PASS means admissible in this upstream implementation. GTR uses a new JSON tree adapter with tryAll=true; no learned grammar model or original frontend is claimed.",
+  "ported_files": {
+    "probdd_port/logging.py": "4b70edc2d9c34271764713f294f06363f9116afc69a2c6513e00ac330994c41f",
+    "probdd_port/config_splitters.py": "cb667dd8bb9a861e275ad0162686928fb2f850dce37b63fe6ebb15f2d70bc489",
+    "probdd_port/__init__.py": "1216f01edb2bc74dd228c7f1a8416e44da82ff9ca26c01a733bf67e519973808",
+    "probdd_port/prob_dd.py": "afd69d5e3eaa71dee081a0a6a5c7a35890ad8cacb893761aac1b996ed2542cba",
+    "probdd_port/outcome_cache.py": "5925b8a8985792d2641f1cdc73a5fb93afd1785c3904d974e452ec42d687ce07",
+    "probdd_port/abstract_probdd.py": "29bb35bc49d98b3368bfd3032833029337ae13d25a1beaa07693aa72ec167a78",
+    "probdd_port/config_iterators.py": "03154813e7e0cbd31fb2744687e2b6be3c6f7d009ebe68e18059c7b8232674c1"
+  }
+}

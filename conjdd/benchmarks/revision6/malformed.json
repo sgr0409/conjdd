@@ -1,0 +1,355 @@
+[
+  {
+    "fmt": "json",
+    "raw_b64": "eyJhIjp7ImsiOiJCVUcifSwiYiI6",
+    "report": {
+      "trace_valid": true,
+      "rows": [
+        {
+          "original_key_span": [
+            1,
+            4
+          ],
+          "source_occurrence": true,
+          "key_value_association": null,
+          "original_parent": null,
+          "scalar_type": null,
+          "old_type": null,
+          "new_type": null
+        },
+        {
+          "original_key_span": [
+            6,
+            9
+          ],
+          "source_occurrence": true,
+          "key_value_association": null,
+          "original_parent": null,
+          "scalar_type": null,
+          "old_type": null,
+          "new_type": null
+        }
+      ],
+      "recognized_pairs": 2,
+      "original_cst_error": true,
+      "result_cst_error": true,
+      "source_occurrence": {
+        "verified": 2,
+        "violations": 0,
+        "unknown": 0
+      },
+      "key_value_association": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 2
+      },
+      "original_parent": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 2
+      },
+      "scalar_type": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 2
+      }
+    },
+    "strict": false,
+    "association_selection": {
+      "requirement": "association",
+      "configuration": null,
+      "abstention": "error, empty or unmeasurable source structure",
+      "discovery_required": false
+    }
+  },
+  {
+    "fmt": "json",
+    "raw_b64": "eyJrIjoiQlVHIiwiayI6",
+    "report": {
+      "trace_valid": true,
+      "rows": [
+        {
+          "original_key_span": [
+            1,
+            4
+          ],
+          "source_occurrence": true,
+          "key_value_association": null,
+          "original_parent": null,
+          "scalar_type": null,
+          "old_type": null,
+          "new_type": null
+        }
+      ],
+      "recognized_pairs": 1,
+      "original_cst_error": true,
+      "result_cst_error": true,
+      "source_occurrence": {
+        "verified": 1,
+        "violations": 0,
+        "unknown": 0
+      },
+      "key_value_association": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 1
+      },
+      "original_parent": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 1
+      },
+      "scalar_type": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 1
+      }
+    },
+    "strict": false,
+    "association_selection": {
+      "requirement": "association",
+      "configuration": null,
+      "abstention": "error, empty or unmeasurable source structure",
+      "discovery_required": false
+    }
+  },
+  {
+    "fmt": "json",
+    "raw_b64": "eyJhIjoiQlVHIiJiIjoxfQ==",
+    "report": {
+      "trace_valid": true,
+      "rows": [
+        {
+          "original_key_span": [
+            1,
+            4
+          ],
+          "source_occurrence": true,
+          "key_value_association": null,
+          "original_parent": null,
+          "scalar_type": null,
+          "old_type": null,
+          "new_type": null
+        },
+        {
+          "original_key_span": [
+            10,
+            13
+          ],
+          "source_occurrence": true,
+          "key_value_association": null,
+          "original_parent": null,
+          "scalar_type": null,
+          "old_type": null,
+          "new_type": null
+        }
+      ],
+      "recognized_pairs": 2,
+      "original_cst_error": true,
+      "result_cst_error": true,
+      "source_occurrence": {
+        "verified": 2,
+        "violations": 0,
+        "unknown": 0
+      },
+      "key_value_association": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 2
+      },
+      "original_parent": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 2
+      },
+      "scalar_type": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 2
+      }
+    },
+    "strict": false,
+    "association_selection": {
+      "requirement": "association",
+      "configuration": null,
+      "abstention": "error, empty or unmeasurable source structure",
+      "discovery_required": false
+    }
+  },
+  {
+    "fmt": "yaml",
+    "raw_b64": "b3V0ZXI6CiAgazogQlVHCmJyb2tlbjogWwo=",
+    "report": {
+      "trace_valid": true,
+      "rows": [
+        {
+          "original_key_span": [
+            0,
+            5
+          ],
+          "source_occurrence": true,
+          "key_value_association": null,
+          "original_parent": null,
+          "scalar_type": null,
+          "old_type": null,
+          "new_type": null
+        },
+        {
+          "original_key_span": [
+            9,
+            10
+          ],
+          "source_occurrence": true,
+          "key_value_association": null,
+          "original_parent": null,
+          "scalar_type": null,
+          "old_type": null,
+          "new_type": null
+        }
+      ],
+      "recognized_pairs": 2,
+      "original_cst_error": true,
+      "result_cst_error": true,
+      "source_occurrence": {
+        "verified": 2,
+        "violations": 0,
+        "unknown": 0
+      },
+      "key_value_association": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 2
+      },
+      "original_parent": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 2
+      },
+      "scalar_type": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 2
+      }
+    },
+    "strict": false,
+    "association_selection": {
+      "requirement": "association",
+      "configuration": null,
+      "abstention": "error, empty or unmeasurable source structure",
+      "discovery_required": false
+    }
+  },
+  {
+    "fmt": "yaml",
+    "raw_b64": "YTogJmEge2s6IEJVR30KYjogKmEK",
+    "report": {
+      "trace_valid": true,
+      "rows": [
+        {
+          "original_key_span": [
+            0,
+            1
+          ],
+          "source_occurrence": true,
+          "key_value_association": true,
+          "original_parent": true,
+          "scalar_type": null,
+          "old_type": "dict",
+          "new_type": "dict"
+        },
+        {
+          "original_key_span": [
+            7,
+            8
+          ],
+          "source_occurrence": true,
+          "key_value_association": true,
+          "original_parent": true,
+          "scalar_type": true,
+          "old_type": "str",
+          "new_type": "str"
+        },
+        {
+          "original_key_span": [
+            15,
+            16
+          ],
+          "source_occurrence": true,
+          "key_value_association": null,
+          "original_parent": true,
+          "scalar_type": null,
+          "old_type": null,
+          "new_type": null
+        }
+      ],
+      "recognized_pairs": 3,
+      "original_cst_error": false,
+      "result_cst_error": false,
+      "source_occurrence": {
+        "verified": 3,
+        "violations": 0,
+        "unknown": 0
+      },
+      "key_value_association": {
+        "verified": 2,
+        "violations": 0,
+        "unknown": 1
+      },
+      "original_parent": {
+        "verified": 3,
+        "violations": 0,
+        "unknown": 0
+      },
+      "scalar_type": {
+        "verified": 1,
+        "violations": 0,
+        "unknown": 2
+      }
+    },
+    "strict": false,
+    "association_selection": {
+      "requirement": "association",
+      "configuration": null,
+      "abstention": "error, empty or unmeasurable source structure",
+      "discovery_required": false
+    }
+  },
+  {
+    "fmt": "json",
+    "raw_b64": "IkJVRyI=",
+    "report": {
+      "trace_valid": true,
+      "rows": [],
+      "recognized_pairs": 0,
+      "original_cst_error": false,
+      "result_cst_error": false,
+      "source_occurrence": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 0
+      },
+      "key_value_association": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 0
+      },
+      "original_parent": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 0
+      },
+      "scalar_type": {
+        "verified": 0,
+        "violations": 0,
+        "unknown": 0
+      }
+    },
+    "strict": true,
+    "association_selection": {
+      "requirement": "association",
+      "configuration": null,
+      "abstention": "error, empty or unmeasurable source structure",
+      "discovery_required": false
+    }
+  }
+]

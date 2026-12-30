@@ -1,0 +1,15 @@
+{
+  "image": "conjdd-review6:local",
+  "digest": "sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0",
+  "tested": true,
+  "reason": "Digest-pinned image built locally; recorded reanalysis and fresh Python replay executed offline with rebuilt Linux regression targets.",
+  "exit_code": 0,
+  "measured_replay_seconds": 9.428513625,
+  "platform": "linux/arm64",
+  "python": "3.12.8",
+  "cpus_limit": 2,
+  "memory_limit_bytes": 1073741824,
+  "network_during_replay": "none",
+  "local_image_id": "sha256:ec03dcd14dece7e79d3af12b293b9092ffc7898c6bc7e8287f3d356cc150f76e",
+  "scope": "Recorded-evidence reanalysis and fresh Python replay; Node/Ruby/Java full experiment reruns are not included in this image check."
+}

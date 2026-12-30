@@ -1,0 +1,13 @@
+title = "billing-service config"
+owner = "platform-team"
+environment = "production"
+[server]
+host = "0.0.0.0"
+port = 8443
+max_connections = 10000
+[billing]
+currency = "USD"
+last_invoice_id = 9223372036854775807
+tax_rate = 0.0825
+[features]
+enabled = ["invoicing", "refunds", "webhooks"]

@@ -1,0 +1,10 @@
+# Recorded-evidence and Python replay only. Full Node/Ruby/Java studies need
+# the external runtime setup documented in the artifact README.
+FROM python:3.12.8-slim-bookworm@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0
+WORKDIR /artifact/conjdd
+COPY . /artifact/conjdd
+RUN apt-get update && apt-get install -y --no-install-recommends gcc libc6-dev && rm -rf /var/lib/apt/lists/*
+RUN python -m pip install --no-cache-dir --require-hashes -r requirements-revision6-hashed.lock && python -m pip install --no-deps .
+RUN python scripts/revision6_python_targets.py --replace
+ENV PYTHONPATH=/artifact/conjdd/src
+CMD ["python", "scripts/reproduce_ieee_revision6.py"]

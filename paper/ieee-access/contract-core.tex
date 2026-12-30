@@ -1,0 +1,27 @@
+\subsection{Formal obligations and certification scope}
+\label{sec:proofs}
+The following definitions separate construction, fidelity checking, and certification. These propositions state the framework's correctness obligations, including standard subsequence, memoization, and local-exhaustion properties; their role is to make the contract and its assumptions explicit. Extended proofs and resource derivations are in the Supplementary Methods.
+
+\textbf{Definition 1 (deletion trace and witness).} For the byte alphabet $\Sigma=\{0,\ldots,255\}$, let $x_0\in\Sigma^n$ be the original byte string and $x\in\Sigma^\ell$ a candidate, where $0\le\ell\le n$. A deletion trace is a strictly increasing sequence $I=(i_0,\ldots,i_{\ell-1})$ of original offsets in $[0,n)$ satisfying $x[j]=x_0[i_j]$ for every $0\le j<\ell$. A selected interval $[a,b)$, with $0\le a<b\le n$, survives intact when a consecutive subsequence of $I$ equals $(a,a+1,\ldots,b-1)$. Required recognized keys must additionally map their complete current CST spans to the original key intervals. Association and parent constraints require separate source-region checks.
+
+\textbf{Proposition 1 (trace soundness).} Implemented pair, token, and byte deletions preserve a valid deletion trace: each edit selects the same subsequence from bytes and offsets. Witness retention additionally requires the interval constraint. Reconstruction audits reject out-of-range, unordered, or byte-inconsistent offsets; genuine attribution assumes trustworthy producer traces.
+
+\textbf{Definition 2 (reference invariants).} Original node and edge identifiers form immutable sets $V_0,E_0$. An edge $e$ records its original key, child UID, and parent UID $(k_e,c_e,p_e)$. Retained identifiers must be unique members of those sets; edge key--child bindings, node kinds, and scalar runtime types remain unchanged. The optional parent invariant fixes each retained node's immediate original parent. Values and list indices are not fixed.
+
+\textbf{Proposition 2 (reference preservation).} The enabled tree operators preserve identifier membership, uniqueness, edge binding, and scalar type. Without hoisting, they also preserve immediate parents. Deletion removes units; rebuilding retains identifiers; scalar edits use the original type; collision-free hoisting moves existing edges but can change parents. These claims concern supported immutable reference states, not arbitrary caller mutations.
+
+\textbf{Proposition 3 (conditional local certificate).} Let $N(u)$ be the finite declared neighborhood of the committed state $u$. If every $v\in N(u)$ is tested, none satisfies $\phi_r(v)$, and no budget expires, then $u$ is operator-locally irreducible. This requires a total deterministic predicate, fixed renderer, consumers, fidelity constraint, and external context. The certificate identifies the irreducibility of that tested state under the declared individual operations.
+
+\textbf{Proposition 4 (cache congruence).} For a fixed deterministic context $c$, producer-state admissibility $P_c$, and cache key $k_c$, Boolean reuse is sound for all histories exactly when
+\[
+ k_c(s)=k_c(t)\ \Longrightarrow\ P_c(s)=P_c(t).
+\]
+Thus, byte keys can cache deterministic consumer observations but cannot cache complete trace-dependent admissibility when identical bytes have different source origins. Callback dependencies must be fixed or represented in the key.
+
+\textbf{Proposition 5 (representation transfer).} Let $B$ injectively map claimed source occurrences to reference units, preserving the claimed original type and parent relations. For each candidate $u$ and consumer $C$, let $A_{C,u}$ injectively align retained reference units with units in $C(r(u))$, preserving the claimed bindings, types, and required parents. Reference invariants transfer through these mappings only on their domains. Initial render stability alone does not establish $A_{C,u}$ for later candidates; ambiguous paths, aliases, and incompatible decoding require abstention.
+
+Construction invariants concern the reference tree. Checked source bridges and candidate-specific consumer checks are additional obligations. The 96 bridge fixtures and 720 native-type checks validate the measured instances of these transfer obligations. Local replay checks implementation conformance under the declared assumptions.
+
+\subsection{Resource accounting}
+\label{sec:complexity}
+Let $n$ be source bytes, $v$ reference units, $h$ depth, and $T(x)$ consumer cost. Deletion traces require $O(n)$ storage. Full origin paths and overlapping source audits can require $O(vh)$ and $O(nh)$ work, respectively; update/render and anchored comparisons can revisit nested structures. A byte certificate on length $n'$ tests $n'$ neighbors and can require $O(n'^2)$ materialization plus audit and consumer work. We therefore report requests, constraint attempts, actual invocations, memory, and verification separately. Supplementary Methods gives full bounds and separates verification cost from consumer and audit work.

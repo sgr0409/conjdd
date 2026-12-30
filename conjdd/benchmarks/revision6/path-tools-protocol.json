@@ -1,0 +1,2111 @@
+{
+  "cases": [
+    {
+      "fmt": "yaml",
+      "family": "parent-hoist",
+      "replicate": 0,
+      "original_b64": "c2VydmljZToKICBwb3J0OiA4MDgwCiAgbWVzc2FnZTogQlVHCmRhdGFiYXNlOgogIHBvcnQ6IDU0MzIKbm9pc2U6IDAKcGFkZGluZzogdW5yZWxhdGVkIDAwCg==",
+      "reducers": {
+        "flat-K": {
+          "text": "service:\nport:\nmessage: BUG",
+          "calls": 168,
+          "seconds": 0.009785667003598064,
+          "capped": false,
+          "certified": true,
+          "chars": 27,
+          "bytes": 27,
+          "constraint_attempts": 168,
+          "fidelity_rejections": 0,
+          "cst": {
+            "recognized_key_provenance": true,
+            "association": true,
+            "hierarchy": false,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "recognized_keys": 3,
+            "original_keys": 7
+          },
+          "valid": true,
+          "fidelity": {
+            "trace_valid": true,
+            "rows": [
+              {
+                "original_key_span": [
+                  0,
+                  7
+                ],
+                "source_occurrence": true,
+                "key_value_association": false,
+                "original_parent": true,
+                "scalar_type": null,
+                "old_type": "dict",
+                "new_type": "NoneType"
+              },
+              {
+                "original_key_span": [
+                  11,
+                  15
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": false,
+                "scalar_type": false,
+                "old_type": "int",
+                "new_type": "NoneType"
+              },
+              {
+                "original_key_span": [
+                  24,
+                  31
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": false,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              }
+            ],
+            "recognized_pairs": 3,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "source_occurrence": {
+              "verified": 3,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 3,
+              "violations": 1,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 3,
+              "violations": 2,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 2,
+              "violations": 1,
+              "unknown": 1
+            }
+          }
+        },
+        "CST-K": {
+          "text": "message: BUG",
+          "calls": 29,
+          "seconds": 0.0017781250062398612,
+          "capped": false,
+          "certified": true,
+          "chars": 12,
+          "bytes": 12,
+          "constraint_attempts": 50,
+          "fidelity_rejections": 21,
+          "cst": {
+            "recognized_key_provenance": true,
+            "association": true,
+            "hierarchy": false,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "recognized_keys": 1,
+            "original_keys": 7
+          },
+          "valid": true,
+          "fidelity": {
+            "trace_valid": true,
+            "rows": [
+              {
+                "original_key_span": [
+                  24,
+                  31
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": false,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              }
+            ],
+            "recognized_pairs": 1,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "source_occurrence": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 1,
+              "violations": 1,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "CST-strict": {
+          "text": "service:\n  port: 8\n  message: BUG\ndatabase:\n port: 2\nnoise: 0",
+          "calls": 29,
+          "seconds": 0.05828812497202307,
+          "capped": false,
+          "certified": true,
+          "chars": 61,
+          "bytes": 61,
+          "constraint_attempts": 474,
+          "fidelity_rejections": 445,
+          "cst": {
+            "recognized_key_provenance": true,
+            "association": true,
+            "hierarchy": true,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "recognized_keys": 6,
+            "original_keys": 7
+          },
+          "valid": true,
+          "fidelity": {
+            "trace_valid": true,
+            "rows": [
+              {
+                "original_key_span": [
+                  0,
+                  7
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": null,
+                "old_type": "dict",
+                "new_type": "dict"
+              },
+              {
+                "original_key_span": [
+                  11,
+                  15
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "int",
+                "new_type": "int"
+              },
+              {
+                "original_key_span": [
+                  24,
+                  31
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              },
+              {
+                "original_key_span": [
+                  37,
+                  45
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": null,
+                "old_type": "dict",
+                "new_type": "dict"
+              },
+              {
+                "original_key_span": [
+                  49,
+                  53
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "int",
+                "new_type": "int"
+              },
+              {
+                "original_key_span": [
+                  60,
+                  65
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "int",
+                "new_type": "int"
+              }
+            ],
+            "recognized_pairs": 6,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "source_occurrence": {
+              "verified": 6,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 6,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 6,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 4,
+              "violations": 0,
+              "unknown": 2
+            }
+          }
+        },
+        "tree-hoist": {
+          "text": "message: BUG\n",
+          "calls": 31,
+          "seconds": 0.0025985839893110096,
+          "renderer_seconds": 0.0012182078207843006,
+          "render_calls": 33,
+          "component_calls": {
+            "initial": 1,
+            "structural": 10,
+            "scalar": 6,
+            "verify-neighborhood": 7,
+            "certificate": 7
+          },
+          "events": [
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                15,
+                28,
+                10
+              ],
+              "after": [
+                11,
+                24,
+                7
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                11,
+                24,
+                7
+              ],
+              "after": [
+                9,
+                23,
+                6
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                9,
+                23,
+                6
+              ],
+              "after": [
+                7,
+                9,
+                5
+              ]
+            },
+            {
+              "operation": "hoist",
+              "uid": 2,
+              "source_path": [
+                "service"
+              ],
+              "before": [
+                7,
+                9,
+                5
+              ],
+              "after": [
+                5,
+                9,
+                2
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                5,
+                9,
+                2
+              ],
+              "after": [
+                3,
+                5,
+                1
+              ]
+            }
+          ],
+          "provenance": {
+            "node_provenance": true,
+            "key_value_binding": true,
+            "scalar_type": true,
+            "original_parent": false,
+            "retained_nodes": 2,
+            "retained_edges": 1,
+            "source_paths": {
+              "0": [],
+              "6": [
+                "service",
+                "message"
+              ]
+            }
+          },
+          "certified": true,
+          "capped": false,
+          "nodes": 3,
+          "chars": 13,
+          "bytes": 13,
+          "initial_chars": 91,
+          "config": {
+            "hoist": true,
+            "reflow": false,
+            "post_window": 4,
+            "scalars": true,
+            "numbers": true,
+            "strategy": "ddmin",
+            "hierarchical": false,
+            "max_calls": 2000
+          },
+          "rendered_reference_matches_internal": true,
+          "valid": true,
+          "fidelity": {
+            "source_occurrence": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 2,
+              "violations": 1,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scope": "unique source key paths bridged to internal identities; emitted parser types separately checked"
+          }
+        },
+        "tree-parent": {
+          "text": "service:\n  message: BUG\n",
+          "calls": 33,
+          "seconds": 0.0033376250066794455,
+          "renderer_seconds": 0.001442501845303923,
+          "render_calls": 35,
+          "component_calls": {
+            "initial": 1,
+            "structural": 10,
+            "scalar": 6,
+            "verify-neighborhood": 8,
+            "certificate": 8
+          },
+          "events": [
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                15,
+                28,
+                10
+              ],
+              "after": [
+                11,
+                24,
+                7
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                11,
+                24,
+                7
+              ],
+              "after": [
+                9,
+                23,
+                6
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                9,
+                23,
+                6
+              ],
+              "after": [
+                7,
+                9,
+                5
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 2,
+              "source_path": [
+                "service"
+              ],
+              "before": [
+                7,
+                9,
+                5
+              ],
+              "after": [
+                5,
+                5,
+                3
+              ]
+            }
+          ],
+          "provenance": {
+            "node_provenance": true,
+            "key_value_binding": true,
+            "scalar_type": true,
+            "original_parent": true,
+            "retained_nodes": 3,
+            "retained_edges": 2,
+            "source_paths": {
+              "0": [],
+              "2": [
+                "service"
+              ],
+              "6": [
+                "service",
+                "message"
+              ]
+            }
+          },
+          "certified": true,
+          "capped": false,
+          "nodes": 5,
+          "chars": 24,
+          "bytes": 24,
+          "initial_chars": 91,
+          "config": {
+            "hoist": false,
+            "reflow": false,
+            "post_window": 4,
+            "scalars": true,
+            "numbers": true,
+            "strategy": "ddmin",
+            "hierarchical": false,
+            "max_calls": 2000
+          },
+          "rendered_reference_matches_internal": true,
+          "valid": true,
+          "fidelity": {
+            "source_occurrence": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 3,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scope": "unique source key paths bridged to internal identities; emitted parser types separately checked"
+          }
+        }
+      }
+    },
+    {
+      "fmt": "yaml",
+      "family": "value-root-kind",
+      "replicate": 0,
+      "original_b64": "cmVxdWlyZWQ6CiAgcGF5bG9hZDogQlVHCm90aGVyOgogIHBheWxvYWQ6IHVudXNlZApub2lzZTogMApwYWRkaW5nOiB1bnJlbGF0ZWQgMDAK",
+      "reducers": {
+        "flat-K": {
+          "text": "required: BUG\nother:",
+          "calls": 127,
+          "seconds": 0.0057985419989563525,
+          "capped": false,
+          "certified": true,
+          "chars": 20,
+          "bytes": 20,
+          "constraint_attempts": 127,
+          "fidelity_rejections": 0,
+          "cst": {
+            "recognized_key_provenance": true,
+            "association": true,
+            "hierarchy": true,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "recognized_keys": 2,
+            "original_keys": 6
+          },
+          "valid": true,
+          "fidelity": {
+            "trace_valid": true,
+            "rows": [
+              {
+                "original_key_span": [
+                  0,
+                  8
+                ],
+                "source_occurrence": true,
+                "key_value_association": false,
+                "original_parent": true,
+                "scalar_type": null,
+                "old_type": "dict",
+                "new_type": "str"
+              },
+              {
+                "original_key_span": [
+                  25,
+                  30
+                ],
+                "source_occurrence": true,
+                "key_value_association": false,
+                "original_parent": true,
+                "scalar_type": null,
+                "old_type": "dict",
+                "new_type": "NoneType"
+              }
+            ],
+            "recognized_pairs": 2,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "source_occurrence": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 2,
+              "violations": 2,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 0,
+              "violations": 0,
+              "unknown": 2
+            }
+          }
+        },
+        "CST-K": {
+          "text": "payload: BUG",
+          "calls": 31,
+          "seconds": 0.0016189580201171339,
+          "capped": false,
+          "certified": true,
+          "chars": 12,
+          "bytes": 12,
+          "constraint_attempts": 54,
+          "fidelity_rejections": 23,
+          "cst": {
+            "recognized_key_provenance": true,
+            "association": true,
+            "hierarchy": false,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "recognized_keys": 1,
+            "original_keys": 6
+          },
+          "valid": true,
+          "fidelity": {
+            "trace_valid": true,
+            "rows": [
+              {
+                "original_key_span": [
+                  12,
+                  19
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": false,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              }
+            ],
+            "recognized_pairs": 1,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "source_occurrence": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 1,
+              "violations": 1,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "CST-strict": {
+          "text": "required:\n payload: BUG\nother:\n payload: u",
+          "calls": 21,
+          "seconds": 0.023964541032910347,
+          "capped": false,
+          "certified": true,
+          "chars": 42,
+          "bytes": 42,
+          "constraint_attempts": 240,
+          "fidelity_rejections": 219,
+          "cst": {
+            "recognized_key_provenance": true,
+            "association": true,
+            "hierarchy": true,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "recognized_keys": 4,
+            "original_keys": 6
+          },
+          "valid": true,
+          "fidelity": {
+            "trace_valid": true,
+            "rows": [
+              {
+                "original_key_span": [
+                  0,
+                  8
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": null,
+                "old_type": "dict",
+                "new_type": "dict"
+              },
+              {
+                "original_key_span": [
+                  12,
+                  19
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              },
+              {
+                "original_key_span": [
+                  25,
+                  30
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": null,
+                "old_type": "dict",
+                "new_type": "dict"
+              },
+              {
+                "original_key_span": [
+                  34,
+                  41
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              }
+            ],
+            "recognized_pairs": 4,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "source_occurrence": {
+              "verified": 4,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 4,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 4,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 2
+            }
+          }
+        },
+        "tree-hoist": {
+          "text": "payload: BUG\n",
+          "calls": 30,
+          "seconds": 0.002318624989129603,
+          "renderer_seconds": 0.0010634561185725033,
+          "render_calls": 32,
+          "component_calls": {
+            "initial": 1,
+            "structural": 9,
+            "scalar": 6,
+            "verify-neighborhood": 7,
+            "certificate": 7
+          },
+          "events": [
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                13,
+                28,
+                8
+              ],
+              "after": [
+                9,
+                20,
+                5
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                9,
+                20,
+                5
+              ],
+              "after": [
+                7,
+                19,
+                4
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                7,
+                19,
+                4
+              ],
+              "after": [
+                5,
+                5,
+                3
+              ]
+            },
+            {
+              "operation": "hoist",
+              "uid": 2,
+              "source_path": [
+                "required"
+              ],
+              "before": [
+                5,
+                5,
+                3
+              ],
+              "after": [
+                3,
+                5,
+                1
+              ]
+            }
+          ],
+          "provenance": {
+            "node_provenance": true,
+            "key_value_binding": true,
+            "scalar_type": true,
+            "original_parent": false,
+            "retained_nodes": 2,
+            "retained_edges": 1,
+            "source_paths": {
+              "0": [],
+              "4": [
+                "required",
+                "payload"
+              ]
+            }
+          },
+          "certified": true,
+          "capped": false,
+          "nodes": 3,
+          "chars": 13,
+          "bytes": 13,
+          "initial_chars": 81,
+          "config": {
+            "hoist": true,
+            "reflow": false,
+            "post_window": 4,
+            "scalars": true,
+            "numbers": true,
+            "strategy": "ddmin",
+            "hierarchical": false,
+            "max_calls": 2000
+          },
+          "rendered_reference_matches_internal": true,
+          "valid": true,
+          "fidelity": {
+            "source_occurrence": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 2,
+              "violations": 1,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scope": "unique source key paths bridged to internal identities; emitted parser types separately checked"
+          }
+        },
+        "tree-parent": {
+          "text": "required:\n  payload: BUG\n",
+          "calls": 31,
+          "seconds": 0.0030800410313531756,
+          "renderer_seconds": 0.0013393760309554636,
+          "render_calls": 33,
+          "component_calls": {
+            "initial": 1,
+            "structural": 8,
+            "scalar": 6,
+            "verify-neighborhood": 8,
+            "certificate": 8
+          },
+          "events": [
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                13,
+                28,
+                8
+              ],
+              "after": [
+                9,
+                20,
+                5
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                9,
+                20,
+                5
+              ],
+              "after": [
+                7,
+                19,
+                4
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                7,
+                19,
+                4
+              ],
+              "after": [
+                5,
+                5,
+                3
+              ]
+            }
+          ],
+          "provenance": {
+            "node_provenance": true,
+            "key_value_binding": true,
+            "scalar_type": true,
+            "original_parent": true,
+            "retained_nodes": 3,
+            "retained_edges": 2,
+            "source_paths": {
+              "0": [],
+              "2": [
+                "required"
+              ],
+              "4": [
+                "required",
+                "payload"
+              ]
+            }
+          },
+          "certified": true,
+          "capped": false,
+          "nodes": 5,
+          "chars": 25,
+          "bytes": 25,
+          "initial_chars": 81,
+          "config": {
+            "hoist": false,
+            "reflow": false,
+            "post_window": 4,
+            "scalars": true,
+            "numbers": true,
+            "strategy": "ddmin",
+            "hierarchical": false,
+            "max_calls": 2000
+          },
+          "rendered_reference_matches_internal": true,
+          "valid": true,
+          "fidelity": {
+            "source_occurrence": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 3,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scope": "unique source key paths bridged to internal identities; emitted parser types separately checked"
+          }
+        }
+      }
+    },
+    {
+      "fmt": "yaml",
+      "family": "scalar-type",
+      "replicate": 0,
+      "original_b64": "cmVxdWlyZWQ6IEJVRwptZWFzdXJlOiAxMDAwLjAKbm9pc2U6IDAKcGFkZGluZzogdW5yZWxhdGVkIDAwCg==",
+      "reducers": {
+        "flat-K": {
+          "text": "required: BUG\nmeasure:\nnoise:\npadding:",
+          "calls": 259,
+          "seconds": 0.01669666700763628,
+          "capped": false,
+          "certified": true,
+          "chars": 38,
+          "bytes": 38,
+          "constraint_attempts": 259,
+          "fidelity_rejections": 0,
+          "cst": {
+            "recognized_key_provenance": true,
+            "association": true,
+            "hierarchy": true,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "recognized_keys": 4,
+            "original_keys": 4
+          },
+          "valid": true,
+          "fidelity": {
+            "trace_valid": true,
+            "rows": [
+              {
+                "original_key_span": [
+                  0,
+                  8
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              },
+              {
+                "original_key_span": [
+                  14,
+                  21
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": false,
+                "old_type": "float",
+                "new_type": "NoneType"
+              },
+              {
+                "original_key_span": [
+                  30,
+                  35
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": false,
+                "old_type": "int",
+                "new_type": "NoneType"
+              },
+              {
+                "original_key_span": [
+                  39,
+                  46
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": false,
+                "old_type": "str",
+                "new_type": "NoneType"
+              }
+            ],
+            "recognized_pairs": 4,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "source_occurrence": {
+              "verified": 4,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 4,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 4,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 4,
+              "violations": 3,
+              "unknown": 0
+            }
+          }
+        },
+        "CST-K": {
+          "text": "required: BUG\nmeasure:",
+          "calls": 59,
+          "seconds": 0.003482417028862983,
+          "capped": false,
+          "certified": true,
+          "chars": 22,
+          "bytes": 22,
+          "constraint_attempts": 107,
+          "fidelity_rejections": 48,
+          "cst": {
+            "recognized_key_provenance": true,
+            "association": true,
+            "hierarchy": true,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "recognized_keys": 2,
+            "original_keys": 4
+          },
+          "valid": true,
+          "fidelity": {
+            "trace_valid": true,
+            "rows": [
+              {
+                "original_key_span": [
+                  0,
+                  8
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              },
+              {
+                "original_key_span": [
+                  14,
+                  21
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": false,
+                "old_type": "float",
+                "new_type": "NoneType"
+              }
+            ],
+            "recognized_pairs": 2,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "source_occurrence": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 2,
+              "violations": 1,
+              "unknown": 0
+            }
+          }
+        },
+        "CST-strict": {
+          "text": "required: BUG\nmeasure: 0.",
+          "calls": 22,
+          "seconds": 0.006594791018869728,
+          "capped": false,
+          "certified": true,
+          "chars": 25,
+          "bytes": 25,
+          "constraint_attempts": 149,
+          "fidelity_rejections": 127,
+          "cst": {
+            "recognized_key_provenance": true,
+            "association": true,
+            "hierarchy": true,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "recognized_keys": 2,
+            "original_keys": 4
+          },
+          "valid": true,
+          "fidelity": {
+            "trace_valid": true,
+            "rows": [
+              {
+                "original_key_span": [
+                  0,
+                  8
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              },
+              {
+                "original_key_span": [
+                  14,
+                  21
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "float",
+                "new_type": "float"
+              }
+            ],
+            "recognized_pairs": 2,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "source_occurrence": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "tree-hoist": {
+          "text": "required: BUG\nmeasure: 0.0\n",
+          "calls": 41,
+          "seconds": 0.004210791026707739,
+          "renderer_seconds": 0.0017802519141696393,
+          "render_calls": 43,
+          "component_calls": {
+            "initial": 1,
+            "structural": 10,
+            "scalar": 12,
+            "numeric": 2,
+            "verify-neighborhood": 8,
+            "certificate": 8
+          },
+          "events": [
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                9,
+                26,
+                4
+              ],
+              "after": [
+                7,
+                25,
+                3
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                7,
+                25,
+                3
+              ],
+              "after": [
+                5,
+                11,
+                2
+              ]
+            },
+            {
+              "operation": "numeric",
+              "uid": 4,
+              "source_path": [
+                "measure"
+              ],
+              "before": [
+                5,
+                11,
+                2
+              ],
+              "after": [
+                5,
+                8,
+                2
+              ]
+            }
+          ],
+          "provenance": {
+            "node_provenance": true,
+            "key_value_binding": true,
+            "scalar_type": true,
+            "original_parent": true,
+            "retained_nodes": 3,
+            "retained_edges": 2,
+            "source_paths": {
+              "0": [],
+              "2": [
+                "required"
+              ],
+              "4": [
+                "measure"
+              ]
+            }
+          },
+          "certified": true,
+          "capped": false,
+          "nodes": 5,
+          "chars": 27,
+          "bytes": 27,
+          "initial_chars": 61,
+          "config": {
+            "hoist": true,
+            "reflow": false,
+            "post_window": 4,
+            "scalars": true,
+            "numbers": true,
+            "strategy": "ddmin",
+            "hierarchical": false,
+            "max_calls": 2000
+          },
+          "rendered_reference_matches_internal": true,
+          "valid": true,
+          "fidelity": {
+            "source_occurrence": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 3,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scope": "unique source key paths bridged to internal identities; emitted parser types separately checked"
+          }
+        },
+        "tree-parent": {
+          "text": "required: BUG\nmeasure: 0.0\n",
+          "calls": 41,
+          "seconds": 0.004119042016100138,
+          "renderer_seconds": 0.0017361689824610949,
+          "render_calls": 43,
+          "component_calls": {
+            "initial": 1,
+            "structural": 10,
+            "scalar": 12,
+            "numeric": 2,
+            "verify-neighborhood": 8,
+            "certificate": 8
+          },
+          "events": [
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                9,
+                26,
+                4
+              ],
+              "after": [
+                7,
+                25,
+                3
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                7,
+                25,
+                3
+              ],
+              "after": [
+                5,
+                11,
+                2
+              ]
+            },
+            {
+              "operation": "numeric",
+              "uid": 4,
+              "source_path": [
+                "measure"
+              ],
+              "before": [
+                5,
+                11,
+                2
+              ],
+              "after": [
+                5,
+                8,
+                2
+              ]
+            }
+          ],
+          "provenance": {
+            "node_provenance": true,
+            "key_value_binding": true,
+            "scalar_type": true,
+            "original_parent": true,
+            "retained_nodes": 3,
+            "retained_edges": 2,
+            "source_paths": {
+              "0": [],
+              "2": [
+                "required"
+              ],
+              "4": [
+                "measure"
+              ]
+            }
+          },
+          "certified": true,
+          "capped": false,
+          "nodes": 5,
+          "chars": 27,
+          "bytes": 27,
+          "initial_chars": 61,
+          "config": {
+            "hoist": false,
+            "reflow": false,
+            "post_window": 4,
+            "scalars": true,
+            "numbers": true,
+            "strategy": "ddmin",
+            "hierarchical": false,
+            "max_calls": 2000
+          },
+          "rendered_reference_matches_internal": true,
+          "valid": true,
+          "fidelity": {
+            "source_occurrence": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 3,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scope": "unique source key paths bridged to internal identities; emitted parser types separately checked"
+          }
+        }
+      }
+    },
+    {
+      "fmt": "yaml",
+      "family": "repeated-names",
+      "replicate": 0,
+      "original_b64": "bGVmdDoKICB0b2tlbjogQlVHCnJpZ2h0OgogIHRva2VuOiAnMCcKbm9pc2U6IDAKcGFkZGluZzogdW5yZWxhdGVkIDAwCg==",
+      "reducers": {
+        "flat-K": {
+          "text": "token: BUG",
+          "calls": 38,
+          "seconds": 0.0013894169824197888,
+          "capped": false,
+          "certified": true,
+          "chars": 10,
+          "bytes": 10,
+          "constraint_attempts": 38,
+          "fidelity_rejections": 0,
+          "cst": {
+            "recognized_key_provenance": true,
+            "association": true,
+            "hierarchy": false,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "recognized_keys": 1,
+            "original_keys": 6
+          },
+          "valid": true,
+          "fidelity": {
+            "trace_valid": true,
+            "rows": [
+              {
+                "original_key_span": [
+                  8,
+                  13
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": false,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              }
+            ],
+            "recognized_pairs": 1,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "source_occurrence": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 1,
+              "violations": 1,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "CST-K": {
+          "text": "token: BUG",
+          "calls": 32,
+          "seconds": 0.00152133300434798,
+          "capped": false,
+          "certified": true,
+          "chars": 10,
+          "bytes": 10,
+          "constraint_attempts": 49,
+          "fidelity_rejections": 17,
+          "cst": {
+            "recognized_key_provenance": true,
+            "association": true,
+            "hierarchy": false,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "recognized_keys": 1,
+            "original_keys": 6
+          },
+          "valid": true,
+          "fidelity": {
+            "trace_valid": true,
+            "rows": [
+              {
+                "original_key_span": [
+                  8,
+                  13
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": false,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              }
+            ],
+            "recognized_pairs": 1,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "source_occurrence": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 1,
+              "violations": 1,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "CST-strict": {
+          "text": "left:\n token: BUG\nright:\n token: 0'\nnoise: 0\npadding: u",
+          "calls": 21,
+          "seconds": 0.0447633340372704,
+          "capped": false,
+          "certified": true,
+          "chars": 55,
+          "bytes": 55,
+          "constraint_attempts": 355,
+          "fidelity_rejections": 334,
+          "cst": {
+            "recognized_key_provenance": true,
+            "association": true,
+            "hierarchy": true,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "recognized_keys": 6,
+            "original_keys": 6
+          },
+          "valid": true,
+          "fidelity": {
+            "trace_valid": true,
+            "rows": [
+              {
+                "original_key_span": [
+                  0,
+                  4
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": null,
+                "old_type": "dict",
+                "new_type": "dict"
+              },
+              {
+                "original_key_span": [
+                  8,
+                  13
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              },
+              {
+                "original_key_span": [
+                  19,
+                  24
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": null,
+                "old_type": "dict",
+                "new_type": "dict"
+              },
+              {
+                "original_key_span": [
+                  28,
+                  33
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              },
+              {
+                "original_key_span": [
+                  39,
+                  44
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "int",
+                "new_type": "int"
+              },
+              {
+                "original_key_span": [
+                  48,
+                  55
+                ],
+                "source_occurrence": true,
+                "key_value_association": true,
+                "original_parent": true,
+                "scalar_type": true,
+                "old_type": "str",
+                "new_type": "str"
+              }
+            ],
+            "recognized_pairs": 6,
+            "original_cst_error": false,
+            "result_cst_error": false,
+            "source_occurrence": {
+              "verified": 6,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 6,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 6,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 4,
+              "violations": 0,
+              "unknown": 2
+            }
+          }
+        },
+        "tree-hoist": {
+          "text": "token: BUG\n",
+          "calls": 30,
+          "seconds": 0.0022700419649481773,
+          "renderer_seconds": 0.0010289610945619643,
+          "render_calls": 32,
+          "component_calls": {
+            "initial": 1,
+            "structural": 9,
+            "scalar": 6,
+            "verify-neighborhood": 7,
+            "certificate": 7
+          },
+          "events": [
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                13,
+                23,
+                8
+              ],
+              "after": [
+                9,
+                20,
+                5
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                9,
+                20,
+                5
+              ],
+              "after": [
+                7,
+                19,
+                4
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                7,
+                19,
+                4
+              ],
+              "after": [
+                5,
+                5,
+                3
+              ]
+            },
+            {
+              "operation": "hoist",
+              "uid": 2,
+              "source_path": [
+                "left"
+              ],
+              "before": [
+                5,
+                5,
+                3
+              ],
+              "after": [
+                3,
+                5,
+                1
+              ]
+            }
+          ],
+          "provenance": {
+            "node_provenance": true,
+            "key_value_binding": true,
+            "scalar_type": true,
+            "original_parent": false,
+            "retained_nodes": 2,
+            "retained_edges": 1,
+            "source_paths": {
+              "0": [],
+              "4": [
+                "left",
+                "token"
+              ]
+            }
+          },
+          "certified": true,
+          "capped": false,
+          "nodes": 3,
+          "chars": 11,
+          "bytes": 11,
+          "initial_chars": 70,
+          "config": {
+            "hoist": true,
+            "reflow": false,
+            "post_window": 4,
+            "scalars": true,
+            "numbers": true,
+            "strategy": "ddmin",
+            "hierarchical": false,
+            "max_calls": 2000
+          },
+          "rendered_reference_matches_internal": true,
+          "valid": true,
+          "fidelity": {
+            "source_occurrence": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 2,
+              "violations": 1,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scope": "unique source key paths bridged to internal identities; emitted parser types separately checked"
+          }
+        },
+        "tree-parent": {
+          "text": "left:\n  token: BUG\n",
+          "calls": 31,
+          "seconds": 0.0029603340080939233,
+          "renderer_seconds": 0.0012787060695700347,
+          "render_calls": 33,
+          "component_calls": {
+            "initial": 1,
+            "structural": 8,
+            "scalar": 6,
+            "verify-neighborhood": 8,
+            "certificate": 8
+          },
+          "events": [
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                13,
+                23,
+                8
+              ],
+              "after": [
+                9,
+                20,
+                5
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                9,
+                20,
+                5
+              ],
+              "after": [
+                7,
+                19,
+                4
+              ]
+            },
+            {
+              "operation": "drop",
+              "uid": 0,
+              "source_path": [],
+              "before": [
+                7,
+                19,
+                4
+              ],
+              "after": [
+                5,
+                5,
+                3
+              ]
+            }
+          ],
+          "provenance": {
+            "node_provenance": true,
+            "key_value_binding": true,
+            "scalar_type": true,
+            "original_parent": true,
+            "retained_nodes": 3,
+            "retained_edges": 2,
+            "source_paths": {
+              "0": [],
+              "2": [
+                "left"
+              ],
+              "4": [
+                "left",
+                "token"
+              ]
+            }
+          },
+          "certified": true,
+          "capped": false,
+          "nodes": 5,
+          "chars": 19,
+          "bytes": 19,
+          "initial_chars": 70,
+          "config": {
+            "hoist": false,
+            "reflow": false,
+            "post_window": 4,
+            "scalars": true,
+            "numbers": true,
+            "strategy": "ddmin",
+            "hierarchical": false,
+            "max_calls": 2000
+          },
+          "rendered_reference_matches_internal": true,
+          "valid": true,
+          "fidelity": {
+            "source_occurrence": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "key_value_association": {
+              "verified": 2,
+              "violations": 0,
+              "unknown": 0
+            },
+            "original_parent": {
+              "verified": 3,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scalar_type": {
+              "verified": 1,
+              "violations": 0,
+              "unknown": 0
+            },
+            "scope": "unique source key paths bridged to internal identities; emitted parser types separately checked"
+          }
+        }
+      }
+    },
+    {
+      "fmt": "json",
+      "family": "json-depth-4",
+      "original_b64": "eyJ3cmFwcGVyIjp7IndyYXBwZXIiOnsid3JhcHBlciI6eyJ3cmFwcGVyIjp7IncwIjoiQlVHIiwidHlwZWQiOjEyMy40NSwicGFkZGluZyI6ImNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHQifX19fX0="
+    },
+    {
+      "fmt": "json",
+      "family": "json-width-4",
+      "original_b64": "eyJ3MCI6IkJVRyIsInR5cGVkIjoxMjMuNDUsInBhZGRpbmciOiJjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Iiwibm9pc2UwIjowLCJub2lzZTEiOjEsIm5vaXNlMiI6Miwibm9pc2UzIjozfQ=="
+    },
+    {
+      "fmt": "json",
+      "family": "json-collection-4",
+      "original_b64": "eyJ3MCI6IkJVRyIsInR5cGVkIjoxMjMuNDUsInBhZGRpbmciOiJjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0IiwiaXRlbXMiOlswLDEsMiwzXX0="
+    },
+    {
+      "fmt": "json",
+      "family": "json-witnesses-4",
+      "original_b64": "eyJ3MCI6IkJVRyIsIncxIjoiQlVHMSIsIncyIjoiQlVHMiIsInczIjoiQlVHMyIsInR5cGVkIjoxMjMuNDUsInBhZGRpbmciOiJjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0In0="
+    },
+    {
+      "fmt": "json",
+      "family": "json-witnesses-16",
+      "original_b64": "eyJ3MCI6IkJVRyIsIncxIjoiQlVHMSIsIncyIjoiQlVHMiIsInczIjoiQlVHMyIsInc0IjoiQlVHNCIsInc1IjoiQlVHNSIsInc2IjoiQlVHNiIsInc3IjoiQlVHNyIsInc4IjoiQlVHOCIsInc5IjoiQlVHOSIsIncxMCI6IkJVRzEwIiwidzExIjoiQlVHMTEiLCJ3MTIiOiJCVUcxMiIsIncxMyI6IkJVRzEzIiwidzE0IjoiQlVHMTQiLCJ3MTUiOiJCVUcxNSIsInR5cGVkIjoxMjMuNDUsInBhZGRpbmciOiJjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0In0="
+    },
+    {
+      "fmt": "yaml",
+      "family": "yaml-depth-4",
+      "original_b64": "d3JhcHBlcjoKICB3cmFwcGVyOgogICAgd3JhcHBlcjoKICAgICAgd3JhcHBlcjoKICAgICAgICB3MDogQlVHCiAgICAgICAgdHlwZWQ6IDEyMy40NQogICAgICAgIHBhZGRpbmc6IGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHQK"
+    },
+    {
+      "fmt": "yaml",
+      "family": "yaml-width-4",
+      "original_b64": "dzA6IEJVRwp0eXBlZDogMTIzLjQ1CnBhZGRpbmc6IGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHQKbm9pc2UwOiAwCm5vaXNlMTogMQpub2lzZTI6IDIKbm9pc2UzOiAzCg=="
+    },
+    {
+      "fmt": "yaml",
+      "family": "yaml-collection-4",
+      "original_b64": "dzA6IEJVRwp0eXBlZDogMTIzLjQ1CnBhZGRpbmc6IGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHQKaXRlbXM6Ci0gMAotIDEKLSAyCi0gMwo="
+    },
+    {
+      "fmt": "yaml",
+      "family": "yaml-witnesses-4",
+      "original_b64": "dzA6IEJVRwp3MTogQlVHMQp3MjogQlVHMgp3MzogQlVHMwp0eXBlZDogMTIzLjQ1CnBhZGRpbmc6IGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHQK"
+    },
+    {
+      "fmt": "yaml",
+      "family": "yaml-witnesses-16",
+      "original_b64": "dzA6IEJVRwp3MTogQlVHMQp3MjogQlVHMgp3MzogQlVHMwp3NDogQlVHNAp3NTogQlVHNQp3NjogQlVHNgp3NzogQlVHNwp3ODogQlVHOAp3OTogQlVHOQp3MTA6IEJVRzEwCncxMTogQlVHMTEKdzEyOiBCVUcxMgp3MTM6IEJVRzEzCncxNDogQlVHMTQKdzE1OiBCVUcxNQp0eXBlZDogMTIzLjQ1CnBhZGRpbmc6IGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHRjb250ZXh0Y29udGV4dGNvbnRleHQK"
+    }
+  ],
+  "selection": "four previous YAML fixtures followed by frozen scalability-manifest order over small width/collection/witness/depth tasks, first sixteen total; normalize BUG0 to the common BUG sentinel before freezing; no new bug claim",
+  "budget": 256,
+  "wall_limit_seconds": 20
+}

@@ -1,0 +1,98 @@
+{
+  "cases": [
+    {
+      "padding": 0,
+      "raw_b64": "eyJpcnJlbGV2YW50IjogIiIsICJjYXVzZSI6ICJCVUciLCAiYWx0ZXJuYXRpdmUiOiAiQlVHIn0=",
+      "witness_rule": "first original key/value field, deliberately irrelevant to the declared cause assertion",
+      "methods": {
+        "ordinary": {
+          "bytes": 21,
+          "assertion_retained": false,
+          "witness_retained": false,
+          "calls": 68,
+          "result_b64": "eyJhbHRlcm5hdGl2ZSI6IkJVRyJ9",
+          "certified": true
+        },
+        "source-irrelevant": {
+          "bytes": 38,
+          "assertion_retained": false,
+          "witness_retained": true,
+          "calls": 72,
+          "result_b64": "eyJpcnJlbGV2YW50IjogIiIsImFsdGVybmF0aXZlIjoiQlVHIn0=",
+          "certified": true
+        },
+        "assertion": {
+          "bytes": 15,
+          "assertion_retained": true,
+          "witness_retained": false,
+          "calls": 67,
+          "result_b64": "eyJjYXVzZSI6IkJVRyJ9",
+          "certified": true
+        }
+      }
+    },
+    {
+      "padding": 16,
+      "raw_b64": "eyJpcnJlbGV2YW50IjogInh4eHh4eHh4eHh4eHh4eHgiLCAiY2F1c2UiOiAiQlVHIiwgImFsdGVybmF0aXZlIjogIkJVRyJ9",
+      "witness_rule": "first original key/value field, deliberately irrelevant to the declared cause assertion",
+      "methods": {
+        "ordinary": {
+          "bytes": 21,
+          "assertion_retained": false,
+          "witness_retained": false,
+          "calls": 68,
+          "result_b64": "eyJhbHRlcm5hdGl2ZSI6IkJVRyJ9",
+          "certified": true
+        },
+        "source-irrelevant": {
+          "bytes": 54,
+          "assertion_retained": false,
+          "witness_retained": true,
+          "calls": 69,
+          "result_b64": "eyJpcnJlbGV2YW50IjogInh4eHh4eHh4eHh4eHh4eHgiLCJhbHRlcm5hdGl2ZSI6IkJVRyJ9",
+          "certified": true
+        },
+        "assertion": {
+          "bytes": 15,
+          "assertion_retained": true,
+          "witness_retained": false,
+          "calls": 67,
+          "result_b64": "eyJjYXVzZSI6IkJVRyJ9",
+          "certified": true
+        }
+      }
+    },
+    {
+      "padding": 128,
+      "raw_b64": "eyJpcnJlbGV2YW50IjogInh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4IiwgImNhdXNlIjogIkJVRyIsICJhbHRlcm5hdGl2ZSI6ICJCVUcifQ==",
+      "witness_rule": "first original key/value field, deliberately irrelevant to the declared cause assertion",
+      "methods": {
+        "ordinary": {
+          "bytes": 21,
+          "assertion_retained": false,
+          "witness_retained": false,
+          "calls": 68,
+          "result_b64": "eyJhbHRlcm5hdGl2ZSI6IkJVRyJ9",
+          "certified": true
+        },
+        "source-irrelevant": {
+          "bytes": 166,
+          "assertion_retained": false,
+          "witness_retained": true,
+          "calls": 72,
+          "result_b64": "eyJpcnJlbGV2YW50IjogInh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4IiwiYWx0ZXJuYXRpdmUiOiJCVUcifQ==",
+          "certified": true
+        },
+        "assertion": {
+          "bytes": 15,
+          "assertion_retained": true,
+          "witness_retained": false,
+          "calls": 67,
+          "result_b64": "eyJjYXVzZSI6IkJVRyJ9",
+          "certified": true
+        }
+      }
+    }
+  ],
+  "scope": "Designed counterexamples, not software defects. A retained arbitrary source interval is not sufficient to retain an independently specified assertion."
+}

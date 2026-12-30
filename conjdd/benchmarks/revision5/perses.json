@@ -1,0 +1,227 @@
+{
+  "jar_sha256": "196ef7a7c5ee668f89335fc558d4588dd249f821c4e9ac08a892b448aa08da89",
+  "release": "v2.8",
+  "release_url": "https://github.com/uw-pluverse/perses/releases/download/v2.8/perses_deploy.jar",
+  "cases": [
+    {
+      "family": "parent-hoist",
+      "original_b64": "c2VydmljZToKICBwb3J0OiA4MDgwCiAgbWVzc2FnZTogQlVHCmRhdGFiYXNlOgogIHBvcnQ6IDU0MzIKbm9pc2U6IDAKcGFkZGluZzogdW5yZWxhdGVkIDAwCg==",
+      "contract": "retained unique key/index paths, native types, BUG; no occurrence-span claim",
+      "budget": 256,
+      "methods": {
+        "Perses": {
+          "bytes": 24,
+          "result_b64": "c2VydmljZToKIG1lc3NhZ2U6ICJCVUci",
+          "calls": 142,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 1.5422850829781964,
+          "error": null,
+          "pre_finish_calls": 30,
+          "external_attempts": 30,
+          "frontend": "jackson-yaml with YAML_FORMAT",
+          "query_cache": false
+        },
+        "CST-path": {
+          "bytes": 78,
+          "result_b64": "c2VydmljZToKICBwb3J0OiA4MDgwCiAgbWVzc2FnZTogQlVHCmRhdGFiYXNlOgogIHBvcnQ6IDAKcGFkZGluZzogdW5yZWxhdGVkIDAw",
+          "calls": 256,
+          "valid": true,
+          "capped": true,
+          "certified_byte_finish": false,
+          "wall_seconds": 0.02248033304931596,
+          "error": null,
+          "pre_finish_calls": 256
+        },
+        "Picireny": {
+          "bytes": 22,
+          "result_b64": "c2VydmljZToKIG1lc3NhZ2U6IEJVRw==",
+          "calls": 227,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 0.08316616696538404,
+          "error": null,
+          "pre_finish_calls": 145
+        },
+        "Tree": {
+          "bytes": 22,
+          "result_b64": "c2VydmljZToKIG1lc3NhZ2U6IEJVRw==",
+          "calls": 138,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 0.008387417008634657,
+          "error": null,
+          "pre_finish_calls": 33
+        }
+      }
+    },
+    {
+      "family": "value-root-kind",
+      "original_b64": "cmVxdWlyZWQ6CiAgcGF5bG9hZDogQlVHCm90aGVyOgogIHBheWxvYWQ6IHVudXNlZApub2lzZTogMApwYWRkaW5nOiB1bnJlbGF0ZWQgMDAK",
+      "contract": "retained unique key/index paths, native types, BUG; no occurrence-span claim",
+      "budget": 256,
+      "methods": {
+        "Perses": {
+          "bytes": 25,
+          "result_b64": "cmVxdWlyZWQ6CiBwYXlsb2FkOiAiQlVHIg==",
+          "calls": 129,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 1.400347541028168,
+          "error": null,
+          "pre_finish_calls": 25,
+          "external_attempts": 25,
+          "frontend": "jackson-yaml with YAML_FORMAT",
+          "query_cache": false
+        },
+        "CST-path": {
+          "bytes": 23,
+          "result_b64": "cmVxdWlyZWQ6CiBwYXlsb2FkOiBCVUc=",
+          "calls": 229,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 0.011441249982453883,
+          "error": null,
+          "pre_finish_calls": 155
+        },
+        "Picireny": {
+          "bytes": 23,
+          "result_b64": "cmVxdWlyZWQ6CiBwYXlsb2FkOiBCVUc=",
+          "calls": 213,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 0.01151183299953118,
+          "error": null,
+          "pre_finish_calls": 128
+        },
+        "Tree": {
+          "bytes": 23,
+          "result_b64": "cmVxdWlyZWQ6CiBwYXlsb2FkOiBCVUc=",
+          "calls": 121,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 0.007346583006437868,
+          "error": null,
+          "pre_finish_calls": 31
+        }
+      }
+    },
+    {
+      "family": "scalar-type",
+      "original_b64": "cmVxdWlyZWQ6IEJVRwptZWFzdXJlOiAxMDAwLjAKbm9pc2U6IDAKcGFkZGluZzogdW5yZWxhdGVkIDAwCg==",
+      "contract": "retained unique key/index paths, native types, BUG; no occurrence-span claim",
+      "budget": 256,
+      "methods": {
+        "Perses": {
+          "bytes": 15,
+          "result_b64": "cmVxdWlyZWQ6ICJCVUci",
+          "calls": 80,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 1.1808885830105282,
+          "error": null,
+          "pre_finish_calls": 17,
+          "external_attempts": 17,
+          "frontend": "jackson-yaml with YAML_FORMAT",
+          "query_cache": false
+        },
+        "CST-path": {
+          "bytes": 13,
+          "result_b64": "cmVxdWlyZWQ6IEJVRw==",
+          "calls": 98,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 0.0030116660054773092,
+          "error": null,
+          "pre_finish_calls": 57
+        },
+        "Picireny": {
+          "bytes": 13,
+          "result_b64": "cmVxdWlyZWQ6IEJVRw==",
+          "calls": 121,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 0.0047022500075399876,
+          "error": null,
+          "pre_finish_calls": 80
+        },
+        "Tree": {
+          "bytes": 13,
+          "result_b64": "cmVxdWlyZWQ6IEJVRw==",
+          "calls": 83,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 0.0038948339642956853,
+          "error": null,
+          "pre_finish_calls": 28
+        }
+      }
+    },
+    {
+      "family": "repeated-names",
+      "original_b64": "bGVmdDoKICB0b2tlbjogQlVHCnJpZ2h0OgogIHRva2VuOiAnMCcKbm9pc2U6IDAKcGFkZGluZzogdW5yZWxhdGVkIDAwCg==",
+      "contract": "retained unique key/index paths, native types, BUG; no occurrence-span claim",
+      "budget": 256,
+      "methods": {
+        "Perses": {
+          "bytes": 19,
+          "result_b64": "bGVmdDoKIHRva2VuOiAiQlVHIg==",
+          "calls": 107,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 1.403124917007517,
+          "error": null,
+          "pre_finish_calls": 25,
+          "external_attempts": 25,
+          "frontend": "jackson-yaml with YAML_FORMAT",
+          "query_cache": false
+        },
+        "CST-path": {
+          "bytes": 68,
+          "result_b64": "bGVmdDoKICB0b2tlbjogQlVHCnJpZ2h0OgogIHRva2VuOiAwJwpub2lzZTogMApwYWRkaW5nOiB1bnJlbGF0ZWQgMDA=",
+          "calls": 256,
+          "valid": true,
+          "capped": true,
+          "certified_byte_finish": false,
+          "wall_seconds": 0.02330383297521621,
+          "error": null,
+          "pre_finish_calls": 256
+        },
+        "Picireny": {
+          "bytes": 17,
+          "result_b64": "bGVmdDoKIHRva2VuOiBCVUc=",
+          "calls": 192,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 0.009870333014987409,
+          "error": null,
+          "pre_finish_calls": 128
+        },
+        "Tree": {
+          "bytes": 17,
+          "result_b64": "bGVmdDoKIHRva2VuOiBCVUc=",
+          "calls": 102,
+          "valid": true,
+          "capped": false,
+          "certified_byte_finish": true,
+          "wall_seconds": 0.006332499964628369,
+          "error": null,
+          "pre_finish_calls": 31
+        }
+      }
+    }
+  ]
+}

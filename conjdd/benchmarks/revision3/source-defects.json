@@ -1,0 +1,1628 @@
+[
+  {
+    "name": "prototype",
+    "context": 0,
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0164.js",
+    "input_kind": "verbatim regression input",
+    "original_b64": "eyBfX3Byb3RvX186IHtmb286IGJhcn0gfQ==",
+    "required_byte_span": [
+      14,
+      22
+    ],
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": true
+      },
+      {
+        "status": "accept",
+        "value": "{\"__proto__\":{\"foo\":\"bar\"}}",
+        "type": "object",
+        "ownProto": true,
+        "inheritedFoo": false
+      }
+    ],
+    "initial_disagreement": true,
+    "original_cst_error": false,
+    "reducers": {
+      "partition": {
+        "text": "{__proto__:{}}",
+        "calls": 78,
+        "seconds": 0.005515000026207417,
+        "capped": false,
+        "certified": true,
+        "chars": 14,
+        "bytes": 14,
+        "constraint_attempts": 81,
+        "fidelity_rejections": 3,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": false,
+          "result_cst_error": true,
+          "recognized_keys": 0,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          22,
+          24
+        ],
+        "result_b64": "e19fcHJvdG9fXzp7fX0=",
+        "source_witness_preserved": false,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "{\"__proto__\":{}}",
+            "type": "object",
+            "ownProto": true,
+            "inheritedFoo": false
+          }
+        ],
+        "inherited_foo_witness": false
+      },
+      "source-witness": {
+        "text": "{__proto__: {foo: bar}}",
+        "calls": 33,
+        "seconds": 0.003777707985136658,
+        "capped": false,
+        "certified": true,
+        "chars": 23,
+        "bytes": 23,
+        "constraint_attempts": 112,
+        "fidelity_rejections": 79,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          24
+        ],
+        "result_b64": "e19fcHJvdG9fXzoge2ZvbzogYmFyfX0=",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": true
+          },
+          {
+            "status": "accept",
+            "value": "{\"__proto__\":{\"foo\":\"bar\"}}",
+            "type": "object",
+            "ownProto": true,
+            "inheritedFoo": false
+          }
+        ],
+        "inherited_foo_witness": true
+      }
+    }
+  },
+  {
+    "name": "prototype",
+    "context": 1,
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0164.js",
+    "input_kind": "adapted regression input",
+    "original_b64": "IyBzdXJyb3VuZGluZyBjb250ZXh0IDEKeyBfX3Byb3RvX186IHtmb286IGJhcn0gfQojIHRyYWlsaW5nIGNvbnRleHQK",
+    "required_byte_span": [
+      38,
+      46
+    ],
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": true
+      },
+      {
+        "status": "accept",
+        "value": "{\"__proto__\":{\"foo\":\"bar\"}}",
+        "type": "object",
+        "ownProto": true,
+        "inheritedFoo": false
+      }
+    ],
+    "initial_disagreement": true,
+    "original_cst_error": false,
+    "reducers": {
+      "partition": {
+        "text": "{__proto__:{}}",
+        "calls": 87,
+        "seconds": 0.0038843340007588267,
+        "capped": false,
+        "certified": true,
+        "chars": 14,
+        "bytes": 14,
+        "constraint_attempts": 90,
+        "fidelity_rejections": 3,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": false,
+          "result_cst_error": true,
+          "recognized_keys": 0,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          37,
+          46,
+          48
+        ],
+        "result_b64": "e19fcHJvdG9fXzp7fX0=",
+        "source_witness_preserved": false,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "{\"__proto__\":{}}",
+            "type": "object",
+            "ownProto": true,
+            "inheritedFoo": false
+          }
+        ],
+        "inherited_foo_witness": false
+      },
+      "source-witness": {
+        "text": "{__proto__: {foo: bar}}",
+        "calls": 38,
+        "seconds": 0.0022757500410079956,
+        "capped": false,
+        "certified": true,
+        "chars": 23,
+        "bytes": 23,
+        "constraint_attempts": 121,
+        "fidelity_rejections": 83,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          48
+        ],
+        "result_b64": "e19fcHJvdG9fXzoge2ZvbzogYmFyfX0=",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": true
+          },
+          {
+            "status": "accept",
+            "value": "{\"__proto__\":{\"foo\":\"bar\"}}",
+            "type": "object",
+            "ownProto": true,
+            "inheritedFoo": false
+          }
+        ],
+        "inherited_foo_witness": true
+      }
+    }
+  },
+  {
+    "name": "prototype",
+    "context": 2,
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0164.js",
+    "input_kind": "adapted regression input",
+    "original_b64": "IyBzdXJyb3VuZGluZyBjb250ZXh0IDIKeyBfX3Byb3RvX186IHtmb286IGJhcn0gfQojIHRyYWlsaW5nIGNvbnRleHQK",
+    "required_byte_span": [
+      38,
+      46
+    ],
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": true
+      },
+      {
+        "status": "accept",
+        "value": "{\"__proto__\":{\"foo\":\"bar\"}}",
+        "type": "object",
+        "ownProto": true,
+        "inheritedFoo": false
+      }
+    ],
+    "initial_disagreement": true,
+    "original_cst_error": false,
+    "reducers": {
+      "partition": {
+        "text": "{__proto__:{}}",
+        "calls": 87,
+        "seconds": 0.00226620800094679,
+        "capped": false,
+        "certified": true,
+        "chars": 14,
+        "bytes": 14,
+        "constraint_attempts": 90,
+        "fidelity_rejections": 3,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": false,
+          "result_cst_error": true,
+          "recognized_keys": 0,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          37,
+          46,
+          48
+        ],
+        "result_b64": "e19fcHJvdG9fXzp7fX0=",
+        "source_witness_preserved": false,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "{\"__proto__\":{}}",
+            "type": "object",
+            "ownProto": true,
+            "inheritedFoo": false
+          }
+        ],
+        "inherited_foo_witness": false
+      },
+      "source-witness": {
+        "text": "{__proto__: {foo: bar}}",
+        "calls": 38,
+        "seconds": 0.0022199160302989185,
+        "capped": false,
+        "certified": true,
+        "chars": 23,
+        "bytes": 23,
+        "constraint_attempts": 121,
+        "fidelity_rejections": 83,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          48
+        ],
+        "result_b64": "e19fcHJvdG9fXzoge2ZvbzogYmFyfX0=",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": true
+          },
+          {
+            "status": "accept",
+            "value": "{\"__proto__\":{\"foo\":\"bar\"}}",
+            "type": "object",
+            "ownProto": true,
+            "inheritedFoo": false
+          }
+        ],
+        "inherited_foo_witness": true
+      }
+    }
+  },
+  {
+    "name": "anchor",
+    "context": 0,
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0301.js",
+    "input_kind": "verbatim regression input",
+    "original_b64": "Zm9vOiAmYQpiYXI6ICphCg==",
+    "required_byte_span": [
+      0,
+      15
+    ],
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":null,\"bar\":[]}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "accept",
+        "value": "{\"foo\":null,\"bar\":null}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      }
+    ],
+    "initial_disagreement": true,
+    "original_cst_error": false,
+    "reducers": {
+      "partition": {
+        "text": "foo: &a\nbar: *a",
+        "calls": 51,
+        "seconds": 0.004129541979636997,
+        "capped": false,
+        "certified": true,
+        "chars": 15,
+        "bytes": 15,
+        "constraint_attempts": 82,
+        "fidelity_rejections": 31,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "result_b64": "Zm9vOiAmYQpiYXI6ICph",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":null,\"bar\":[]}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "{\"foo\":null,\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          }
+        ]
+      },
+      "source-witness": {
+        "text": "foo: &a\nbar: *a",
+        "calls": 4,
+        "seconds": 0.000949790992308408,
+        "capped": false,
+        "certified": true,
+        "chars": 15,
+        "bytes": 15,
+        "constraint_attempts": 82,
+        "fidelity_rejections": 78,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "result_b64": "Zm9vOiAmYQpiYXI6ICph",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":null,\"bar\":[]}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "{\"foo\":null,\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "anchor",
+    "context": 1,
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0301.js",
+    "input_kind": "adapted regression input",
+    "original_b64": "IyBzdXJyb3VuZGluZyBjb250ZXh0IDEKZm9vOiAmYQpiYXI6ICphCgojIHRyYWlsaW5nIGNvbnRleHQK",
+    "required_byte_span": [
+      24,
+      39
+    ],
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":null,\"bar\":[]}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "accept",
+        "value": "{\"foo\":null,\"bar\":null}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      }
+    ],
+    "initial_disagreement": true,
+    "original_cst_error": false,
+    "reducers": {
+      "partition": {
+        "text": "foo: &a\nbar: *a",
+        "calls": 58,
+        "seconds": 0.0032744579948484898,
+        "capped": false,
+        "certified": true,
+        "chars": 15,
+        "bytes": 15,
+        "constraint_attempts": 90,
+        "fidelity_rejections": 32,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "result_b64": "Zm9vOiAmYQpiYXI6ICph",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":null,\"bar\":[]}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "{\"foo\":null,\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          }
+        ]
+      },
+      "source-witness": {
+        "text": "foo: &a\nbar: *a",
+        "calls": 6,
+        "seconds": 0.001137249986641109,
+        "capped": false,
+        "certified": true,
+        "chars": 15,
+        "bytes": 15,
+        "constraint_attempts": 90,
+        "fidelity_rejections": 84,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "result_b64": "Zm9vOiAmYQpiYXI6ICph",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":null,\"bar\":[]}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "{\"foo\":null,\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "anchor",
+    "context": 2,
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0301.js",
+    "input_kind": "adapted regression input",
+    "original_b64": "IyBzdXJyb3VuZGluZyBjb250ZXh0IDIKZm9vOiAmYQpiYXI6ICphCgojIHRyYWlsaW5nIGNvbnRleHQK",
+    "required_byte_span": [
+      24,
+      39
+    ],
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":null,\"bar\":[]}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "accept",
+        "value": "{\"foo\":null,\"bar\":null}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      }
+    ],
+    "initial_disagreement": true,
+    "original_cst_error": false,
+    "reducers": {
+      "partition": {
+        "text": "foo: &a\nbar: *a",
+        "calls": 58,
+        "seconds": 0.0013874159776605666,
+        "capped": false,
+        "certified": true,
+        "chars": 15,
+        "bytes": 15,
+        "constraint_attempts": 90,
+        "fidelity_rejections": 32,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "result_b64": "Zm9vOiAmYQpiYXI6ICph",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":null,\"bar\":[]}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "{\"foo\":null,\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          }
+        ]
+      },
+      "source-witness": {
+        "text": "foo: &a\nbar: *a",
+        "calls": 6,
+        "seconds": 0.0011562090367078781,
+        "capped": false,
+        "certified": true,
+        "chars": 15,
+        "bytes": 15,
+        "constraint_attempts": 90,
+        "fidelity_rejections": 84,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "result_b64": "Zm9vOiAmYQpiYXI6ICph",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":null,\"bar\":[]}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "{\"foo\":null,\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "underscore",
+    "context": 0,
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0335.js",
+    "input_kind": "adapted regression input",
+    "original_b64": "dmFsdWU6IDEyM18K",
+    "required_byte_span": [
+      7,
+      11
+    ],
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"value\":123}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "accept",
+        "value": "{\"value\":\"123_\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      }
+    ],
+    "initial_disagreement": true,
+    "original_cst_error": false,
+    "reducers": {
+      "partition": {
+        "text": "3_",
+        "calls": 11,
+        "seconds": 0.0005545000312849879,
+        "capped": false,
+        "certified": true,
+        "chars": 2,
+        "bytes": 2,
+        "constraint_attempts": 11,
+        "fidelity_rejections": 0,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 0,
+          "original_keys": 1
+        },
+        "byte_origins": [
+          9,
+          10
+        ],
+        "result_b64": "M18=",
+        "source_witness_preserved": false,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "3",
+            "type": "number",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "\"3_\"",
+            "type": "string",
+            "ownProto": false,
+            "inheritedFoo": false
+          }
+        ]
+      },
+      "source-witness": {
+        "text": "123_",
+        "calls": 5,
+        "seconds": 0.00011579197598621249,
+        "capped": false,
+        "certified": true,
+        "chars": 4,
+        "bytes": 4,
+        "constraint_attempts": 16,
+        "fidelity_rejections": 11,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 0,
+          "original_keys": 1
+        },
+        "byte_origins": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "result_b64": "MTIzXw==",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "123",
+            "type": "number",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "\"123_\"",
+            "type": "string",
+            "ownProto": false,
+            "inheritedFoo": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "underscore",
+    "context": 1,
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0335.js",
+    "input_kind": "adapted regression input",
+    "original_b64": "IyBzdXJyb3VuZGluZyBjb250ZXh0IDEKdmFsdWU6IDEyM18KCiMgdHJhaWxpbmcgY29udGV4dAo=",
+    "required_byte_span": [
+      31,
+      35
+    ],
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"value\":123}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "accept",
+        "value": "{\"value\":\"123_\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      }
+    ],
+    "initial_disagreement": true,
+    "original_cst_error": false,
+    "reducers": {
+      "partition": {
+        "text": "3_",
+        "calls": 13,
+        "seconds": 0.000641042017377913,
+        "capped": false,
+        "certified": true,
+        "chars": 2,
+        "bytes": 2,
+        "constraint_attempts": 13,
+        "fidelity_rejections": 0,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 0,
+          "original_keys": 1
+        },
+        "byte_origins": [
+          33,
+          34
+        ],
+        "result_b64": "M18=",
+        "source_witness_preserved": false,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "3",
+            "type": "number",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "\"3_\"",
+            "type": "string",
+            "ownProto": false,
+            "inheritedFoo": false
+          }
+        ]
+      },
+      "source-witness": {
+        "text": "123_",
+        "calls": 6,
+        "seconds": 0.00012637500185519457,
+        "capped": false,
+        "certified": true,
+        "chars": 4,
+        "bytes": 4,
+        "constraint_attempts": 18,
+        "fidelity_rejections": 12,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 0,
+          "original_keys": 1
+        },
+        "byte_origins": [
+          31,
+          32,
+          33,
+          34
+        ],
+        "result_b64": "MTIzXw==",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "123",
+            "type": "number",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "\"123_\"",
+            "type": "string",
+            "ownProto": false,
+            "inheritedFoo": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "underscore",
+    "context": 2,
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0335.js",
+    "input_kind": "adapted regression input",
+    "original_b64": "IyBzdXJyb3VuZGluZyBjb250ZXh0IDIKdmFsdWU6IDEyM18KCiMgdHJhaWxpbmcgY29udGV4dAo=",
+    "required_byte_span": [
+      31,
+      35
+    ],
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"value\":123}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "accept",
+        "value": "{\"value\":\"123_\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      }
+    ],
+    "initial_disagreement": true,
+    "original_cst_error": false,
+    "reducers": {
+      "partition": {
+        "text": "3_",
+        "calls": 13,
+        "seconds": 0.00012904196046292782,
+        "capped": false,
+        "certified": true,
+        "chars": 2,
+        "bytes": 2,
+        "constraint_attempts": 13,
+        "fidelity_rejections": 0,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 0,
+          "original_keys": 1
+        },
+        "byte_origins": [
+          33,
+          34
+        ],
+        "result_b64": "M18=",
+        "source_witness_preserved": false,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "3",
+            "type": "number",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "\"3_\"",
+            "type": "string",
+            "ownProto": false,
+            "inheritedFoo": false
+          }
+        ]
+      },
+      "source-witness": {
+        "text": "123_",
+        "calls": 6,
+        "seconds": 0.00011766701936721802,
+        "capped": false,
+        "certified": true,
+        "chars": 4,
+        "bytes": 4,
+        "constraint_attempts": 18,
+        "fidelity_rejections": 12,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 0,
+          "original_keys": 1
+        },
+        "byte_origins": [
+          31,
+          32,
+          33,
+          34
+        ],
+        "result_b64": "MTIzXw==",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "123",
+            "type": "number",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "accept",
+            "value": "\"123_\"",
+            "type": "string",
+            "ownProto": false,
+            "inheritedFoo": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "mapping",
+    "context": 0,
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0418.js",
+    "input_kind": "verbatim regression input",
+    "original_b64": "Zm9vOiAiMSIgYmFyOiAiMiI=",
+    "required_byte_span": [
+      9,
+      17
+    ],
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":\"1\",\"bar\":\"2\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "reject",
+        "error_class": "YAMLException",
+        "message": "bad indentation of a mapping entry",
+        "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+      }
+    ],
+    "initial_disagreement": true,
+    "original_cst_error": true,
+    "reducers": {
+      "partition": {
+        "text": "foo: \"\"bar:",
+        "calls": 54,
+        "seconds": 0.0030229579424485564,
+        "capped": false,
+        "certified": true,
+        "chars": 11,
+        "bytes": 11,
+        "constraint_attempts": 104,
+        "fidelity_rejections": 50,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          9,
+          10,
+          11,
+          12
+        ],
+        "result_b64": "Zm9vOiAiImJhcjo=",
+        "source_witness_preserved": false,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ]
+      },
+      "source-witness": {
+        "text": "foo: \"\"bar: \"2\"",
+        "calls": 17,
+        "seconds": 0.0015259580104611814,
+        "capped": false,
+        "certified": true,
+        "chars": 15,
+        "bytes": 15,
+        "constraint_attempts": 82,
+        "fidelity_rejections": 65,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "result_b64": "Zm9vOiAiImJhcjogIjIi",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"2\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "mapping",
+    "context": 1,
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0418.js",
+    "input_kind": "adapted regression input",
+    "original_b64": "IyBzdXJyb3VuZGluZyBjb250ZXh0IDEKZm9vOiAiMSIgYmFyOiAiMiIKIyB0cmFpbGluZyBjb250ZXh0Cg==",
+    "required_byte_span": [
+      33,
+      41
+    ],
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":\"1\",\"bar\":\"2\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "reject",
+        "error_class": "YAMLException",
+        "message": "bad indentation of a mapping entry",
+        "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+      }
+    ],
+    "initial_disagreement": true,
+    "original_cst_error": true,
+    "reducers": {
+      "partition": {
+        "text": "foo: \"\"bar:",
+        "calls": 48,
+        "seconds": 0.002474042004905641,
+        "capped": false,
+        "certified": true,
+        "chars": 11,
+        "bytes": 11,
+        "constraint_attempts": 87,
+        "fidelity_rejections": 39,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          31,
+          33,
+          34,
+          35,
+          36
+        ],
+        "result_b64": "Zm9vOiAiImJhcjo=",
+        "source_witness_preserved": false,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ]
+      },
+      "source-witness": {
+        "text": "foo: \"\"bar: \"2\"",
+        "calls": 22,
+        "seconds": 0.0015755420317873359,
+        "capped": false,
+        "certified": true,
+        "chars": 15,
+        "bytes": 15,
+        "constraint_attempts": 91,
+        "fidelity_rejections": 69,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          31,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "result_b64": "Zm9vOiAiImJhcjogIjIi",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"2\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "mapping",
+    "context": 2,
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0418.js",
+    "input_kind": "adapted regression input",
+    "original_b64": "IyBzdXJyb3VuZGluZyBjb250ZXh0IDIKZm9vOiAiMSIgYmFyOiAiMiIKIyB0cmFpbGluZyBjb250ZXh0Cg==",
+    "required_byte_span": [
+      33,
+      41
+    ],
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":\"1\",\"bar\":\"2\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "reject",
+        "error_class": "YAMLException",
+        "message": "bad indentation of a mapping entry",
+        "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+      }
+    ],
+    "initial_disagreement": true,
+    "original_cst_error": true,
+    "reducers": {
+      "partition": {
+        "text": "foo: \"\"bar:",
+        "calls": 48,
+        "seconds": 0.002258167020045221,
+        "capped": false,
+        "certified": true,
+        "chars": 11,
+        "bytes": 11,
+        "constraint_attempts": 87,
+        "fidelity_rejections": 39,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          31,
+          33,
+          34,
+          35,
+          36
+        ],
+        "result_b64": "Zm9vOiAiImJhcjo=",
+        "source_witness_preserved": false,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ]
+      },
+      "source-witness": {
+        "text": "foo: \"\"bar: \"2\"",
+        "calls": 22,
+        "seconds": 0.001416291983332485,
+        "capped": false,
+        "certified": true,
+        "chars": 15,
+        "bytes": 15,
+        "constraint_attempts": 91,
+        "fidelity_rejections": 69,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          31,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "result_b64": "Zm9vOiAiImJhcjogIjIi",
+        "source_witness_preserved": true,
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"2\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ]
+      }
+    }
+  }
+]

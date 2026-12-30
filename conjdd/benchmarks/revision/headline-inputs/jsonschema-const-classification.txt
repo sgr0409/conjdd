@@ -1,0 +1,1 @@
+Confirmed const implementation bug in pinned release

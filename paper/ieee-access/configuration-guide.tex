@@ -1,0 +1,10 @@
+\begin{table*}[!t]\centering\small
+\caption{Configuration selection by required debugging observation. Every row also requires the declared differential signature.}
+\label{tab:configuration-guide}
+\begin{tabular}{@{}p{.23\textwidth}p{.27\textwidth}p{.36\textwidth}@{}}\toprule Required observation & Suggested starting configuration & Trade-off / check\\\midrule
+Small disagreement witness & CST-K; compare Picireny plus bytes & Lower measured cold cost; no association/type or causal guarantee\\
+Original occurrence or payload & Trace-aware CST plus selected source region & Usually retains more bytes; works on malformed input for that byte witness only\\
+Original mapping association / parent & Strict source audit; or bridged no-hoist Tree & Requires supported clean CST or validated bridge; no implicit sequence-index guarantee\\
+Typed reference edits & Tree/Hybrid with stable profile & Higher observed memory; hoisting can change parents; bridge needed for original-source claims\\
+Specific defect mechanism & Direct mechanism witness, optionally reason guard & Requires domain knowledge; diagnostic messages alone remain a proxy\\\bottomrule
+\end{tabular}\end{table*}

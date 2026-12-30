@@ -1,0 +1,815 @@
+[
+  {
+    "context": 0,
+    "original_b64": "eyJodG1sIjogIng8IS0tXG48YnJcbj5cbi0tPiIsICJwYWRkaW5nIjogIiJ9",
+    "consumer_pair": "ms211:ms214",
+    "gold_reference": "ms215",
+    "original_mechanism": "multiline-markup",
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "x<!-- <br > -->"
+      },
+      {
+        "status": "accept",
+        "value": "x"
+      }
+    ],
+    "methods": {
+      "partition": {
+        "text": "{\"html\":\"<\\n>\",\"padding\":\"\"}",
+        "calls": 157,
+        "seconds": 0.0045730420388281345,
+        "capped": false,
+        "certified": true,
+        "chars": 28,
+        "bytes": 28,
+        "constraint_attempts": 199,
+        "fidelity_rejections": 42,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          43,
+          44
+        ],
+        "result_b64": "eyJodG1sIjoiPFxuPiIsInBhZGRpbmciOiIifQ==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "< >"
+          },
+          {
+            "status": "accept",
+            "value": ""
+          }
+        ],
+        "final_mechanism": "multiline-markup",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"html\":\"<\\n>\",\"padding\":\"\"}",
+        "calls": 157,
+        "seconds": 0.002528417040593922,
+        "capped": false,
+        "certified": true,
+        "chars": 28,
+        "bytes": 28,
+        "constraint_attempts": 199,
+        "fidelity_rejections": 42,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          43,
+          44
+        ],
+        "result_b64": "eyJodG1sIjoiPFxuPiIsInBhZGRpbmciOiIifQ==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "< >"
+          },
+          {
+            "status": "accept",
+            "value": ""
+          }
+        ],
+        "final_mechanism": "multiline-markup",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"html\":\"<\\n>\",\"padding\":\"\"}",
+        "calls": 157,
+        "seconds": 0.0026352910208515823,
+        "capped": false,
+        "certified": true,
+        "chars": 28,
+        "bytes": 28,
+        "constraint_attempts": 199,
+        "fidelity_rejections": 42,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          43,
+          44
+        ],
+        "result_b64": "eyJodG1sIjoiPFxuPiIsInBhZGRpbmciOiIifQ==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "< >"
+          },
+          {
+            "status": "accept",
+            "value": ""
+          }
+        ],
+        "final_mechanism": "multiline-markup",
+        "mechanism_preserved": true
+      },
+      "mechanism": {
+        "text": "{\"html\":\"<\\n>\",\"padding\":\"\"}",
+        "calls": 157,
+        "seconds": 0.002994874957948923,
+        "capped": false,
+        "certified": true,
+        "chars": 28,
+        "bytes": 28,
+        "constraint_attempts": 199,
+        "fidelity_rejections": 42,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          43,
+          44
+        ],
+        "result_b64": "eyJodG1sIjoiPFxuPiIsInBhZGRpbmciOiIifQ==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "< >"
+          },
+          {
+            "status": "accept",
+            "value": ""
+          }
+        ],
+        "final_mechanism": "multiline-markup",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "context": 1,
+    "original_b64": "eyJodG1sIjogIng8IS0tXG48YnJcbj5cbi0tPiIsICJwYWRkaW5nIjogIm5vaXNlIn0=",
+    "consumer_pair": "ms211:ms214",
+    "gold_reference": "ms215",
+    "original_mechanism": "multiline-markup",
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "x<!-- <br > -->"
+      },
+      {
+        "status": "accept",
+        "value": "x"
+      }
+    ],
+    "methods": {
+      "partition": {
+        "text": "{\"html\":\"<\\n>\",\"padding\":\"\"}",
+        "calls": 171,
+        "seconds": 0.0036747499834746122,
+        "capped": false,
+        "certified": true,
+        "chars": 28,
+        "bytes": 28,
+        "constraint_attempts": 215,
+        "fidelity_rejections": 44,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          48,
+          49
+        ],
+        "result_b64": "eyJodG1sIjoiPFxuPiIsInBhZGRpbmciOiIifQ==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "< >"
+          },
+          {
+            "status": "accept",
+            "value": ""
+          }
+        ],
+        "final_mechanism": "multiline-markup",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"html\":\"<\\n>\",\"padding\":\"\"}",
+        "calls": 171,
+        "seconds": 0.0029353330028243363,
+        "capped": false,
+        "certified": true,
+        "chars": 28,
+        "bytes": 28,
+        "constraint_attempts": 215,
+        "fidelity_rejections": 44,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          48,
+          49
+        ],
+        "result_b64": "eyJodG1sIjoiPFxuPiIsInBhZGRpbmciOiIifQ==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "< >"
+          },
+          {
+            "status": "accept",
+            "value": ""
+          }
+        ],
+        "final_mechanism": "multiline-markup",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"html\":\"<\\n>\",\"padding\":\"\"}",
+        "calls": 171,
+        "seconds": 0.003020125033799559,
+        "capped": false,
+        "certified": true,
+        "chars": 28,
+        "bytes": 28,
+        "constraint_attempts": 215,
+        "fidelity_rejections": 44,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          48,
+          49
+        ],
+        "result_b64": "eyJodG1sIjoiPFxuPiIsInBhZGRpbmciOiIifQ==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "< >"
+          },
+          {
+            "status": "accept",
+            "value": ""
+          }
+        ],
+        "final_mechanism": "multiline-markup",
+        "mechanism_preserved": true
+      },
+      "mechanism": {
+        "text": "{\"html\":\"<\\n>\",\"padding\":\"\"}",
+        "calls": 171,
+        "seconds": 0.00315166701329872,
+        "capped": false,
+        "certified": true,
+        "chars": 28,
+        "bytes": 28,
+        "constraint_attempts": 215,
+        "fidelity_rejections": 44,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          48,
+          49
+        ],
+        "result_b64": "eyJodG1sIjoiPFxuPiIsInBhZGRpbmciOiIifQ==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "< >"
+          },
+          {
+            "status": "accept",
+            "value": ""
+          }
+        ],
+        "final_mechanism": "multiline-markup",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "context": 2,
+    "original_b64": "eyJodG1sIjogIng8IS0tXG48YnJcbj5cbi0tPiIsICJwYWRkaW5nIjogIm5vaXNlbm9pc2UifQ==",
+    "consumer_pair": "ms211:ms214",
+    "gold_reference": "ms215",
+    "original_mechanism": "multiline-markup",
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "x<!-- <br > -->"
+      },
+      {
+        "status": "accept",
+        "value": "x"
+      }
+    ],
+    "methods": {
+      "partition": {
+        "text": "{\"html\":\"<\\n>\",\"padding\":\"\"}",
+        "calls": 171,
+        "seconds": 0.003796250035520643,
+        "capped": false,
+        "certified": true,
+        "chars": 28,
+        "bytes": 28,
+        "constraint_attempts": 215,
+        "fidelity_rejections": 44,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          53,
+          54
+        ],
+        "result_b64": "eyJodG1sIjoiPFxuPiIsInBhZGRpbmciOiIifQ==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "< >"
+          },
+          {
+            "status": "accept",
+            "value": ""
+          }
+        ],
+        "final_mechanism": "multiline-markup",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"html\":\"<\\n>\",\"padding\":\"\"}",
+        "calls": 171,
+        "seconds": 0.003021207987330854,
+        "capped": false,
+        "certified": true,
+        "chars": 28,
+        "bytes": 28,
+        "constraint_attempts": 215,
+        "fidelity_rejections": 44,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          53,
+          54
+        ],
+        "result_b64": "eyJodG1sIjoiPFxuPiIsInBhZGRpbmciOiIifQ==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "< >"
+          },
+          {
+            "status": "accept",
+            "value": ""
+          }
+        ],
+        "final_mechanism": "multiline-markup",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"html\":\"<\\n>\",\"padding\":\"\"}",
+        "calls": 171,
+        "seconds": 0.003094583982601762,
+        "capped": false,
+        "certified": true,
+        "chars": 28,
+        "bytes": 28,
+        "constraint_attempts": 215,
+        "fidelity_rejections": 44,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          53,
+          54
+        ],
+        "result_b64": "eyJodG1sIjoiPFxuPiIsInBhZGRpbmciOiIifQ==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "< >"
+          },
+          {
+            "status": "accept",
+            "value": ""
+          }
+        ],
+        "final_mechanism": "multiline-markup",
+        "mechanism_preserved": true
+      },
+      "mechanism": {
+        "text": "{\"html\":\"<\\n>\",\"padding\":\"\"}",
+        "calls": 171,
+        "seconds": 0.0031473750132136047,
+        "capped": false,
+        "certified": true,
+        "chars": 28,
+        "bytes": 28,
+        "constraint_attempts": 215,
+        "fidelity_rejections": 44,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "byte_origins": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          53,
+          54
+        ],
+        "result_b64": "eyJodG1sIjoiPFxuPiIsInBhZGRpbmciOiIifQ==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "< >"
+          },
+          {
+            "status": "accept",
+            "value": ""
+          }
+        ],
+        "final_mechanism": "multiline-markup",
+        "mechanism_preserved": true
+      }
+    }
+  }
+]

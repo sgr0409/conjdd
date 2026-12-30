@@ -1,0 +1,34 @@
+{
+  "name": "gtr",
+  "version": "1.0.0",
+  "description": "Reduce trees",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:sherfert/GTR.git"
+  },
+  "keywords": [
+    "fuzzer",
+    "JS"
+  ],
+  "author": "Satia Herfert, Jibesh Patra, Michael Pradel",
+  "license": "MIT",
+  "dependencies": {
+    "deasync": "^0.1.9",
+    "escodegen": "^1.8.0",
+    "esprima": "^2.7.2",
+    "jsonfile": "^2.2.3",
+    "minimist": "^1.2.0",
+    "parse5": "^2.1.5",
+    "plotly": "^1.0.6",
+    "request": "^2.79.0",
+    "seedrandom": "^2.4.2",
+    "sha256": "^0.2.0",
+    "single-line-log": "^1.1.1",
+    "sync-request": "^4.0.1",
+    "tmp": "~0.0.28"
+  }
+}

@@ -1,0 +1,18 @@
+\subsubsection{Expanded upstream assertion census}
+\label{sec:assertion-census}
+We freeze selectors before reduction over all direct draft-7 JSON Schema tests at commit 64d5cab911f1fefab6e46ab6e4cc3db2c1f83b61~\cite{jsonschemasuite2023}; all TOML fixtures and literal parser inputs in TOMLKit 0.11.8 tests; and literal MarkupSafe 2.1.5 \texttt{striptags} equality assertions with both pinned old releases. The operations include schema validation, parsing, configuration round-trip serialization and markup processing. There is no favorable-case subsampling or added context variation. Each schema/markup task wraps the actual upstream input; TOML remains raw source. Fixed outcomes must satisfy the independent expected assertion or the standard-library/round-trip reference. Unsupported references, fixed-release assertion failures and unavailable source links are excluded and counted, not treated as successful tasks.
+
+The census contains 1,350 source/operation pairs from 1,104 distinct project/input byte strings; 26 pairs (24 distinct project/input strings) qualify. Multiple operations and release pairs are correlated, and these are not 26 new diagnosed mechanisms. Automatic witnesses select the original instance/HTML field, a reported rejection line, or the source line at a round-trip discrepancy. All six configurations share a 128-request limit, fresh byte and compiled-schema caches per configuration, and the same consumers. Source fidelity is evaluated before cached consumer observations. Table~\ref{tab:assertion-census} reports independent assertion and source-interval retention, payload equality, caps and size.
+
+\begin{table*}[t]\centering\small
+\caption{Expanded census: 26 eligible source/operation pairs from three projects. Payloads apply to 24 JSON-wrapped pairs; source intervals apply to all 26. Capped outputs remain in the denominator. An assertion guard is a task-specific alternative to retaining the original payload.}
+\label{tab:assertion-census}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule Constraint & Assertions / 26 & Source / 26 & Payload / 24 & Median bytes & Median requests & Capped\\\midrule
+Partition & 23 & 4 & 21 & 41 & 128 & 24\\
+Paths & 23 & 4 & 21 & 41 & 128 & 24\\
+Reason & 24 & 6 & 21 & 41 & 128 & 24\\
+Site & 24 & 6 & 21 & 41 & 128 & 24\\
+Assertion & 26 & 4 & 21 & 41.5 & 128 & 24\\
+Source & 26 & 26 & 24 & 42.5 & 107 & 6\\
+\bottomrule\end{tabular}\end{table*}
+The partition control retains the disagreement but loses three expected upstream assertions. Source and direct-assertion constraints retain all 26, providing complementary ways to preserve the required regression observation. In MarkupSafe's upstream test, the expected text is \texttt{Foo \& Bar}; a smaller disagreement instead strips to an empty string. Retaining the HTML payload or checking the expected text prevents that loss. The 22 schema pairs retain the expected validation observation under the control, while exact payload retention remains a separate outcome. All 24 JSON-wrapped pairs have zero detected association, parent or scalar-type violations under every configuration, locating the added benefit in payload/assertion evidence. Container rows are not applicable to scalar-type checks, and TOML structural properties remain unverified. Per-project counts and exclusions are retained for interpretation of this three-project census.

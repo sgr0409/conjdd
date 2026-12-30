@@ -1,0 +1,4 @@
+type: d
+x_cisa_kev:
+  requiredAction: .
+  dueDate: '2024-12-12'

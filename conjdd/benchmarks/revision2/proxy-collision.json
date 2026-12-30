@@ -1,0 +1,44 @@
+{
+  "left_b64": "WywsXQ==",
+  "right_b64": "LQoJLQo=",
+  "left_mechanism": "extra-flow-comma",
+  "right_mechanism": "tab-indentation",
+  "left_outcomes": [
+    {
+      "status": "accept",
+      "value": "[null,null]",
+      "type": "list",
+      "ownProto": false,
+      "inheritedFoo": false
+    },
+    {
+      "status": "reject",
+      "error_class": "YAMLException",
+      "message": "expected the node content, but found ','",
+      "site": "at readFlowCollection (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:761:7)"
+    }
+  ],
+  "right_outcomes": [
+    {
+      "status": "accept",
+      "value": "[null,null]",
+      "type": "list",
+      "ownProto": false,
+      "inheritedFoo": false
+    },
+    {
+      "status": "reject",
+      "error_class": "YAMLException",
+      "message": "tab characters must not be used in indentation",
+      "site": "at readBlockSequence (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:983:7)"
+    }
+  ],
+  "same_proxy": {
+    "0": true,
+    "1": true,
+    "8": true,
+    "32": true,
+    "128": true,
+    "None": true
+  }
+}

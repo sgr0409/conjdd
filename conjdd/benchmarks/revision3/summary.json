@@ -1,0 +1,186 @@
+{
+  "units": "48 designed occurrence tasks; 12 source-location tasks from four regressions; 20 additional mechanism inputs from two mechanisms, not 20 bugs",
+  "occurrence": {
+    "json": {
+      "n": 24,
+      "methods": {
+        "CST-K": {
+          "retained": 5,
+          "median_bytes": 50.0,
+          "median_calls": 202.0,
+          "capped": 0,
+          "certified": 24
+        },
+        "Pair-K": {
+          "retained": 9,
+          "median_bytes": 21.5,
+          "median_calls": 84.0,
+          "capped": 0,
+          "certified": 24
+        },
+        "Pair-source": {
+          "retained": 24,
+          "median_bytes": 21.5,
+          "median_calls": 6.0,
+          "capped": 0,
+          "certified": 24
+        }
+      }
+    },
+    "yaml": {
+      "n": 24,
+      "methods": {
+        "CST-K": {
+          "retained": 3,
+          "median_bytes": 10.0,
+          "median_calls": 56.5,
+          "capped": 0,
+          "certified": 24
+        },
+        "Pair-K": {
+          "retained": 0,
+          "median_bytes": 8.0,
+          "median_calls": 48.0,
+          "capped": 0,
+          "certified": 24
+        },
+        "Pair-source": {
+          "retained": 24,
+          "median_bytes": 15.5,
+          "median_calls": 8.5,
+          "capped": 0,
+          "certified": 24
+        }
+      }
+    }
+  },
+  "source": {
+    "anchor": {
+      "n": 3,
+      "original_cst_error": 0,
+      "methods": {
+        "partition": {
+          "retained": 3,
+          "median_bytes": 15,
+          "median_calls": 58,
+          "capped": 0
+        },
+        "source-witness": {
+          "retained": 3,
+          "median_bytes": 15,
+          "median_calls": 6,
+          "capped": 0
+        }
+      }
+    },
+    "mapping": {
+      "n": 3,
+      "original_cst_error": 3,
+      "methods": {
+        "partition": {
+          "retained": 0,
+          "median_bytes": 11,
+          "median_calls": 48,
+          "capped": 0
+        },
+        "source-witness": {
+          "retained": 3,
+          "median_bytes": 15,
+          "median_calls": 22,
+          "capped": 0
+        }
+      }
+    },
+    "prototype": {
+      "n": 3,
+      "original_cst_error": 0,
+      "methods": {
+        "partition": {
+          "retained": 0,
+          "median_bytes": 14,
+          "median_calls": 87,
+          "capped": 0
+        },
+        "source-witness": {
+          "retained": 3,
+          "median_bytes": 23,
+          "median_calls": 38,
+          "capped": 0
+        }
+      }
+    },
+    "underscore": {
+      "n": 3,
+      "original_cst_error": 0,
+      "methods": {
+        "partition": {
+          "retained": 0,
+          "median_bytes": 2,
+          "median_calls": 13,
+          "capped": 0
+        },
+        "source-witness": {
+          "retained": 3,
+          "median_bytes": 4,
+          "median_calls": 6,
+          "capped": 0
+        }
+      }
+    }
+  },
+  "guard": {
+    "empty-subschema-code-generation": {
+      "n": 12,
+      "verified": 12,
+      "methods": {
+        "partition": {
+          "known_preserved": 12,
+          "unclassified": 0,
+          "median_bytes": 63.0,
+          "capped": 0
+        },
+        "paths": {
+          "known_preserved": 12,
+          "unclassified": 0,
+          "median_bytes": 68.0,
+          "capped": 0
+        },
+        "reason": {
+          "known_preserved": 12,
+          "unclassified": 0,
+          "median_bytes": 68.0,
+          "capped": 0
+        }
+      }
+    },
+    "invalid-block-mapping": {
+      "n": 8,
+      "verified": 8,
+      "methods": {
+        "partition": {
+          "known_preserved": 8,
+          "unclassified": 0,
+          "median_bytes": 11.0,
+          "capped": 0
+        },
+        "paths": {
+          "known_preserved": 8,
+          "unclassified": 0,
+          "median_bytes": 13.5,
+          "capped": 0
+        },
+        "reason": {
+          "known_preserved": 8,
+          "unclassified": 0,
+          "median_bytes": 13.5,
+          "capped": 0
+        }
+      }
+    }
+  },
+  "input_hashes": {
+    "occurrences.json": "acff22aef354619f5b7b1f44dd7f971a3fee2863fa3549a72199af7c8993f74a",
+    "source-defects.json": "1feb3312344455d206391ad95fe366188d9372a8a50391865215d92003608b25",
+    "additional-mechanisms.json": "deb6b71119fd556afb867ea5da2836185529526474694e480ebc5830ddaddd49"
+  }
+}

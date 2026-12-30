@@ -1,0 +1,12 @@
+\subsubsection{Format-specific applicability and observed features}
+Table~\ref{tab:format-applicability} separates contract availability from successful shrinking. Native-parser/CST inspection records overlapping source features: there are 12/15/28 error-containing CSTs in JSON/YAML/TOML, respectively; five YAML inputs contain alias events. No duplicate mapping keys are detected in the supported decoded source scans of this fixed disagreement cohort. The later native-parser and feature-traversal check records failures on 18 JSON, 72 YAML and 34 TOML inputs. These 124 failures include one JSON input that decodes successfully but raises a \texttt{RecursionError} during recursive numeric-feature traversal: \path{i_structure_500_nested_arrays.json}. The earlier Python-reference count of 123 rejections comprises 17 JSON, 72 YAML and 34 TOML inputs. The two totals therefore measure different stages; the later record labels both kinds of failure as \texttt{native\_decode\_error}. These counts do not imply that every consumer rejects. The feature traversal detects numeric values in six JSON, seven YAML and one TOML input. Feature co-occurrence does not establish which construct caused the disagreement or rendering failure. The earlier attempt-level status, partition and reference-tree analysis supplies the observable failure-stage evidence. General recovery for aliases, malformed trees and rejected native representations remains unsupported.
+\begin{table}[t]\centering\small
+\caption{Initial applicability under the same unlimited reason/reference guard; counts are not counts of smaller outputs. Anchored rendering supports JSON only.}
+\label{tab:format-applicability}
+\begin{tabular}{@{}lrrrr@{}}\toprule Format & Inputs & Original & Expanded & Anchored\\\midrule
+JSON & 38 & 13 & 14 & 14\\
+YAML & 107 & 3 & 11 & 0\\
+TOML & 35 & 1 & 1 & 0\\
+\bottomrule\end{tabular}\end{table}
+The anchored producer shortens five supported inputs, while the three newly added inputs remain unchanged. Selection should therefore consider both initial stability and the edits needed by the task. Typed identity/edit requirements motivate tree reduction when a checked representation is available; source-only witnesses can use the CST route without profile discovery. This distinction relates the measured applicability boundary to a practical configuration choice.
+

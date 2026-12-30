@@ -1,0 +1,134 @@
+[
+  {
+    "fmt": "yaml",
+    "repository": "pypa/pip",
+    "commit": "16e24adacc627af2b19354326d59210716d76c5c",
+    "path": ".github/workflows/check-pr-template.yml",
+    "local": "benchmarks/revision/external-inputs/pypa-pip-.github__workflows__check-pr-template.yml",
+    "sha256": "107c94483ad17e18b1411c5c4445b9e6b41028000217369e4269b31f48a8efc7"
+  },
+  {
+    "fmt": "yaml",
+    "repository": "pypa/pip",
+    "commit": "16e24adacc627af2b19354326d59210716d76c5c",
+    "path": ".github/workflows/ci.yml",
+    "local": "benchmarks/revision/external-inputs/pypa-pip-.github__workflows__ci.yml",
+    "sha256": "4c21a6fb1f89ba606355f8a602b27314459e62da2da0decbe55547d61b9c3b9c"
+  },
+  {
+    "fmt": "yaml",
+    "repository": "pypa/pip",
+    "commit": "16e24adacc627af2b19354326d59210716d76c5c",
+    "path": ".github/workflows/lock-threads.yml",
+    "local": "benchmarks/revision/external-inputs/pypa-pip-.github__workflows__lock-threads.yml",
+    "sha256": "8433e4d75febdf1a3e53f36f1a66e1087efa9b72f1df39effa5bad58981441b8"
+  },
+  {
+    "fmt": "toml",
+    "repository": "pypa/pip",
+    "commit": "16e24adacc627af2b19354326d59210716d76c5c",
+    "path": "pyproject.toml",
+    "local": "benchmarks/revision/external-inputs/pypa-pip-pyproject.toml",
+    "sha256": "8ffb125ce77d0fc73181c5a12a7173977615a739fea79b3d2bdb1d3e4655e897"
+  },
+  {
+    "fmt": "yaml",
+    "repository": "pallets/flask",
+    "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+    "path": ".github/workflows/lock.yaml",
+    "local": "benchmarks/revision/external-inputs/pallets-flask-.github__workflows__lock.yaml",
+    "sha256": "e05f221702cb1f6eb8548c2c9c7e7a296228f5eabb7bb3d5e7c9e34f766936a6"
+  },
+  {
+    "fmt": "yaml",
+    "repository": "pallets/flask",
+    "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+    "path": ".github/workflows/pre-commit.yaml",
+    "local": "benchmarks/revision/external-inputs/pallets-flask-.github__workflows__pre-commit.yaml",
+    "sha256": "eac3d145f47081e8ec73ce6f2b0b96738f9e64384b721863971bed2a8d8c10d1"
+  },
+  {
+    "fmt": "yaml",
+    "repository": "pallets/flask",
+    "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+    "path": ".github/workflows/publish.yaml",
+    "local": "benchmarks/revision/external-inputs/pallets-flask-.github__workflows__publish.yaml",
+    "sha256": "adafd17df08c2bf08cf4c13968a2c11063abb990d06989cc8131b333a72bedde"
+  },
+  {
+    "fmt": "toml",
+    "repository": "pallets/flask",
+    "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+    "path": "pyproject.toml",
+    "local": "benchmarks/revision/external-inputs/pallets-flask-pyproject.toml",
+    "sha256": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb"
+  },
+  {
+    "repository": "microsoft/vscode",
+    "fetch_error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "fmt": "yaml",
+    "repository": "astral-sh/ruff",
+    "commit": "b2758cbc6d9bcebb04e5d32ea59ce84c708fe328",
+    "path": ".github/workflows/ai-policy.yml",
+    "local": "benchmarks/revision/external-inputs/astral-sh-ruff-.github__workflows__ai-policy.yml",
+    "sha256": "03d84032ad6ec620bbca67d990fe01ab46e2f585e1c0461b765052389754783c"
+  },
+  {
+    "fmt": "yaml",
+    "repository": "astral-sh/ruff",
+    "commit": "b2758cbc6d9bcebb04e5d32ea59ce84c708fe328",
+    "path": ".github/workflows/build-binaries.yml",
+    "local": "benchmarks/revision/external-inputs/astral-sh-ruff-.github__workflows__build-binaries.yml",
+    "sha256": "ea46f133ab311237cec834434e92342ae6170e6b03f7e2a9976bf488f1f323dd"
+  },
+  {
+    "fmt": "yaml",
+    "repository": "astral-sh/ruff",
+    "commit": "b2758cbc6d9bcebb04e5d32ea59ce84c708fe328",
+    "path": ".github/workflows/build-docker.yml",
+    "local": "benchmarks/revision/external-inputs/astral-sh-ruff-.github__workflows__build-docker.yml",
+    "sha256": "19a17560509e2faf0a98c6bb27cbbde78db9e071bff37668a023d11b7d6ed2fb"
+  },
+  {
+    "fmt": "toml",
+    "repository": "astral-sh/ruff",
+    "commit": "b2758cbc6d9bcebb04e5d32ea59ce84c708fe328",
+    "path": "Cargo.toml",
+    "local": "benchmarks/revision/external-inputs/astral-sh-ruff-Cargo.toml",
+    "sha256": "cfe1a12522cdc78c705490bac09eda91670d4eb3adc11511ea75aa0212b93341"
+  },
+  {
+    "fmt": "toml",
+    "repository": "astral-sh/ruff",
+    "commit": "b2758cbc6d9bcebb04e5d32ea59ce84c708fe328",
+    "path": "_typos.toml",
+    "local": "benchmarks/revision/external-inputs/astral-sh-ruff-_typos.toml",
+    "sha256": "0f1d57864dba9467c19b24c350ad1ab3deb90d311287c7e7859c81990446f7b1"
+  },
+  {
+    "fmt": "toml",
+    "repository": "astral-sh/ruff",
+    "commit": "b2758cbc6d9bcebb04e5d32ea59ce84c708fe328",
+    "path": "clippy.toml",
+    "local": "benchmarks/revision/external-inputs/astral-sh-ruff-clippy.toml",
+    "sha256": "2342b62d1912e5122592629bc822dbebb9060f19afaf20407b08b14a2e9f3bf4"
+  },
+  {
+    "fmt": "json",
+    "repository": "astral-sh/ruff",
+    "commit": "b2758cbc6d9bcebb04e5d32ea59ce84c708fe328",
+    "path": "ruff.schema.json",
+    "local": "benchmarks/revision/external-inputs/astral-sh-ruff-ruff.schema.json",
+    "sha256": "1eda2167ee6c081650765aa38d4c96ed4c58f6ca6b6d24fdbf72c049b8d7c026"
+  },
+  {
+    "fmt": "json",
+    "repository": "astral-sh/ruff",
+    "commit": "b2758cbc6d9bcebb04e5d32ea59ce84c708fe328",
+    "path": "ty.schema.json",
+    "local": "benchmarks/revision/external-inputs/astral-sh-ruff-ty.schema.json",
+    "sha256": "3e3fe4b3be19170fd884cf97a1dbefdb91104aeac9a4a61a61d14ae9993cfaca"
+  }
+]

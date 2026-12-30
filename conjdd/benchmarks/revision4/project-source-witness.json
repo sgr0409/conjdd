@@ -1,0 +1,271 @@
+{
+  "source": "https://github.com/json5/json5/security/advisories/GHSA-9c47-m6qq-7p4h",
+  "original_b64": "eyJmb28iOiJiYXIiLCJfX3Byb3RvX18iOnsiaXNBZG1pbiI6dHJ1ZX19",
+  "selected_span": [
+    13,
+    41
+  ],
+  "selection_rule": "first recognized source pair whose key value differs in old/fixed parsed results",
+  "initial_outcomes": [
+    {
+      "status": "accept",
+      "value": {
+        "parsed": {
+          "foo": "bar"
+        },
+        "ownProto": false,
+        "customPrototype": true
+      },
+      "inheritedAdmin": true
+    },
+    {
+      "status": "accept",
+      "value": {
+        "parsed": {
+          "foo": "bar",
+          "__proto__": {
+            "isAdmin": true
+          }
+        },
+        "ownProto": true,
+        "customPrototype": false
+      },
+      "inheritedAdmin": false
+    }
+  ],
+  "methods": {
+    "CST-K": {
+      "text": "{\"foo\":\"\",\"__proto__\":{\"isAdmin\":true}}",
+      "calls": 120,
+      "seconds": 0.0023974580108188093,
+      "capped": false,
+      "certified": true,
+      "chars": 39,
+      "bytes": 39,
+      "constraint_attempts": 179,
+      "fidelity_rejections": 59,
+      "cst": {
+        "recognized_key_provenance": true,
+        "association": true,
+        "hierarchy": true,
+        "original_cst_error": false,
+        "result_cst_error": false,
+        "recognized_keys": 3,
+        "original_keys": 3
+      },
+      "byte_origins": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "result_b64": "eyJmb28iOiIiLCJfX3Byb3RvX18iOnsiaXNBZG1pbiI6dHJ1ZX19",
+      "final_outcomes": [
+        {
+          "status": "accept",
+          "value": {
+            "parsed": {
+              "foo": ""
+            },
+            "ownProto": false,
+            "customPrototype": true
+          },
+          "inheritedAdmin": true
+        },
+        {
+          "status": "accept",
+          "value": {
+            "parsed": {
+              "foo": "",
+              "__proto__": {
+                "isAdmin": true
+              }
+            },
+            "ownProto": true,
+            "customPrototype": false
+          },
+          "inheritedAdmin": false
+        }
+      ],
+      "source_witness_retained": true,
+      "inherited_admin_witness": true
+    },
+    "Pair-K": {
+      "text": "{\"__proto__\":{}}",
+      "calls": 43,
+      "seconds": 0.001482207968365401,
+      "capped": false,
+      "certified": true,
+      "chars": 16,
+      "bytes": 16,
+      "constraint_attempts": 67,
+      "fidelity_rejections": 24,
+      "cst": {
+        "recognized_key_provenance": true,
+        "association": true,
+        "hierarchy": true,
+        "original_cst_error": false,
+        "result_cst_error": false,
+        "recognized_keys": 1,
+        "original_keys": 3
+      },
+      "byte_origins": [
+        0,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        40,
+        41
+      ],
+      "result_b64": "eyJfX3Byb3RvX18iOnt9fQ==",
+      "final_outcomes": [
+        {
+          "status": "accept",
+          "value": {
+            "parsed": {},
+            "ownProto": false,
+            "customPrototype": true
+          },
+          "inheritedAdmin": false
+        },
+        {
+          "status": "accept",
+          "value": {
+            "parsed": {
+              "__proto__": {}
+            },
+            "ownProto": true,
+            "customPrototype": false
+          },
+          "inheritedAdmin": false
+        }
+      ],
+      "source_witness_retained": false,
+      "inherited_admin_witness": false
+    },
+    "Pair-source": {
+      "text": "{\"__proto__\":{\"isAdmin\":true}}",
+      "calls": 12,
+      "seconds": 0.0013267920003272593,
+      "capped": false,
+      "certified": true,
+      "chars": 30,
+      "bytes": 30,
+      "constraint_attempts": 121,
+      "fidelity_rejections": 109,
+      "cst": {
+        "recognized_key_provenance": true,
+        "association": true,
+        "hierarchy": true,
+        "original_cst_error": false,
+        "result_cst_error": false,
+        "recognized_keys": 2,
+        "original_keys": 3
+      },
+      "byte_origins": [
+        0,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "result_b64": "eyJfX3Byb3RvX18iOnsiaXNBZG1pbiI6dHJ1ZX19",
+      "final_outcomes": [
+        {
+          "status": "accept",
+          "value": {
+            "parsed": {},
+            "ownProto": false,
+            "customPrototype": true
+          },
+          "inheritedAdmin": true
+        },
+        {
+          "status": "accept",
+          "value": {
+            "parsed": {
+              "__proto__": {
+                "isAdmin": true
+              }
+            },
+            "ownProto": true,
+            "customPrototype": false
+          },
+          "inheritedAdmin": false
+        }
+      ],
+      "source_witness_retained": true,
+      "inherited_admin_witness": true
+    }
+  }
+}

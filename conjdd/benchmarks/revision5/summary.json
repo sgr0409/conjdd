@@ -1,0 +1,1277 @@
+{
+  "seed": 20261220,
+  "uncertainty": "2000 bootstrap draws; collapse repeated measurements to input medians before resampling; scalability clusters are format/axis or production repository. Intervals are conditional on this designed cohort, not population or causal generalization.",
+  "anchored": {
+    "n": 180,
+    "applicable": 14,
+    "union_with_expanded_reason": 29,
+    "new_cases": [
+      "JSONTestSuite/test_parsing/i_string_1st_surrogate_but_2nd_missing.json",
+      "JSONTestSuite/test_parsing/i_string_incomplete_surrogate_and_escape_valid.json",
+      "JSONTestSuite/test_parsing/i_string_inverted_surrogates_U+1D11E.json"
+    ],
+    "shorter": 5,
+    "new_cases_shorter": 0,
+    "capped": 0,
+    "median_total_seconds": 0.06478464597603306,
+    "abstentions": {
+      "source-anchored bridge implemented only for JSON": 142,
+      "available": 14,
+      "ValueError: source CST has errors": 6,
+      "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xfa in position 7: invalid start byte": 1,
+      "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xed in position 2: invalid continuation byte": 1,
+      "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 2: invalid start byte": 1,
+      "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe9 in position 2: invalid continuation byte": 1,
+      "UnicodeDecodeError: 'utf-8' codec can't decode byte 0x81 in position 2: invalid start byte": 1,
+      "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf4 in position 2: invalid continuation byte": 1,
+      "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xc0 in position 2: invalid start byte": 1,
+      "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xfc in position 2: invalid start byte": 2,
+      "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe0 in position 2: invalid continuation byte": 1,
+      "JSONDecodeError: Extra data: line 1 column 10 (char 9)": 1,
+      "JSONDecodeError: Invalid \\escape: line 1 column 3 (char 2)": 3,
+      "JSONDecodeError: Invalid \\escape: line 1 column 15 (char 14)": 1,
+      "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe5 in position 3: invalid continuation byte": 1,
+      "JSONDecodeError: Invalid \\escape: line 1 column 2 (char 1)": 1,
+      "JSONDecodeError: Expecting value: line 1 column 6 (char 5)": 1
+    }
+  },
+  "assertions": {
+    "candidate_operation_pairs": 1350,
+    "unique_source_inputs": 1104,
+    "eligible": 26,
+    "eligible_unique_inputs": 24,
+    "projects": {
+      "fastjsonschema": {
+        "candidate_pairs": 868,
+        "eligible": 22,
+        "methods": {
+          "partition": {
+            "assertions": 22,
+            "source_intervals": 4,
+            "payloads": 21,
+            "capped": 22
+          },
+          "paths": {
+            "assertions": 22,
+            "source_intervals": 4,
+            "payloads": 21,
+            "capped": 22
+          },
+          "reason": {
+            "assertions": 22,
+            "source_intervals": 4,
+            "payloads": 21,
+            "capped": 22
+          },
+          "site": {
+            "assertions": 22,
+            "source_intervals": 4,
+            "payloads": 21,
+            "capped": 22
+          },
+          "assertion": {
+            "assertions": 22,
+            "source_intervals": 4,
+            "payloads": 21,
+            "capped": 22
+          },
+          "source": {
+            "assertions": 22,
+            "source_intervals": 22,
+            "payloads": 22,
+            "capped": 4
+          }
+        }
+      },
+      "markupsafe": {
+        "candidate_pairs": 2,
+        "eligible": 2,
+        "methods": {
+          "partition": {
+            "assertions": 0,
+            "source_intervals": 0,
+            "payloads": 0,
+            "capped": 2
+          },
+          "paths": {
+            "assertions": 0,
+            "source_intervals": 0,
+            "payloads": 0,
+            "capped": 2
+          },
+          "reason": {
+            "assertions": 0,
+            "source_intervals": 0,
+            "payloads": 0,
+            "capped": 2
+          },
+          "site": {
+            "assertions": 0,
+            "source_intervals": 0,
+            "payloads": 0,
+            "capped": 2
+          },
+          "assertion": {
+            "assertions": 2,
+            "source_intervals": 0,
+            "payloads": 0,
+            "capped": 2
+          },
+          "source": {
+            "assertions": 2,
+            "source_intervals": 2,
+            "payloads": 2,
+            "capped": 2
+          }
+        }
+      },
+      "tomlkit": {
+        "candidate_pairs": 480,
+        "eligible": 2,
+        "methods": {
+          "partition": {
+            "assertions": 1,
+            "source_intervals": 0,
+            "payloads": 0,
+            "capped": 0
+          },
+          "paths": {
+            "assertions": 1,
+            "source_intervals": 0,
+            "payloads": 0,
+            "capped": 0
+          },
+          "reason": {
+            "assertions": 2,
+            "source_intervals": 2,
+            "payloads": 0,
+            "capped": 0
+          },
+          "site": {
+            "assertions": 2,
+            "source_intervals": 2,
+            "payloads": 0,
+            "capped": 0
+          },
+          "assertion": {
+            "assertions": 2,
+            "source_intervals": 0,
+            "payloads": 0,
+            "capped": 0
+          },
+          "source": {
+            "assertions": 2,
+            "source_intervals": 2,
+            "payloads": 0,
+            "capped": 0
+          }
+        }
+      }
+    },
+    "exclusions": {
+      "old and fixed outcomes agree": 1138,
+      "fixed release does not satisfy independent assertion": 3,
+      "reference resolution excluded before compilation": 111,
+      "stdlib reference does not accept source": 72
+    },
+    "methods": {
+      "partition": {
+        "n": 26,
+        "assertions_retained": 23,
+        "source_intervals_retained": 4,
+        "exact_payloads": 21,
+        "payload_measurable": 24,
+        "median_bytes": 41.0,
+        "median_requests": 128.0,
+        "median_invocations": 16.0,
+        "median_seconds": 0.003622396005084738,
+        "capped": 24,
+        "certified": 2,
+        "source_metrics": {
+          "key_value_association": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0
+          },
+          "original_parent": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0
+          },
+          "scalar_type": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0,
+            "not_applicable_container_units": 44
+          }
+        }
+      },
+      "paths": {
+        "n": 26,
+        "assertions_retained": 23,
+        "source_intervals_retained": 4,
+        "exact_payloads": 21,
+        "payload_measurable": 24,
+        "median_bytes": 41.0,
+        "median_requests": 128.0,
+        "median_invocations": 16.0,
+        "median_seconds": 0.003517438017297536,
+        "capped": 24,
+        "certified": 2,
+        "source_metrics": {
+          "key_value_association": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0
+          },
+          "original_parent": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0
+          },
+          "scalar_type": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0,
+            "not_applicable_container_units": 44
+          }
+        }
+      },
+      "reason": {
+        "n": 26,
+        "assertions_retained": 24,
+        "source_intervals_retained": 6,
+        "exact_payloads": 21,
+        "payload_measurable": 24,
+        "median_bytes": 41.0,
+        "median_requests": 128.0,
+        "median_invocations": 16.0,
+        "median_seconds": 0.0036089375207666308,
+        "capped": 24,
+        "certified": 2,
+        "source_metrics": {
+          "key_value_association": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0
+          },
+          "original_parent": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0
+          },
+          "scalar_type": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0,
+            "not_applicable_container_units": 44
+          }
+        }
+      },
+      "site": {
+        "n": 26,
+        "assertions_retained": 24,
+        "source_intervals_retained": 6,
+        "exact_payloads": 21,
+        "payload_measurable": 24,
+        "median_bytes": 41.0,
+        "median_requests": 128.0,
+        "median_invocations": 16.0,
+        "median_seconds": 0.0035486039996612817,
+        "capped": 24,
+        "certified": 2,
+        "source_metrics": {
+          "key_value_association": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0
+          },
+          "original_parent": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0
+          },
+          "scalar_type": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0,
+            "not_applicable_container_units": 44
+          }
+        }
+      },
+      "assertion": {
+        "n": 26,
+        "assertions_retained": 26,
+        "source_intervals_retained": 4,
+        "exact_payloads": 21,
+        "payload_measurable": 24,
+        "median_bytes": 41.5,
+        "median_requests": 128.0,
+        "median_invocations": 16.0,
+        "median_seconds": 0.0036123954923823476,
+        "capped": 24,
+        "certified": 2,
+        "source_metrics": {
+          "key_value_association": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0
+          },
+          "original_parent": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0
+          },
+          "scalar_type": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0,
+            "not_applicable_container_units": 44
+          }
+        }
+      },
+      "source": {
+        "n": 26,
+        "assertions_retained": 26,
+        "source_intervals_retained": 26,
+        "exact_payloads": 24,
+        "payload_measurable": 24,
+        "median_bytes": 42.5,
+        "median_requests": 107.0,
+        "median_invocations": 10.0,
+        "median_seconds": 0.004086374508915469,
+        "capped": 6,
+        "certified": 20,
+        "source_metrics": {
+          "key_value_association": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0
+          },
+          "original_parent": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0
+          },
+          "scalar_type": {
+            "outputs_audited": 24,
+            "outputs_with_detected_violation": 0,
+            "unknown_units": 0,
+            "not_applicable_container_units": 44
+          }
+        }
+      }
+    },
+    "posthoc_proxy_panel": {
+      "partition": {
+        "n": 56,
+        "TP": 53,
+        "FP": 3,
+        "gold": "retention of the independently specified upstream assertion, NOT causal mechanism equivalence",
+        "selection": "deduplicated reducer-selected outputs, not held-out data"
+      },
+      "paths": {
+        "n": 56,
+        "TP": 53,
+        "FP": 3,
+        "gold": "retention of the independently specified upstream assertion, NOT causal mechanism equivalence",
+        "selection": "deduplicated reducer-selected outputs, not held-out data"
+      },
+      "reason": {
+        "n": 56,
+        "TP": 49,
+        "FN": 4,
+        "TN": 1,
+        "FP": 2,
+        "gold": "retention of the independently specified upstream assertion, NOT causal mechanism equivalence",
+        "selection": "deduplicated reducer-selected outputs, not held-out data"
+      },
+      "site": {
+        "n": 56,
+        "TP": 49,
+        "FN": 4,
+        "TN": 1,
+        "FP": 2,
+        "gold": "retention of the independently specified upstream assertion, NOT causal mechanism equivalence",
+        "selection": "deduplicated reducer-selected outputs, not held-out data"
+      }
+    }
+  },
+  "scalability": {
+    "cases": 41,
+    "runs": 798,
+    "statuses": {
+      "completed": 760,
+      "timeout": 38
+    },
+    "methods": {
+      "Flat-K": {
+        "runs": 123,
+        "valid": 123,
+        "abstentions": 0,
+        "timeouts": 0,
+        "capped": 84,
+        "certificates": 39,
+        "bad_independent_certificates": 0,
+        "median_case_seconds_conditional_completion": 0.00649266701657325,
+        "time_cluster_ci95": [
+          0.0040305414877366275,
+          0.012244395504239947
+        ],
+        "median_case_rss_MB": 31.125,
+        "median_independent_verification_seconds": 5.125009920448065e-06
+      },
+      "CST-K": {
+        "runs": 123,
+        "valid": 123,
+        "abstentions": 0,
+        "timeouts": 0,
+        "capped": 72,
+        "certificates": 51,
+        "bad_independent_certificates": 0,
+        "median_case_seconds_conditional_completion": 0.01006900001084432,
+        "time_cluster_ci95": [
+          0.00825266697211191,
+          0.015960457967594266
+        ],
+        "median_case_rss_MB": 31.28125,
+        "median_independent_verification_seconds": 1.912500010803342e-05
+      },
+      "Strict-source": {
+        "runs": 123,
+        "valid": 111,
+        "abstentions": 0,
+        "timeouts": 12,
+        "capped": 72,
+        "certificates": 39,
+        "bad_independent_certificates": 0,
+        "median_case_seconds_conditional_completion": 0.08460175001528114,
+        "time_cluster_ci95": [
+          0.04025954200187698,
+          0.18058833299437538
+        ],
+        "median_case_rss_MB": 31.390625,
+        "median_independent_verification_seconds": 0.001830749970395118
+      },
+      "Tree": {
+        "runs": 123,
+        "valid": 102,
+        "abstentions": 21,
+        "timeouts": 0,
+        "capped": 36,
+        "certificates": 66,
+        "bad_independent_certificates": 0,
+        "median_case_seconds_conditional_completion": 0.009867645479971543,
+        "time_cluster_ci95": [
+          0.005258708028122783,
+          0.020840334007516503
+        ],
+        "median_case_rss_MB": 31.109375,
+        "median_independent_verification_seconds": 0.00023716650321148336
+      },
+      "Hybrid": {
+        "runs": 123,
+        "valid": 123,
+        "abstentions": 0,
+        "timeouts": 0,
+        "capped": 54,
+        "certificates": 69,
+        "bad_independent_certificates": 0,
+        "median_case_seconds_conditional_completion": 0.012490374967455864,
+        "time_cluster_ci95": [
+          0.006801582989282906,
+          0.0430558334919624
+        ],
+        "median_case_rss_MB": 31.109375,
+        "median_independent_verification_seconds": 0.00024370901519432664
+      },
+      "Picireny-source": {
+        "runs": 123,
+        "valid": 111,
+        "abstentions": 0,
+        "timeouts": 12,
+        "capped": 60,
+        "certificates": 51,
+        "bad_independent_certificates": 0,
+        "median_case_seconds_conditional_completion": 0.0785733750090003,
+        "time_cluster_ci95": [
+          0.07443020801292732,
+          0.12156495900126174
+        ],
+        "median_case_rss_MB": 41.78125,
+        "median_independent_verification_seconds": 0.00037870905362069607
+      }
+    },
+    "size_series": {
+      "json/Flat-K": [
+        {
+          "input_bytes": 965,
+          "median_seconds": 0.002829790988471359,
+          "repeat_seconds": [
+            0.002829790988471359,
+            0.002778083027806133,
+            0.002890624979045242
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 16325,
+          "median_seconds": 0.007211333024315536,
+          "repeat_seconds": [
+            0.007211333024315536,
+            0.00724108301801607,
+            0.007174291997216642
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 131013,
+          "median_seconds": 0.04370383295463398,
+          "repeat_seconds": [
+            0.04328179202275351,
+            0.04370383295463398,
+            0.04372650000732392
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 1048517,
+          "median_seconds": 0.31178729102248326,
+          "repeat_seconds": [
+            0.3108594580553472,
+            0.31393558299168944,
+            0.31178729102248326
+          ],
+          "timeouts": 0
+        }
+      ],
+      "yaml/Flat-K": [
+        {
+          "input_bytes": 957,
+          "median_seconds": 0.00649266701657325,
+          "repeat_seconds": [
+            0.0077874999842606485,
+            0.006442458019591868,
+            0.00649266701657325
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 16317,
+          "median_seconds": 0.019760499999392778,
+          "repeat_seconds": [
+            0.01884587504900992,
+            0.019760499999392778,
+            0.02010170801077038
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 131005,
+          "median_seconds": 0.12884770799428225,
+          "repeat_seconds": [
+            0.14089683297788724,
+            0.12884770799428225,
+            0.12880324997240677
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 1048509,
+          "median_seconds": 0.9798604999668896,
+          "repeat_seconds": [
+            0.9798604999668896,
+            1.0239186249673367,
+            0.9736588330124505
+          ],
+          "timeouts": 0
+        }
+      ],
+      "json/CST-K": [
+        {
+          "input_bytes": 965,
+          "median_seconds": 0.004447125014849007,
+          "repeat_seconds": [
+            0.004526542034000158,
+            0.004404458974022418,
+            0.004447125014849007
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 16325,
+          "median_seconds": 0.023898874991573393,
+          "repeat_seconds": [
+            0.024049375031609088,
+            0.023898874991573393,
+            0.02330854197498411
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 131013,
+          "median_seconds": 0.1653981669805944,
+          "repeat_seconds": [
+            0.1653981669805944,
+            0.16221375000895932,
+            0.16649733297526836
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 1048517,
+          "median_seconds": 1.3472483750083484,
+          "repeat_seconds": [
+            1.3280962919816375,
+            1.3472483750083484,
+            1.3490013330010697
+          ],
+          "timeouts": 0
+        }
+      ],
+      "yaml/CST-K": [
+        {
+          "input_bytes": 957,
+          "median_seconds": 0.003920292016118765,
+          "repeat_seconds": [
+            0.003920292016118765,
+            0.003940250026062131,
+            0.0038382079801522195
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 16317,
+          "median_seconds": 0.014776791969779879,
+          "repeat_seconds": [
+            0.016024624987039715,
+            0.014760625024791807,
+            0.014776791969779879
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 131005,
+          "median_seconds": 0.10044379200553522,
+          "repeat_seconds": [
+            0.10044379200553522,
+            0.09736324998084456,
+            0.10129062499618158
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 1048509,
+          "median_seconds": 0.7712192499893717,
+          "repeat_seconds": [
+            0.7712192499893717,
+            0.779860083013773,
+            0.7587043329840526
+          ],
+          "timeouts": 0
+        }
+      ],
+      "json/Strict-source": [
+        {
+          "input_bytes": 965,
+          "median_seconds": 0.023313958023209125,
+          "repeat_seconds": [
+            0.023485790996346623,
+            0.02240008400985971,
+            0.023313958023209125
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 16325,
+          "median_seconds": 0.18058833299437538,
+          "repeat_seconds": [
+            0.18058833299437538,
+            0.1828322500223294,
+            0.17970016703475267
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 131013,
+          "median_seconds": 1.3563738749944605,
+          "repeat_seconds": [
+            1.3563738749944605,
+            1.3500149170286022,
+            1.365565542015247
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 1048517,
+          "median_seconds": null,
+          "repeat_seconds": [],
+          "timeouts": 3
+        }
+      ],
+      "yaml/Strict-source": [
+        {
+          "input_bytes": 957,
+          "median_seconds": 0.05784799996763468,
+          "repeat_seconds": [
+            0.05758308299118653,
+            0.05784799996763468,
+            0.0585770410252735
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 16317,
+          "median_seconds": 0.7178042079904117,
+          "repeat_seconds": [
+            0.7009656250011176,
+            0.7179602499818429,
+            0.7178042079904117
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 131005,
+          "median_seconds": null,
+          "repeat_seconds": [],
+          "timeouts": 3
+        },
+        {
+          "input_bytes": 1048509,
+          "median_seconds": null,
+          "repeat_seconds": [],
+          "timeouts": 3
+        }
+      ],
+      "json/Tree": [
+        {
+          "input_bytes": 965,
+          "median_seconds": 0.002653250005096197,
+          "repeat_seconds": [
+            0.0027057499974034727,
+            0.002653250005096197,
+            0.0026092089829035103
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 16325,
+          "median_seconds": 0.0030051659559831023,
+          "repeat_seconds": [
+            0.003727167029865086,
+            0.0030051659559831023,
+            0.0029282919713295996
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 131013,
+          "median_seconds": 0.005631958018057048,
+          "repeat_seconds": [
+            0.005773792043328285,
+            0.005460499960463494,
+            0.005631958018057048
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 1048517,
+          "median_seconds": 0.025616917002480477,
+          "repeat_seconds": [
+            0.025216582987923175,
+            0.025616917002480477,
+            0.025836291955783963
+          ],
+          "timeouts": 0
+        }
+      ],
+      "yaml/Tree": [
+        {
+          "input_bytes": 957,
+          "median_seconds": 0.007158333028201014,
+          "repeat_seconds": [
+            0.006998625001870096,
+            0.007158333028201014,
+            0.007271084003150463
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 16317,
+          "median_seconds": 0.046170457964763045,
+          "repeat_seconds": [
+            0.047731666010804474,
+            0.0446774999727495,
+            0.046170457964763045
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 131005,
+          "median_seconds": 0.32888154103420675,
+          "repeat_seconds": [
+            0.3236413749982603,
+            0.33141166699351743,
+            0.32888154103420675
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 1048509,
+          "median_seconds": 2.4950581250013784,
+          "repeat_seconds": [
+            2.4865896250121295,
+            2.497622750001028,
+            2.4950581250013784
+          ],
+          "timeouts": 0
+        }
+      ],
+      "json/Hybrid": [
+        {
+          "input_bytes": 965,
+          "median_seconds": 0.0025985840475186706,
+          "repeat_seconds": [
+            0.0025985840475186706,
+            0.0026803750079125166,
+            0.002558792009949684
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 16325,
+          "median_seconds": 0.002955125004518777,
+          "repeat_seconds": [
+            0.002955957956146449,
+            0.0029110839823260903,
+            0.002955125004518777
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 131013,
+          "median_seconds": 0.005585416976828128,
+          "repeat_seconds": [
+            0.005585416976828128,
+            0.0059733749949373305,
+            0.0054598330170847476
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 1048517,
+          "median_seconds": 0.027184958977159113,
+          "repeat_seconds": [
+            0.02893070800928399,
+            0.027184958977159113,
+            0.026572083996143192
+          ],
+          "timeouts": 0
+        }
+      ],
+      "yaml/Hybrid": [
+        {
+          "input_bytes": 957,
+          "median_seconds": 0.007247917004860938,
+          "repeat_seconds": [
+            0.007130834041163325,
+            0.007247917004860938,
+            0.0073166670044884086
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 16317,
+          "median_seconds": 0.046199875010643154,
+          "repeat_seconds": [
+            0.04473545798100531,
+            0.046199875010643154,
+            0.04849237500457093
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 131005,
+          "median_seconds": 0.321950540994294,
+          "repeat_seconds": [
+            0.31862416700460017,
+            0.321950540994294,
+            0.3275407499750145
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 1048509,
+          "median_seconds": 2.504748583014589,
+          "repeat_seconds": [
+            2.4890882500330918,
+            2.504748583014589,
+            2.5552435000427067
+          ],
+          "timeouts": 0
+        }
+      ],
+      "json/Picireny-source": [
+        {
+          "input_bytes": 965,
+          "median_seconds": 0.06527129199821502,
+          "repeat_seconds": [
+            0.06702133297221735,
+            0.06527129199821502,
+            0.06258066697046161
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 16325,
+          "median_seconds": 0.2899941250216216,
+          "repeat_seconds": [
+            0.2806289169820957,
+            0.2899941250216216,
+            0.2912449589930475
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 131013,
+          "median_seconds": 1.819692833989393,
+          "repeat_seconds": [
+            1.8190992909949273,
+            1.819692833989393,
+            1.9039495419710875
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 1048517,
+          "median_seconds": null,
+          "repeat_seconds": [],
+          "timeouts": 3
+        }
+      ],
+      "yaml/Picireny-source": [
+        {
+          "input_bytes": 957,
+          "median_seconds": 0.05611429101554677,
+          "repeat_seconds": [
+            0.05611429101554677,
+            0.05583549995208159,
+            0.056529374967794865
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 16317,
+          "median_seconds": 0.18764166603796184,
+          "repeat_seconds": [
+            0.19095129100605845,
+            0.17461979103973135,
+            0.18764166603796184
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 131005,
+          "median_seconds": 1.0326707499916665,
+          "repeat_seconds": [
+            1.0326707499916665,
+            1.210285874956753,
+            0.997355375031475
+          ],
+          "timeouts": 0
+        },
+        {
+          "input_bytes": 1048509,
+          "median_seconds": null,
+          "repeat_seconds": [],
+          "timeouts": 3
+        }
+      ]
+    },
+    "budgets": {
+      "16": {
+        "runs": 24,
+        "timeouts": 4,
+        "certificates": 0
+      },
+      "64": {
+        "runs": 738,
+        "timeouts": 24,
+        "certificates": 315
+      },
+      "128": {
+        "runs": 24,
+        "timeouts": 4,
+        "certificates": 17
+      }
+    }
+  },
+  "optimization": {
+    "runs": 246,
+    "paired_applicable_cases": 34,
+    "identical_output_hashes_and_requests": true,
+    "median_time_ratio_stream_over_eager": 0.9959981863223025,
+    "time_cluster_ci95": [
+      0.947426893033074,
+      1.0015493377173361
+    ],
+    "median_rss_ratio_stream_over_eager": 0.9997482376636455,
+    "rss_cluster_ci95": [
+      0.9969681657402729,
+      1.0
+    ],
+    "default": "eager retained for historical reproducibility; streaming is opt-in"
+  },
+  "type_cache_optimization": {
+    "runs": 246,
+    "paired_completed_cases": 37,
+    "identical_outputs_and_requests_on_paired_cases": true,
+    "median_time_ratio": 0.7723291321632275,
+    "time_cluster_ci95": [
+      0.7091245721983405,
+      0.9938499461620621
+    ],
+    "timeouts_before": 12,
+    "timeouts_after": 9
+  },
+  "perses": {
+    "jar_sha256": "196ef7a7c5ee668f89335fc558d4588dd249f821c4e9ac08a892b448aa08da89",
+    "release": "v2.8",
+    "release_url": "https://github.com/uw-pluverse/perses/releases/download/v2.8/perses_deploy.jar",
+    "cases": [
+      {
+        "family": "parent-hoist",
+        "original_b64": "c2VydmljZToKICBwb3J0OiA4MDgwCiAgbWVzc2FnZTogQlVHCmRhdGFiYXNlOgogIHBvcnQ6IDU0MzIKbm9pc2U6IDAKcGFkZGluZzogdW5yZWxhdGVkIDAwCg==",
+        "contract": "retained unique key/index paths, native types, BUG; no occurrence-span claim",
+        "budget": 256,
+        "methods": {
+          "Perses": {
+            "bytes": 24,
+            "result_b64": "c2VydmljZToKIG1lc3NhZ2U6ICJCVUci",
+            "calls": 142,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 1.5422850829781964,
+            "error": null,
+            "pre_finish_calls": 30,
+            "external_attempts": 30,
+            "frontend": "jackson-yaml with YAML_FORMAT",
+            "query_cache": false
+          },
+          "CST-path": {
+            "bytes": 78,
+            "result_b64": "c2VydmljZToKICBwb3J0OiA4MDgwCiAgbWVzc2FnZTogQlVHCmRhdGFiYXNlOgogIHBvcnQ6IDAKcGFkZGluZzogdW5yZWxhdGVkIDAw",
+            "calls": 256,
+            "valid": true,
+            "capped": true,
+            "certified_byte_finish": false,
+            "wall_seconds": 0.02248033304931596,
+            "error": null,
+            "pre_finish_calls": 256
+          },
+          "Picireny": {
+            "bytes": 22,
+            "result_b64": "c2VydmljZToKIG1lc3NhZ2U6IEJVRw==",
+            "calls": 227,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 0.08316616696538404,
+            "error": null,
+            "pre_finish_calls": 145
+          },
+          "Tree": {
+            "bytes": 22,
+            "result_b64": "c2VydmljZToKIG1lc3NhZ2U6IEJVRw==",
+            "calls": 138,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 0.008387417008634657,
+            "error": null,
+            "pre_finish_calls": 33
+          }
+        }
+      },
+      {
+        "family": "value-root-kind",
+        "original_b64": "cmVxdWlyZWQ6CiAgcGF5bG9hZDogQlVHCm90aGVyOgogIHBheWxvYWQ6IHVudXNlZApub2lzZTogMApwYWRkaW5nOiB1bnJlbGF0ZWQgMDAK",
+        "contract": "retained unique key/index paths, native types, BUG; no occurrence-span claim",
+        "budget": 256,
+        "methods": {
+          "Perses": {
+            "bytes": 25,
+            "result_b64": "cmVxdWlyZWQ6CiBwYXlsb2FkOiAiQlVHIg==",
+            "calls": 129,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 1.400347541028168,
+            "error": null,
+            "pre_finish_calls": 25,
+            "external_attempts": 25,
+            "frontend": "jackson-yaml with YAML_FORMAT",
+            "query_cache": false
+          },
+          "CST-path": {
+            "bytes": 23,
+            "result_b64": "cmVxdWlyZWQ6CiBwYXlsb2FkOiBCVUc=",
+            "calls": 229,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 0.011441249982453883,
+            "error": null,
+            "pre_finish_calls": 155
+          },
+          "Picireny": {
+            "bytes": 23,
+            "result_b64": "cmVxdWlyZWQ6CiBwYXlsb2FkOiBCVUc=",
+            "calls": 213,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 0.01151183299953118,
+            "error": null,
+            "pre_finish_calls": 128
+          },
+          "Tree": {
+            "bytes": 23,
+            "result_b64": "cmVxdWlyZWQ6CiBwYXlsb2FkOiBCVUc=",
+            "calls": 121,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 0.007346583006437868,
+            "error": null,
+            "pre_finish_calls": 31
+          }
+        }
+      },
+      {
+        "family": "scalar-type",
+        "original_b64": "cmVxdWlyZWQ6IEJVRwptZWFzdXJlOiAxMDAwLjAKbm9pc2U6IDAKcGFkZGluZzogdW5yZWxhdGVkIDAwCg==",
+        "contract": "retained unique key/index paths, native types, BUG; no occurrence-span claim",
+        "budget": 256,
+        "methods": {
+          "Perses": {
+            "bytes": 15,
+            "result_b64": "cmVxdWlyZWQ6ICJCVUci",
+            "calls": 80,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 1.1808885830105282,
+            "error": null,
+            "pre_finish_calls": 17,
+            "external_attempts": 17,
+            "frontend": "jackson-yaml with YAML_FORMAT",
+            "query_cache": false
+          },
+          "CST-path": {
+            "bytes": 13,
+            "result_b64": "cmVxdWlyZWQ6IEJVRw==",
+            "calls": 98,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 0.0030116660054773092,
+            "error": null,
+            "pre_finish_calls": 57
+          },
+          "Picireny": {
+            "bytes": 13,
+            "result_b64": "cmVxdWlyZWQ6IEJVRw==",
+            "calls": 121,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 0.0047022500075399876,
+            "error": null,
+            "pre_finish_calls": 80
+          },
+          "Tree": {
+            "bytes": 13,
+            "result_b64": "cmVxdWlyZWQ6IEJVRw==",
+            "calls": 83,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 0.0038948339642956853,
+            "error": null,
+            "pre_finish_calls": 28
+          }
+        }
+      },
+      {
+        "family": "repeated-names",
+        "original_b64": "bGVmdDoKICB0b2tlbjogQlVHCnJpZ2h0OgogIHRva2VuOiAnMCcKbm9pc2U6IDAKcGFkZGluZzogdW5yZWxhdGVkIDAwCg==",
+        "contract": "retained unique key/index paths, native types, BUG; no occurrence-span claim",
+        "budget": 256,
+        "methods": {
+          "Perses": {
+            "bytes": 19,
+            "result_b64": "bGVmdDoKIHRva2VuOiAiQlVHIg==",
+            "calls": 107,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 1.403124917007517,
+            "error": null,
+            "pre_finish_calls": 25,
+            "external_attempts": 25,
+            "frontend": "jackson-yaml with YAML_FORMAT",
+            "query_cache": false
+          },
+          "CST-path": {
+            "bytes": 68,
+            "result_b64": "bGVmdDoKICB0b2tlbjogQlVHCnJpZ2h0OgogIHRva2VuOiAwJwpub2lzZTogMApwYWRkaW5nOiB1bnJlbGF0ZWQgMDA=",
+            "calls": 256,
+            "valid": true,
+            "capped": true,
+            "certified_byte_finish": false,
+            "wall_seconds": 0.02330383297521621,
+            "error": null,
+            "pre_finish_calls": 256
+          },
+          "Picireny": {
+            "bytes": 17,
+            "result_b64": "bGVmdDoKIHRva2VuOiBCVUc=",
+            "calls": 192,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 0.009870333014987409,
+            "error": null,
+            "pre_finish_calls": 128
+          },
+          "Tree": {
+            "bytes": 17,
+            "result_b64": "bGVmdDoKIHRva2VuOiBCVUc=",
+            "calls": 102,
+            "valid": true,
+            "capped": false,
+            "certified_byte_finish": true,
+            "wall_seconds": 0.006332499964628369,
+            "error": null,
+            "pre_finish_calls": 31
+          }
+        }
+      }
+    ]
+  },
+  "record_hashes": {
+    "anchored-primary.json": "3641035ea8c5245f7b66439333ca484b71effddff6da60afaa02e8a467048e7b",
+    "assertion-census.json": "ac6dd725d9c97f05f1ea7d6c0bb47056ee40a081736a904e8d88fdd0402d6572",
+    "assertion-protocol.json": "f43000877b6d1b5343e6d096ad32f89cfc2ea5b0e9902aae5da7bf028fffe604",
+    "compiled-cache-counterexample.json": "193da227ea8b99c5fc1d3c920eada8b9d7f1cffa0dec62511c4b6f464de55103",
+    "perses.json": "a4f57396d4969b14ea80d7c0df0f41a62b40d586e995e692095ce5ad8b3b0fe0",
+    "scalability-inputs.json": "0e071e303e0160aa08d8694b1e16416283c9c2c1750e373c35bf473c0dc18490",
+    "scalability.json": "e8f9da206d997249c06cf5d02501d13bdb8edb246da328a257ef10d7ebe6f578",
+    "streaming-optimization.json": "55fe7f624f75be00d3846c13e31abe77c3208c4b24a650b84ddfb5f0d4fcf797",
+    "timeout-memory.json": "bd7ae49d8acc29701680ee3652303cce659c5c27c5929da6282c6fef9435f600",
+    "type-cache-optimization.json": "93faebed6b615d77bf146695b0bc8b6b6f65cd024b4aef9b274440f361a1f3e8",
+    "verification.json": "4fee61d06efbbf160cefc166033e2c413e3e7dac9139658b6515f3e5b5d9a517"
+  }
+}

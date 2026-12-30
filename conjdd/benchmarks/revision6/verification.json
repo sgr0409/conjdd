@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "exhaustive_task_states": 32640,
+    "independently_replayed_small_local_results": 48,
+    "official_probdd_source_certificates": 48,
+    "official_probdd_single_deletions": 1984,
+    "published_path_tool_outputs": 70,
+    "path_byte_certificates": 55,
+    "fresh_pinned_consumer_outcomes": 1171,
+    "platform_sensitive_coverage_differences": 0,
+    "conservative_selection_tasks": 36
+  },
+  "scope": "Independent finite enumeration and fresh outcome replay, not independent diagnosis, global tree optimality or a proof of nondeterminism absence."
+}

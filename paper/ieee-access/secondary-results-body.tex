@@ -1,0 +1,286 @@
+\section{Documented defects and diagnostic validation}
+\label{sec:documented-defects}
+We replay pinned before/after releases against upstream regression assertions and documented fixes. The confirmed cohort contains 28 inputs covering six documented mechanisms in two projects: js-yaml's extra flow commas (issue 321), tab indentation (80), prototype-key setter (164), empty-anchor binding (301), trailing numeric underscores (335), and fastjsonschema's Boolean/number equality in const validation. The YAML comparisons use 3.14.1 versus 4.1.0, except underscore handling uses 3.8.2 versus 3.8.3. The schema comparison uses 2.21.2 versus 2.22.0, the release that documents the equality fix~\cite{jsyamlfixes,fastschemafixes}. The inputs include four context variations per mechanism plus four compound tab/comma cases. Four additional null-byte candidates fail the required before/after acceptance contrast and are excluded from the confirmed cohort, with their outcomes retained.
+
+Mechanism labels combine the upstream expected behavior with an independent trigger check: the prototype key's own-property behavior, empty-anchor binding values, numeric/string resolution, a Boolean-versus-number const assertion, or the fixed parser's pinned throw-site evidence, supported by upstream regression expectations. The workers record diagnostic reasons and loader call sites, but the class/path guard does not use the latter. These checks establish the stated regression mechanisms on pinned releases; they do not constitute coverage-equivalence proofs or establish 28 independent defects. Date-context changes, default integer representation limits and ordinary version interoperability are not counted in this defect cohort.
+
+We rerun reduction with class/path limits 0, 1, 8, 32, 128 and unlimited, and with an additional reason guard. Table~\ref{tab:mechanism-validation} compares the guards. A separate mechanism-specific predicate serves as a positive control. ``Unclassified'' means the reduced input no longer satisfies one of the independently documented trigger checks; it is not automatically counted as a proven different root cause.
+
+\begin{table}[t]\centering\small
+\caption{Documented-mechanism retention on 28 inputs. The reason and mechanism controls impose stronger predicates; their success rates are not population estimates of causal accuracy.}
+\label{tab:mechanism-validation}\begin{tabular}{@{}lrrrrr@{}}\toprule Guard & Confirmed same & Confirmed different & Unclassified & Median bytes & Median requests\\\midrule
+Partition only & 20 & 4 & 4 & 3 & 41.5\\
+Class + 0 paths & 20 & 4 & 4 & 3 & 41.5\\
+Class + 1 path & 20 & 4 & 4 & 12 & 54\\
+Class + 8 paths & 24 & 4 & 0 & 15 & 72.5\\
+Class + 32 paths & 24 & 4 & 0 & 15 & 72.5\\
+Class + 128 paths & 24 & 4 & 0 & 15 & 72.5\\
+Class + all paths & 24 & 4 & 0 & 15 & 72.5\\
+Class/all paths + reason & 28 & 0 & 0 & 15 & 72.5\\
+Mechanism-specific control & 28 & 0 & 0 & 4 & 48.5\\
+\bottomrule\end{tabular}\end{table}
+On a deduplicated panel of 64 case/output pairs produced by these search variants, four mechanism labels are unclassified. On the remaining 60, the 32-path proxy has 28 true positives, four false positives, four true negatives and 24 false negatives; its binary association (phi) with the documented-mechanism label is 0.026. The unlimited proxy has identical counts. Adding reason fingerprints removes the four false positives on this panel and gives phi 0.367, but still rejects 24 outputs retaining the mechanism. This is a post-hoc, method-selected panel, not a held-out prediction benchmark; shared inputs, correlated mechanism families and the mechanism control affect its composition. For the two rejection mechanisms, labels use the pinned loader's known throw sites, independently of the guard's message field. These results support treating proxy retention as an imperfect observable, not causal ground truth.
+
+The unlimited class/path proxy still permits all four compound tab failures to reduce to the known extra-comma failure. An explicit falsifying pair is \texttt{[,,]} and the two-item YAML sequence consisting of a bare dash, then a tab-indented bare dash. Both older parsers yield two nulls; both fixed-parser outcomes reject with YAMLException. Their partitions, exception classes and every divergent path/type coincide, but their fixed-parser reasons and loader sites identify different documented mechanisms. More paths cannot repair this blind spot.
+
+The former 32-path cap is a resource choice, not a scientifically justified causal threshold. A separate actual-validator stress test uses 16, 32, 64 and 128 failing Boolean const fields. With 128 fields, a 32-path guard permits deletion of 96 fields without changing its proxy, while an unlimited guard notices each deletion. This is observable-detail sensitivity, not 128 different bugs. The current API defaults to unlimited paths, exposes an explicit cap, and adds a location-normalized reason option. Reproduction scripts for the original 32-path experiment request that cap explicitly. The reason guard preserves the documented mechanism in all 28 tested reductions, but input-dependent diagnostics, unstable messages and shared reasons still prevent a general root-cause guarantee.
+
+\section{Oracle cost, size and worker reuse}
+\label{sec:cost-grid}
+We extend timing to 792 measured library runs: 36 inputs, selected at 12 size quantiles per format; three methods; fresh versus reused parser workers; and three repetitions at native cost. Controlled latency runs add 0.2 or 2 ms to every base three-consumer evaluation in setup and search on a 12-input subset, with one repetition per cost/method/reuse cell. Added sleep time and actual consumer triples are measured. The 600-request budget produces 68 capped runs; all 792 returned outputs remain valid. The latency model represents an added service cost, not measured behavior of all real validators. Detailed decoder work and discovery remain additional measured overhead. These timing cells retain the original bounded profile policy; they do not measure the larger expanded grid or imply that its discovery work is free.
+
+Cold here means fresh parser workers inside an already running Python process; the earlier outer-process experiment separately includes interpreter startup. Reuse clears per-case search and diagnostic caches and retains workers. Within each case we aggregate repetitions before bootstrap resampling, so three repetitions are not counted as three independent inputs. Table~\ref{tab:cost-grid} gives paired Hybrid/CST-K timing ratios with 4,000 case-bootstrap intervals. These intervals describe this machine and sample, not variation across environments. Size strata of 0--20, 21--100 and over 100 input bytes, actual sleep and setup/search counters are included in the artifact.
+
+\begin{table}[t]\centering\small
+\caption{Library timing under injected oracle cost and worker reuse. Ratios above one mean Hybrid is slower than CST-K. Cell medians aggregate repetitions within input first.}
+\label{tab:cost-grid}\begin{tabular}{@{}lrrrrr@{}}\toprule Added cost & Workers & Inputs & CST-K median ms & Hybrid median ms & Paired ratio [95\% CI]\\\midrule
+0 ms & cold & 36 & 65.62 & 75.01 & 1.11 [1.10, 1.12]\\
+0 ms & reuse & 36 & 2.13 & 4.04 & 1.15 [1.06, 1.46]\\
+0.2 ms & cold & 12 & 72.56 & 84.08 & 1.08 [1.04, 1.24]\\
+0.2 ms & reuse & 12 & 32.52 & 48.65 & 1.09 [1.03, 1.60]\\
+2 ms & cold & 12 & 147.73 & 172.00 & 1.15 [1.03, 1.47]\\
+2 ms & reuse & 12 & 102.39 & 131.46 & 1.07 [1.00, 1.44]\\
+\bottomrule\end{tabular}\end{table}
+An expanded cold-process study additionally runs all 36 cases through three methods twice, with rotated method order: 216 fresh Python processes under a 1,000-request budget. All 216 results are valid, with 10 capped searches. Two repetitions are aggregated within input. Across case medians, Flat-K, CST-K and Hybrid take 116.1, 116.0 and 124.2 ms; sampled peak parent-plus-descendant RSS medians are 92.1, 92.5 and 162.4 MB. The paired Hybrid/CST-K time ratio is 1.071 with a case-bootstrap 95\% interval [1.037, 1.090]. This includes interpreter/import startup, worker setup, discovery, validation, completed worker shutdown and monitoring overhead. RSS is sampled every 3 ms and may count shared pages more than once. These expanded cold results corroborate the library study's overhead trade-off, rather than relying on the earlier twelve-case sample.
+
+No tested cell establishes a general timing advantage for Hybrid over CST-K. Increasing oracle cost does not automatically amortize reference discovery: it also makes profile trials more expensive. Extra overhead is justified when the debugging task requires typed reference-node histories or a requested provenance contract that changes the legal outputs, not by a demonstrated blanket speedup. A key-vocabulary-only task can use Flat-K; a source-region task can use a constrained syntax producer without semantic-tree discovery.
+
+\section{Equal-budget published-tool comparison}
+\label{sec:equal-tools}
+We rerun Hybrid, CST-K and the actual Picireny 21.8 HDD* implementation with the same original inputs, a 6,000 consumer-predicate-request budget per method, empty per-method search caches, and the same target partition plus key-vocabulary predicate. A lossless Tree-sitter adapter exposes original token offsets to Picireny without changing its search core. On the 160 inputs without a stable reference tree, all three additionally enforce the same recognized original-key-span constraint; the adapter checks its trace before invoking the consumer predicate. This fallback-only cohort is the strongest full-contract matched comparison. The 20 semantic-tree cases have a different producer contract and are reported separately from it.
+
+We also give Picireny the same byte-level finishing opportunity as a syntax hybrid. All methods return their shortest observed interesting candidate, so a candidate tested but not committed is treated consistently. These best-observed outputs have no inferred operator-local certificate; the certificate for a search's committed state does not transfer to a separately selected best candidate. Search timing includes adaptation and constraint work, while common reference discovery is shared setup. Consumer requests and actual parser invocations are separate; final validation is outside the budget for every method. Table~\ref{tab:equal-tools} reports the full cohort and the common-contract fallback cohort.
+
+\begin{table}[t]\centering\small
+\caption{Equal-budget best-observed comparison. W/T/L is Hybrid's smaller/equal/larger output count. All methods retain the observable predicate; all 160 fallback runs use the same source-key-span constraint.}
+\label{tab:equal-tools}\begin{tabular}{@{}lrrrrr@{}}\toprule Method & Valid / 180 & Median bytes & Median requests & W/T/L all 180 & W/T/L fallback 160\\\midrule
+Hybrid & 180 & 6 & 34 & 0/180/0 & 0/160/0\\
+CST-K & 180 & 6 & 40 & 2/175/3 & 0/160/0\\
+Picireny & 180 & 8 & 51.5 & 91/41/48 & 88/39/33\\
+Picireny+bytes & 180 & 5 & 81.5 & 1/115/64 & 1/113/46\\
+\bottomrule\end{tabular}\end{table}
+All 720 runs return valid outputs without budget exhaustion or tool errors. Hybrid is smaller than Picireny alone on many inputs, but the comparison reverses after Picireny receives a byte finish: on the fully matched fallback cohort Picireny+bytes is smaller in 46 cases, equal in 113 and larger in one. Consequently the data do not justify preferring Hybrid as a size optimizer. The source-contract interface and independently checked provenance properties are its supported contribution. The adapter remains a configured use of Picireny, not a complete evaluation of its ANTLR front end, and no direct superiority over Perses or GTR is claimed.
+
+
+\section{Constraint-matched conformance comparison}
+Table~\ref{tab:matched} compares all eight configurations on the fixed primary cohort. Figure~\ref{fig:revision-paired} shows the paired size outcomes for Hybrid and Flat-K.
+\begin{table}[t]
+\centering\small
+\caption{Fixed 180-disagreement cohort. Size and request medians are conditional on applicability. Proxy means the optional diagnostic/path observable, not verified cause. All applicable results preserve the target legacy signature.}
+\label{tab:matched}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule Method & Applicable & Key vocabulary & Median bytes & Median requests & Proxy retained & Certified\\\midrule
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Flat-K & 180 & 180 & 7 & 40.5 & 76 & 180\\
+Flat-KR & 20 & 20 & 10 & 6.5 & 19 & 20\\
+Token & 180 & 119 & 5 & 40 & 54 & 180\\
+CST-K & 180 & 180 & 6 & 39 & 82 & 180\\
+Tree & 20 & 20 & 10 & 12 & 18 & 20\\
+HDD-RS & 20 & 20 & 10 & 13.5 & 18 & 20\\
+Hybrid & 180 & 180 & 6 & 33 & 83 & 180\\
+Guarded & 180 & 180 & 12 & 62.5 & 180 & 180\\
+\bottomrule
+\end{tabular}
+\end{table}
+Under the original bounded profile policy, tree applicability is 20/180 (11.1\%) after trying trees from all three accepting parsers and five YAML scalar profiles at widths 40, 80, and 120. It is 3/107 for YAML, 1/35 for TOML, and 16/38 for JSON. That initial profile grid does not solve the representational problem; Section~\mainref{sec:instability} separately evaluates the expanded grid and common reason guard. The constrained fallback returns valid results on all 180 inputs under a weaker syntax/provenance contract; 165 are strictly shorter in bytes and 15 have the original byte length. This must not be reported as 100\% semantic-tree applicability.
+
+Flat-K and Hybrid both preserve vocabulary in 180/180 cases. Hybrid is smaller in 30 cases, equal in 125, and larger in 25. Its median paired size ratio is 1.00. The median paired request ratio is 0.886 with signed-rank biserial effect $-0.392$; Hybrid uses fewer requests in 100 cases, ties in three, and uses more in 77. This is a modest distribution-dependent advantage, not a universal improvement. Compared with Flat-KR on the 20 jointly applicable cases, Tree is smaller in four, equal in 15, and larger in one; its median paired request ratio is 1.57. Matching the hierarchical baseline's renderer and scalar operations yields \HDDSizeTies/20 equal-sized results. The framework's benefit is not an exclusive ability to preserve keys.
+
+All 20 Tree results pass node, edge-binding, type, and original-parent audits in this particular conformance cohort; no successful hoist changes their parents. On the broader ablation cohort hoisting is useful and hierarchy is no longer implied. CST-K results preserve recognized key spans, but 53/180 final CSTs contain error nodes; semantic association and hierarchy remain unverified there. A recognized-span audit must not be interpreted as a complete parse of malformed documents.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{figures/revision-paired.pdf}
+\caption{Paired output bytes on the fixed cohort. Marker area reflects the number of coincident cases. Points below the diagonal favor Hybrid; many cases tie. Both methods enforce the key-vocabulary constraint.}
+\label{fig:revision-paired}
+\end{figure}
+
+The diagnostic/path proxy is retained by 83/180 Hybrid outputs and 180/180 Guarded outputs. The latter rate is enforced by the predicate, not independently measured root-cause accuracy. Guarding produces larger results in 96 cases and equal sizes in 84, with a median paired size ratio of 1.21 and request ratio of 1.17. Observable stability costs size and work. No result establishes the fraction of truly identical underlying bugs.
+
+
+
+\section{Diversity and external inputs}
+Production inputs yield nine disagreements from 16 files, historical regressions five from 30, and generated inputs 28 from 120. A Python tree/profile is stable for zero, zero, and 16 of these disagreements, respectively. Trying all references finds one stable production case, zero historical cases, and the same 16 generated cases. This supports a syntax-preserving fallback, but provides little evidence that semantic-tree reduction covers production YAML discrepancies broadly. These are small, explicit convenience cohorts rather than representative samples of configuration ecosystems.
+
+We also publish results by observable feature category. The initial automatic taxonomy partitions the 180 cases into collection syntax (4), directives/anchors (14), escaping (6), nesting/resources (1), numeric range/precision (8), scalar resolution (16), Unicode/encoding (29), whitespace/comments (16), and other syntax (86). These are heuristic metadata/text categories, not manually verified causal clusters: generic field names can affect the classification, and ``other syntax'' is large. For example Hybrid retains the diagnostic/path proxy in 28/29 Unicode cases but only 1/16 scalar-resolution cases. This warns against interpreting a pooled fidelity rate as uniform behavior. Rejection/status patterns and all source issue titles are supplied for independent regrouping. These feature groups characterize inputs; Section~\ref{sec:documented-defects} separately evaluates six documented regression mechanisms.
+
+
+
+\section{Component ablations}
+Table~\ref{tab:ablations} separates the effects of the operators on the 44-case cohort.
+\input{revision-ablation-table}
+Across 44 cases, removing hoisting gives larger results in 22 and ties in 22; it trades size for original-parent preservation. Removing reflow is worse in 12 and equal in 32. Reflow is specifically useful in the single-quoted OKF stratum and is disabled in the double-quoted stratum. Removing scalar shrinking is worse in 35 and equal in nine. The post-pass improves two results over disabling it, ties in 41, and reaches a larger local result in one: expanding the search path does not ensure a globally smaller endpoint for a nonmonotone predicate. No-post-pass outputs receive no certificate.
+
+Window 1 produces larger results than window 4 in two cases; windows 2, 4, and 8 reach equal final sizes on all 44 cases. The respective verification-phase request totals are 4,172, 7,966, 15,340, and 29,592. Window 4 is therefore a conservative default, not an empirically optimal setting. The full configuration's median is 147 requests versus 449.5 for one-at-a-time shrinking; the old single-document 3.4-fold observation is not used as a general speed claim. The probability-model configuration hits the 10,000-request budget on all 24 OKF cases and completes on the 20 conformance cases. This is a limitation of this independent implementation and initialization in this pipeline, not evidence that the published ProbDD tool is generally inferior.
+
+Changing the requested profile is applicable in 22/24 OKF cases. The full configuration is smaller in 11 and the alternative profile is smaller in 11. Rendering is a material part of the search space, and one profile should not be declared best from one illustrative document. Component-level calls and accepted edit histories are retained to expose such interactions.
+
+
+
+\section{Canonicalization sensitivity}
+Table~\ref{tab:policies} reports policy-dependent disagreement and render-stability counts.
+\begin{table}[t]
+\centering\small
+\caption{Policy sensitivity on all 1,497 inputs. Each cell is disagreement count / Python-reference render-stable count. Operational failures are distinguished in every policy.}
+\label{tab:policies}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule Policy & YAML (402) & TOML (777) & JSON (318) & Total disagreements\\\midrule
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Wire-strict & 133 / 32 & 181 / 114 & 77 / 48 & 391\\
+Semantic & 109 / 5 & 69 / 4 & 40 / 16 & 218\\
+Relaxed & 107 / 3 & 66 / 1 & 40 / 16 & 213\\
+\bottomrule
+\end{tabular}
+\end{table}
+All 822 policy--input reductions retain their own target signatures and key-vocabulary constraints. Strictly shorter outputs occur in 362/391 strict, 199/218 semantic and 194/213 relaxed runs. Seven strict outputs are longer than the raw originals because their stable renderer expands the representation; 22 strict and 19 each semantic/relaxed outputs have unchanged byte lengths. Validity is therefore distinguished from size improvement. The 1,000-request budget permits final certification for 386/391 strict, 214/218 semantic, and 209/213 relaxed runs; the other 13 return valid results without certificates. Counts are conditional on the declared policies and consumers, not defect counts. Across the 4,491 initial consumer outcomes there are 1,961 acceptances, 2,485 rejections, 43 unexpected exceptions, and two resource-exhaustion outcomes; no timeout or canonicalization-limit outcome occurs. The unexpected exceptions are Ruby TOML API errors outside the worker's declared parse-error class. Keeping operational statuses distinct explains why the new relaxed total 213 differs from the legacy 180; the two cohorts are not silently substituted.
+
+
+
+\section{Time, memory, and robustness}
+The matched-cohort search-and-audit medians for Flat-K and Hybrid are 8.70 and 7.00 ms, with 95th percentiles 131.9 and 64.8 ms, respectively. These include final output audits but exclude reference/profile discovery and process startup. Per-run Python allocation peaks are measured separately; the process high-water RSS in those records includes earlier work and excludes workers, so it is not used as a per-run memory comparison.
+
+The larger library and fresh-process measurements, including interpreter startup and sampled process-tree memory, are reported in Section~\ref{sec:cost-grid}.
+
+For Tree on the matched cohort, median rendering time is 0.20 ms and the 95th percentile 3.04 ms. Median unique external parser invocations are 15 for Tree, 88.5 for Flat-K, and \HybridInvocations\ for Hybrid. Requests may hit a candidate cache, so they are not interchangeable with actual invocations. Detailed diagnostic probes and profile discovery are additional work; cold total timings include setup, whereas matched search counters do not count these as search predicates.
+
+The legacy 198-row efficiency analysis gives correlation $r=-0.079$ between starting character count and oracle requests, not $+0.08$. Its reduced-size correlation of $0.971$ falls to $0.097$ after removing the identified CVE-2026-28318 outlier. The starting-size correlation remains weak ($-0.061$). The apparent strong reduced-size correlation is not robust and is not presented as a predictive law.
+
+
+
+\section{Headline examples and classification}
+Table~\ref{tab:examples} summarizes six replayed tasks and their interpretations.
+\begin{table}[t]
+\centering\small
+\caption{Replayed examples, with complete original and reduced inputs in the supplement. Sizes are Unicode code points; these are observed results, not proven global minima.}
+\label{tab:examples}
+\begin{tabular}{@{}lrrp{.51\textwidth}@{}}
+\toprule Scenario & Original & Reduced & Interpretation\\\midrule
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+OKF rejection & 2,250 & 29 & Target validator defect under fixed controls\\
+OKF transport & 1,235 & 17 & Scalar-resolution interoperability discrepancy\\
+Contextual decision & 1,484 & 63 & Expected response to different observation dates; not a defect\\
+JSON Schema const & 1,161 & 133 & Implementation bug in the pinned validator release\\
+JSON Schema draft & 1,089 & 178 & Draft-selection/API error handling; not an unambiguous specification violation\\
+TOML integer range & 286 & 37 & Documented default representation/configuration limitation\\
+\bottomrule
+\end{tabular}
+\end{table}
+The contextual decision compares observation dates on opposite sides of the retained due date. Its controls and reduced input are valid, but different answers are expected. The TOML example retains an integer beyond JavaScript's default safe-integer range; smol-toml documents an explicit BigInt option~\cite{smoltoml}. Both cases are legitimate reduction tasks without being evidence of newly found bugs. We separate them from validator defects and do not inflate the defect count by calling all six examples software failures.
+
+
+
+
+\section{Complete API example}
+\begin{figure}[H]
+\begin{minipage}{\columnwidth}\small
+\begin{verbatim}
+import json
+from conjdd.concrete import reduce_concrete
+from conjdd.source_audit import SourceAudit
+x = b'{"k":"BUG","k":"BUG"}'
+audit = SourceAudit('json', x)
+wanted = audit.original_pairs[1][0]
+def fidelity(raw, ids):
+    rows = audit.report(raw, ids)['rows']
+    return (audit.strict(raw, ids) and
+        any(r['original_key_span'] == wanted
+            for r in rows))
+def interesting(raw):
+    try:
+        return json.loads(raw).get('k')=='BUG'
+    except (ValueError, AttributeError):
+        return False
+r = reduce_concrete(x, 'json', interesting,
+    origin_constraint=fidelity,
+    recursive_pairs=True)
+assert r['data'] == b'{"k":"BUG"}'
+assert fidelity(r['data'],r['byte_origins'])
+\end{verbatim}
+\end{minipage}
+\caption{Selecting an original occurrence through the Python API. Source spans are half-open original byte offsets; the audit must receive the producer's actual offsets.}
+\label{fig:api-selection}
+\end{figure}
+\input{revision6-secondary}

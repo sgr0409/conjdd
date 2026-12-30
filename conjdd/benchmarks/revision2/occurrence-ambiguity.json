@@ -1,0 +1,182 @@
+[
+  {
+    "original_b64": "eyJwb3J0IjoiQlVHIiwicG9ydCI6IkJVRyJ9",
+    "same_output_b64": "eyJwb3J0IjoiQlVHIn0=",
+    "left_trace": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      26
+    ],
+    "right_trace": [
+      0,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "required_source_occurrence": [
+      14,
+      20
+    ],
+    "left_passes": false,
+    "right_passes": true,
+    "semantic_tree_status": "duplicate-key source occurrences collapsed; source bridge must abstain"
+  },
+  {
+    "original_b64": "eyJ0b2tlbiI6IkJVRyIsInRva2VuIjoiQlVHIn0=",
+    "same_output_b64": "eyJ0b2tlbiI6IkJVRyJ9",
+    "left_trace": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      28
+    ],
+    "right_trace": [
+      0,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "required_source_occurrence": [
+      15,
+      22
+    ],
+    "left_passes": false,
+    "right_passes": true,
+    "semantic_tree_status": "duplicate-key source occurrences collapsed; source bridge must abstain"
+  },
+  {
+    "original_b64": "eyJtZXNzYWdlIjoiQlVHIiwibWVzc2FnZSI6IkJVRyJ9",
+    "same_output_b64": "eyJtZXNzYWdlIjoiQlVHIn0=",
+    "left_trace": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      32
+    ],
+    "right_trace": [
+      0,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "required_source_occurrence": [
+      17,
+      26
+    ],
+    "left_passes": false,
+    "right_passes": true,
+    "semantic_tree_status": "duplicate-key source occurrences collapsed; source bridge must abstain"
+  },
+  {
+    "original_b64": "eyJuYW1lIjoiQlVHIiwibmFtZSI6IkJVRyJ9",
+    "same_output_b64": "eyJuYW1lIjoiQlVHIn0=",
+    "left_trace": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      26
+    ],
+    "right_trace": [
+      0,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "required_source_occurrence": [
+      14,
+      20
+    ],
+    "left_passes": false,
+    "right_passes": true,
+    "semantic_tree_status": "duplicate-key source occurrences collapsed; source bridge must abstain"
+  }
+]

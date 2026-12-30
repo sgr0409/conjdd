@@ -1,0 +1,325 @@
+{
+  "matched_occurrences": {
+    "Pair-source": {
+      "n": 48,
+      "retained": 48,
+      "valid": 48,
+      "capped": 0,
+      "certified": 48,
+      "median_bytes": 21.0,
+      "median_requests": 7.0,
+      "median_constraint_attempts": 113.5,
+      "median_fidelity_rejections": 107.0
+    },
+    "Picireny-source": {
+      "n": 48,
+      "retained": 48,
+      "valid": 48,
+      "capped": 0,
+      "certified": 0,
+      "median_bytes": 33.5,
+      "median_requests": 46.0,
+      "median_constraint_attempts": 224.0,
+      "median_fidelity_rejections": 182.0
+    },
+    "Picireny-source+bytes": {
+      "n": 48,
+      "retained": 48,
+      "valid": 48,
+      "capped": 0,
+      "certified": 48,
+      "median_bytes": 32.5,
+      "median_requests": 49.0,
+      "median_constraint_attempts": 366.0,
+      "median_fidelity_rejections": 321.0
+    }
+  },
+  "matched_occurrence_paired_bytes": {
+    "pair_smaller": 24,
+    "ties": 18,
+    "picireny_smaller": 6,
+    "unit": "designed correlated tasks, not independent bugs"
+  },
+  "selection": {
+    "candidates": 91,
+    "eligible": 10,
+    "issues": [
+      80,
+      164,
+      301,
+      321,
+      418,
+      576
+    ],
+    "exclusions": {
+      "no measured old/fixed disagreement": 71,
+      "no recognized pair links to a differing observed value": 10
+    },
+    "selector_types": {
+      "reported-error-line": 8,
+      "differing-value-source-pair": 2
+    },
+    "methods": {
+      "partition": {
+        "retained": 2,
+        "median_bytes": 8.0,
+        "median_requests": 42.0,
+        "capped": 0
+      },
+      "source-witness": {
+        "retained": 10,
+        "median_bytes": 13.0,
+        "median_requests": 7.0,
+        "capped": 0
+      }
+    }
+  },
+  "additional_projects": {
+    "projects": [
+      "json5",
+      "markupsafe",
+      "tomlkit"
+    ],
+    "mechanisms": 5,
+    "inputs": 15,
+    "initial_verified": 15,
+    "by_mechanism": {
+      "empty-table-name": {
+        "project": "tomlkit",
+        "n": 3,
+        "both_accept_initial": false,
+        "methods": {
+          "partition": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          },
+          "paths": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          },
+          "reason": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          }
+        }
+      },
+      "multiline-markup": {
+        "project": "markupsafe",
+        "n": 3,
+        "both_accept_initial": true,
+        "methods": {
+          "partition": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          },
+          "paths": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          },
+          "reason": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          }
+        }
+      },
+      "opening-crlf": {
+        "project": "tomlkit",
+        "n": 3,
+        "both_accept_initial": true,
+        "methods": {
+          "partition": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          },
+          "paths": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          },
+          "reason": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          }
+        }
+      },
+      "post-strip-whitespace": {
+        "project": "markupsafe",
+        "n": 3,
+        "both_accept_initial": true,
+        "methods": {
+          "partition": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          },
+          "paths": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          },
+          "reason": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          }
+        }
+      },
+      "prototype-key": {
+        "project": "json5",
+        "n": 3,
+        "both_accept_initial": true,
+        "methods": {
+          "partition": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          },
+          "paths": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          },
+          "reason": {
+            "witness_retained": 3,
+            "unknown": 0,
+            "capped": 0
+          }
+        }
+      }
+    }
+  },
+  "fixed_pair_search": {
+    "partition": {
+      "n": 3,
+      "retained": 3
+    },
+    "paths": {
+      "n": 3,
+      "retained": 3
+    },
+    "reason": {
+      "n": 3,
+      "retained": 3
+    },
+    "mechanism": {
+      "n": 3,
+      "retained": 3
+    }
+  },
+  "reason_counterexample": true,
+  "discovery": {
+    "original": {
+      "n": 180,
+      "applicable": 17,
+      "median_ms": 66.44304149085656,
+      "total_seconds": 12.319684343528934,
+      "render_seconds": 0.13418910431209952,
+      "setup_seconds": 0.4883921271539293,
+      "parser_invocations": 2019,
+      "profile_attempts": 2256,
+      "by_format": {
+        "json": {
+          "n": 38,
+          "median_ms": 63.16914549097419,
+          "median_profile_attempts": 2.0,
+          "applicable": 13
+        },
+        "yaml": {
+          "n": 107,
+          "median_ms": 70.86254196474329,
+          "median_profile_attempts": 15,
+          "applicable": 3
+        },
+        "toml": {
+          "n": 35,
+          "median_ms": 63.89116600621492,
+          "median_profile_attempts": 1,
+          "applicable": 1
+        }
+      }
+    },
+    "expanded": {
+      "n": 180,
+      "applicable": 26,
+      "median_ms": 74.47870849864557,
+      "total_seconds": 14.13844962674193,
+      "render_seconds": 0.8219900285475887,
+      "setup_seconds": 0.47981700050877407,
+      "parser_invocations": 10371,
+      "profile_attempts": 19944,
+      "by_format": {
+        "json": {
+          "n": 38,
+          "median_ms": 64.11037550424226,
+          "median_profile_attempts": 16.0,
+          "applicable": 14
+        },
+        "yaml": {
+          "n": 107,
+          "median_ms": 82.76570803718641,
+          "median_profile_attempts": 120,
+          "applicable": 11
+        },
+        "toml": {
+          "n": 35,
+          "median_ms": 64.0511250239797,
+          "median_profile_attempts": 2,
+          "applicable": 1
+        }
+      }
+    }
+  },
+  "invariant_verification": {
+    "constructed_tree_neighbors": 79,
+    "independently_replayed_tree_neighbors": 44,
+    "corrupted_nodes_rejected": 6,
+    "corrupted_edge_binding_rejected": 1,
+    "corrupted_scalar_type_rejected": 1,
+    "unsafe_full_predicate_byte_cache_counterexample": 1,
+    "same_bytes_opposite_trace_decisions": 1,
+    "corrupted_source_traces_rejected": 3,
+    "unmeasurable_alias_association_abstained": 1,
+    "matched_valid_traces": 144,
+    "independently_replayed_single_byte_neighbors": 2508,
+    "independently_replayed_byte_certificates": 96,
+    "uncertified_states_checked": 2
+  },
+  "project_source_witness": {
+    "CST-K": {
+      "bytes": 39,
+      "source_retained": true,
+      "inherited_admin_witness": true
+    },
+    "Pair-K": {
+      "bytes": 16,
+      "source_retained": false,
+      "inherited_admin_witness": false
+    },
+    "Pair-source": {
+      "bytes": 30,
+      "source_retained": true,
+      "inherited_admin_witness": true
+    }
+  },
+  "record_hashes": {
+    "additional-projects.json": "da4a24f329b371984070ce438e34150fe6bfed6f9262f1eba62e11213665dfb9",
+    "cross-project-proxy-collisions.json": "02f207a65730b9b3913f7539875a2e2fc61ffbd2c3e95ba33541e19e2e14bace",
+    "discovery-cost.json": "3849781fa65f34c0b924a53e874eb20e7acb305d81e6df13062a402ad000a17e",
+    "fixed-pair-mechanism-drift.json": "1d016ac7d29ab49f1f5069da1525976f70af239685dc385b6d06cf1c0c7d65c6",
+    "invariant-verification.json": "c9e94bd134da8d090de361e633a65f1cda160c7194918ffbd0c92e6116ca09f8",
+    "picireny-occurrences.json": "2b454bcd26f15d31908d58cb996264da740573232d83015367b89fbd239ecaa6",
+    "project-source-witness.json": "882c1aa716ac7926f4a8d393337f2f7c7a7e7e27d47e30c113a36a43ed84fecb",
+    "provenance.json": "e79fd5c57fd7fd094103161fa3e208564f9765f895238189cf5dac0c6efe1940",
+    "reason-counterexample.json": "3bfa05147306c0addd38fb053af89879b3880b85bc2134f9f64e644ec85992f2",
+    "selected-upstream.json": "31efd781905bb5edd62291f74fa1269b4e1bd85184b63bed371cfba9905b9611",
+    "selection-protocol.json": "78a23fe4ccc1ea4384572152c85d5a5e898aaf7e439013427d76d7b45c85f5aa"
+  }
+}

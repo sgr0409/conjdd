@@ -1,0 +1,17 @@
+\subsubsection{Method-independent mutation validation}
+We freeze all single-byte and adjacent-two-byte deletions plus 96 seeded random masks per original, then deduplicate before any consumer call. The resulting 459 candidates cover four previously documented TOMLKit/MarkupSafe triggers in two projects. They are held out from reducer-output selection, not new independent defects. Documented trigger observations label 441 candidates; 18 remain unknown. For three original inputs, both compared implementations accept the input but produce different results; for the fourth, the earlier release rejects and the fixed release accepts. The artifact separates those strata and every mechanism.
+
+Python line-coverage fingerprints cover pinned package files and exclude native-extension execution. Table~\ref{tab:mutation-signals} compares their ability to retain documented witnesses. Coverage and the combined guard remove the two observed false positives, while rejecting many retained witnesses. The added signal therefore trades specificity against recall. Hierarchical resampling follows project, mechanism and candidate levels; with two projects and four mechanisms, its intervals describe this designed mutation cohort rather than a defect population.
+\begin{table}[t]\centering\small
+\caption{Method-independent candidates: 131 positive/310 negative witness labels; 18 unknowns excluded from each matrix. Coverage is package-level Python line coverage.}
+\label{tab:mutation-signals}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule Signal & TP & FP & TN & FN & Precision & Recall\\\midrule
+Partition & 131 & 2 & 308 & 0 & 0.985 & 1.000\\
+Paths & 129 & 2 & 308 & 2 & 0.985 & 0.985\\
+Reason & 129 & 2 & 308 & 2 & 0.985 & 0.985\\
+Site & 129 & 2 & 308 & 2 & 0.985 & 0.985\\
+Coverage & 46 & 0 & 310 & 85 & 1.000 & 0.351\\
+Combined & 46 & 0 & 310 & 85 & 1.000 & 0.351\\
+\bottomrule\end{tabular}\end{table}
+Supplementary Methods reports specificity, error rates, mechanism-level results, hierarchical intervals and project-omission sensitivity. Unstable observations create a separate verification problem. The opt-in repeated-observation path checks uncached Booleans and fixed caller context, aborts on detected changes/timeouts/resource failures and withholds deterministic certificates. In 24 nonzero-flip synthetic runs, the unchecked path returns 14 certificates contradicted by fresh 50-observation checks. Repetition provides instability detection while leaving undetected or adversarial nondeterminism outside the deterministic certificate assumptions.
+

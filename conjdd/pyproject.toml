@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conjdd"
+version = "0.1.0"
+description = "Conjunctive delta-debugging: counterexample minimization against independently implemented, jointly evaluated oracles"
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Sagar Pradip Chaudhari"}]
+dependencies = ["PyYAML>=6,<7"]
+
+[project.scripts]
+conjdd = "conjdd.cli:main"
+
+[project.urls]
+Repository = "https://github.com/sgr0409/conjdd"
+Issues = "https://github.com/sgr0409/conjdd/issues"
+
+[tool.setuptools.package-data]
+conjdd = ["diff_workers/*.rb", "diff_workers/*.js", "diff_workers/*.py"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

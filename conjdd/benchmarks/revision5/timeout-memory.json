@@ -1,0 +1,182 @@
+[
+  {
+    "case": "json-bytes-1048576",
+    "method": "Strict-source",
+    "budget": 64,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 108429312,
+    "samples": 337,
+    "limited": true,
+    "seconds": 5.015255584032275
+  },
+  {
+    "case": "json-bytes-1048576",
+    "method": "Picireny-source",
+    "budget": 64,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 213581824,
+    "samples": 338,
+    "limited": true,
+    "seconds": 5.012306499993429
+  },
+  {
+    "case": "yaml-bytes-131072",
+    "method": "Strict-source",
+    "budget": 64,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 38273024,
+    "samples": 339,
+    "limited": true,
+    "seconds": 5.001037749985699
+  },
+  {
+    "case": "yaml-bytes-1048576",
+    "method": "Strict-source",
+    "budget": 64,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 138067968,
+    "samples": 340,
+    "limited": true,
+    "seconds": 5.007451958023012
+  },
+  {
+    "case": "yaml-bytes-1048576",
+    "method": "Picireny-source",
+    "budget": 64,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 154828800,
+    "samples": 337,
+    "limited": true,
+    "seconds": 5.012693374999799
+  },
+  {
+    "case": "yaml-depth-32",
+    "method": "Picireny-source",
+    "budget": 64,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 44728320,
+    "samples": 337,
+    "limited": true,
+    "seconds": 5.010873332968913
+  },
+  {
+    "case": "yaml-depth-128",
+    "method": "Strict-source",
+    "budget": 64,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 36716544,
+    "samples": 338,
+    "limited": true,
+    "seconds": 5.009670541970991
+  },
+  {
+    "case": "yaml-depth-128",
+    "method": "Picireny-source",
+    "budget": 64,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 48070656,
+    "samples": 336,
+    "limited": true,
+    "seconds": 5.00563033396611
+  },
+  {
+    "case": "json-bytes-1048576",
+    "method": "Strict-source",
+    "budget": 16,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 107773952,
+    "samples": 338,
+    "limited": true,
+    "seconds": 5.0036461249692366
+  },
+  {
+    "case": "json-bytes-1048576",
+    "method": "Strict-source",
+    "budget": 128,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 107577344,
+    "samples": 338,
+    "limited": true,
+    "seconds": 5.00405570800649
+  },
+  {
+    "case": "json-bytes-1048576",
+    "method": "Picireny-source",
+    "budget": 16,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 205094912,
+    "samples": 335,
+    "limited": true,
+    "seconds": 5.003342417010572
+  },
+  {
+    "case": "json-bytes-1048576",
+    "method": "Picireny-source",
+    "budget": 128,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 205258752,
+    "samples": 337,
+    "limited": true,
+    "seconds": 5.015420124982484
+  },
+  {
+    "case": "yaml-bytes-1048576",
+    "method": "Strict-source",
+    "budget": 16,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 125534208,
+    "samples": 336,
+    "limited": true,
+    "seconds": 5.004711958987173
+  },
+  {
+    "case": "yaml-bytes-1048576",
+    "method": "Strict-source",
+    "budget": 128,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 156827648,
+    "samples": 336,
+    "limited": true,
+    "seconds": 5.013001125014853
+  },
+  {
+    "case": "yaml-bytes-1048576",
+    "method": "Picireny-source",
+    "budget": 16,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 155058176,
+    "samples": 337,
+    "limited": true,
+    "seconds": 5.002622040978167
+  },
+  {
+    "case": "yaml-bytes-1048576",
+    "method": "Picireny-source",
+    "budget": 128,
+    "compact_trace": false,
+    "sampled_peak_rss_lower_bound": 154845184,
+    "samples": 336,
+    "limited": true,
+    "seconds": 5.002378583012614
+  },
+  {
+    "case": "json-bytes-1048576",
+    "method": "Strict-source",
+    "budget": 64,
+    "compact_trace": true,
+    "sampled_peak_rss_lower_bound": 99188736,
+    "samples": 336,
+    "limited": true,
+    "seconds": 5.004401415993925
+  },
+  {
+    "case": "yaml-bytes-1048576",
+    "method": "Strict-source",
+    "budget": 64,
+    "compact_trace": true,
+    "sampled_peak_rss_lower_bound": 142082048,
+    "samples": 337,
+    "limited": true,
+    "seconds": 5.016224332968704
+  }
+]

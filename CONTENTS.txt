@@ -1,0 +1,21 @@
+FOCUSED REPRODUCTION SCOPE
+
+This archive contains the current supplementary PDF, evaluated implementation,
+reported-input corpora, regression sources, complete per-case evidence, tests,
+analysis/generation drivers, pinned consumer targets, dependency specifications,
+and manuscript typesetting assets. No scientific record was edited.
+
+Excluded: the independent OKF control checkout; duplicated primary per-input
+search caches; unused upstream expected-output/transform fixtures; a redundant
+schema checkout; external inputs not used by the reported production carriers;
+upstream example/benchmark/test material not used by the regression selectors;
+and duplicate top-level manuscript fragments.
+
+Some revision-named builders and mixed historical records remain because the
+current table/figure regeneration pipeline reads them. They are shared
+reproduction dependencies, not additional reported studies. Removing them
+would break the existing reproducible workflow. Historical names do not imply
+that a file is dispensable. The source ZIP supplies typesetting assets for both
+PDFs and is retained for that purpose. Archived-study-only external reruns and
+OKF tests are outside this focused archive. External-runtime reruns of reported
+studies still require the documented runtime installation/download steps.

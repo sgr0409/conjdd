@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "JSON5": "https://github.com/json5/json5/security/advisories/GHSA-9c47-m6qq-7p4h",
+    "TOMLKit CRLF": "https://github.com/python-poetry/tomlkit/issues/262",
+    "TOMLKit empty table": "https://github.com/python-poetry/tomlkit/issues/258",
+    "MarkupSafe newline": "https://github.com/pallets/markupsafe/issues/310",
+    "MarkupSafe whitespace": "https://github.com/pallets/markupsafe/issues/417"
+  },
+  "python": "3.9.6",
+  "os": "Darwin 23.6.0",
+  "machine": "arm64",
+  "node": "v20.18.1",
+  "targets": {
+    "ms211": "MarkupSafe 2.1.1",
+    "ms214": "MarkupSafe 2.1.4",
+    "ms215": "MarkupSafe 2.1.5",
+    "tk116": "tomlkit 0.11.6",
+    "tk118": "tomlkit 0.11.8",
+    "json5-old": "JSON5 2.2.1",
+    "json5-fixed": "JSON5 2.2.2"
+  },
+  "scope": "Target packages and complete source frozen in supplement. Source witnesses use an outcome-linked automatic selector on all 91 pre-existing upstream inputs. Three-project panel uses external documented seeds plus labeled context variants. MarkupSafe counterexample compares fixed 2.1.1/2.1.4 and labels against third release 2.1.5; it is admissible, not a default search output.",
+  "caching": "Picire default ConfigCache, scoped to reduction configuration; no byte-only ContentCache or full-predicate byte cache. Source fidelity runs on producer traces before consumer predicates."
+}

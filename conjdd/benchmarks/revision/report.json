@@ -1,0 +1,124 @@
+{
+  "matched": {
+    "inputs": 180,
+    "tree_stable": 20,
+    "hybrid_vs_flat_size": {
+      "n": 180,
+      "a_smaller": 30,
+      "equal": 125,
+      "b_smaller": 25,
+      "median_ratio_a_over_b": 1.0,
+      "rank_biserial_a_minus_b": -0.18766233766233767
+    }
+  },
+  "ablation_cases": 44,
+  "policy_reductions": {
+    "strict": {
+      "n": 391,
+      "valid": 391,
+      "certified": 386,
+      "capped": 5
+    },
+    "semantic": {
+      "n": 218,
+      "valid": 218,
+      "certified": 214,
+      "capped": 4
+    },
+    "relaxed": {
+      "n": 213,
+      "valid": 213,
+      "certified": 209,
+      "capped": 4
+    }
+  },
+  "performance": {
+    "flat-key": {
+      "n": 36,
+      "process_wall_seconds": {
+        "median": 0.11654456300311722,
+        "p95": 0.21684765600366518
+      },
+      "end_to_end_seconds": {
+        "median": 0.06951043751905672,
+        "p95": 0.16803756248555146
+      },
+      "setup_seconds": {
+        "median": 0.06037552049383521,
+        "p95": 0.06332032350474037
+      },
+      "search_seconds": {
+        "median": 0.0077507710084319115,
+        "p95": 0.10649664601078257
+      },
+      "sampled_peak_process_tree_rss_bytes": {
+        "median": 92479488.0,
+        "p95": 103321600.0
+      },
+      "renderer_seconds": {
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "parser_invocations": {
+        "median": 67.5,
+        "p95": 1461.0
+      }
+    },
+    "hybrid": {
+      "n": 36,
+      "process_wall_seconds": {
+        "median": 0.12839889599126764,
+        "p95": 0.32274887499806937
+      },
+      "end_to_end_seconds": {
+        "median": 0.07874541703495197,
+        "p95": 0.2771095832576975
+      },
+      "setup_seconds": {
+        "median": 0.07109956297790632,
+        "p95": 0.08139166646287777
+      },
+      "search_seconds": {
+        "median": 0.007341124495724216,
+        "p95": 0.20632220822153613
+      },
+      "sampled_peak_process_tree_rss_bytes": {
+        "median": 162652160.0,
+        "p95": 187609088.0
+      },
+      "renderer_seconds": {
+        "median": 0.0,
+        "p95": 0.0011845195549540222
+      },
+      "parser_invocations": {
+        "median": 100.5,
+        "p95": 276.0
+      }
+    }
+  },
+  "picireny": {
+    "inputs": 180,
+    "completed": 179,
+    "failures": [
+      {
+        "file": "JSONTestSuite/test_parsing/i_structure_500_nested_arrays.json",
+        "fmt": "json",
+        "version": "21.8",
+        "front_end": "Tree-sitter lossless CST",
+        "call_budget": 1000,
+        "error": "RuntimeError",
+        "message": "call budget",
+        "completed": false,
+        "calls": 1000,
+        "parser_invocations": 861,
+        "wall_seconds": 0.38598833401920274
+      }
+    ]
+  },
+  "intermediate_node": {
+    "sample_size": 1000,
+    "real_triggered": 56,
+    "ported_triggered": 56,
+    "mismatches": []
+  }
+}

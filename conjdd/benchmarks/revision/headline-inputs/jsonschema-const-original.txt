@@ -1,0 +1,56 @@
+{
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Deployment manifest",
+    "type": "object",
+    "required": [
+      "name",
+      "version",
+      "canary",
+      "replicas",
+      "owner"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z][a-z0-9-]*$"
+      },
+      "version": {
+        "type": "string",
+        "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+      },
+      "canary": {
+        "description": "Canary deployments are disabled fleet-wide; must always be literal false.",
+        "const": false
+      },
+      "replicas": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 64
+      },
+      "owner": {
+        "type": "string",
+        "format": "email"
+      },
+      "tags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "additionalProperties": false
+  },
+  "instance": {
+    "name": "billing-worker",
+    "version": "3.4.1",
+    "canary": 0,
+    "replicas": 4,
+    "owner": "platform-team@example.com",
+    "tags": [
+      "prod",
+      "us-east-1"
+    ]
+  }
+}

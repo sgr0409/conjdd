@@ -1,0 +1,209 @@
+\input{revision-macros}
+\section{Introduction}
+A regression investigation can depend on retaining the original source evidence as well as a failing input. A consumer processes an input and returns an observable outcome, such as a parsed value, rejection, or exception. In the JSON5 prototype-property advisory, the input contains \texttt{\{"\_\_proto\_\_":\{"isAdmin":true\}\}}~\cite{json5advisory}. Reduction can produce \texttt{\{"\_\_proto\_\_":\{\}\}}, which still distinguishes the compared releases but removes the inherited \texttt{isAdmin} observation used in the advisory's application example. Retaining that original payload keeps the relevant application evidence inspectable. An explicit constraint makes payload retention independent of incidental search choices. conjdd connects such source requirements to trace-aware acceptance, compatible reduction strategies, and replayable checks of the final output.
+
+Source occurrence introduces a further distinction. Deleting either field of \texttt{\{"k":"BUG","k":"BUG"\}} produces identical candidate bytes. If the investigation requires the first original occurrence, only one deletion history is admissible. A predicate receiving candidate bytes alone cannot distinguish those histories. Decoding the input into an ordinary dictionary can also merge the occurrences before reduction begins. A source witness is an original occurrence or byte interval that must remain identifiable after reduction. A producer generates candidates and records their transformation provenance. Witness preservation therefore constrains both candidate bytes and producer traces.
+
+Established reducers provide search strategies and configurable predicates; origin tracking relates transformed units to their sources. The remaining gap is a consistent workflow linking the source identities tracked by each reducer, preservation requirements for each representation, and verifiable outcomes. A callback can implement a source constraint when the reducer supplies the necessary origins. Reusing the constraint across byte deletion and reference-tree editing also requires checked identity mappings, explicit handling of unsupported representations, trace-aware caching, and verification of the final accepted state. Two errors must be prevented: reusing an acceptance decision for identical bytes with different origins and treating an internal tree identity as proof of original-source fidelity. The framework makes these separate, checkable obligations.
+
+conjdd supplies this contract between search, evidence, and verification. Concrete syntax tree (CST) producers retain original byte offsets, while reference producers retain typed unique identifiers (UIDs). A representation bridge validates the mapping from source occurrences to reference nodes or edges when an original-source guarantee is required. Reference-only reduction can instead use a stable renderer without that bridge. Source-anchored JavaScript Object Notation (JSON) rendering combines typed edits with retained lexical regions. Figure~\ref{fig:architecture} shows how candidate-specific fidelity checks and local replay make these preservation choices inspectable across reduction strategies.
+
+\begin{figure*}[t]\centering\includegraphics[width=.96\textwidth]{figures/architecture.pdf}
+\caption{Provenance-aware reduction and verification. Producers supply candidate bytes and traces; the fidelity constraint $F$ gates consumer evaluation, while the differential oracle checks the signature. Acceptance requires both conditions, and accepted states retain their identity. Final verification checks the declared neighborhood of the committed result. The output records its preservation scope and certificate or cap status; unsupported bridges abstain.}
+\label{fig:architecture}\end{figure*}
+
+The work makes four contributions:
+\begin{enumerate}[leftmargin=*,itemsep=3pt,topsep=3pt]
+\item \textbf{Trace-dependent reduction contract.} Acceptance depends on candidate bytes and their recorded source history, distinguishing source identity, observable disagreement, structural fidelity, and operator-local irreducibility. Identical bytes with different source origins establish why the trace is necessary; conditional results specify sound caching and representation transfer.
+\item \textbf{Representation-aware framework.} Concrete offsets, typed reference identities, checked bridges, and anchored rendering support the declared fidelity scopes through a common interface. Picireny and ported ProbDD demonstrate contract portability across published search strategies.
+\item \textbf{Verifiable outcomes.} Construction invariants, fidelity audits, and final-state replay establish complementary obligations. A result is operator-locally irreducible when no permitted individual operation produces an admissible candidate. Adversarial checks and exhaustive finite evaluation validate these obligations independently of the search schedule.
+\item \textbf{Empirical characterization.} Controlled fidelity fixtures and upstream regression observations quantify retained source evidence; rendering, diagnostic, and resource studies identify the corresponding applicability and cost trade-offs.
+\end{enumerate}
+
+We investigate four research questions (RQs):
+\begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=3pt]
+\item \textbf{RQ1: Source fidelity.} Which occurrences, source associations, parents, and scalar types survive reduction, and what regression evidence do source and assertion constraints retain?
+\item \textbf{RQ2: Representation.} How do decoding and rendering affect disagreement preservation, and when do checked profiles or source anchoring support reference-tree reduction?
+\item \textbf{RQ3: Failure preservation.} How reliably do diagnostic and execution observations retain specified regression assertions or documented trigger witnesses?
+\item \textbf{RQ4: Practical cost.} What are the reduction-quality, verification, and resource trade-offs across provenance contracts and published reduction strategies?
+\end{enumerate}
+
+The evaluation covers JSON, YAML Ain't Markup Language (YAML), and Tom's Obvious Minimal Language (TOML). It combines a fixed 180-disagreement comparison with source fixtures, upstream censuses, and documented project mechanisms. The units and overlap of these cohorts are defined in Section~\ref{sec:design}. Every preservation claim identifies its supported representation and checked properties.
+
+\section{Background and Related Work}
+\subsection{Reduction strategies and input validity}
+The delta-debugging minimizer (ddmin) searches subset and complement configurations using a supplied interestingness predicate~\cite{zeller2002}. Hierarchical delta debugging (HDD), coarse HDD, and hoisting exploit tree structure~\cite{misherghi2006,hodovan2017coarse,vince2021hoisting}. Perses uses syntax-guided transformations, generalized tree reduction (GTR) specializes in tree transformations, and C-Reduce combines domain-specific passes~\cite{sun2018,herfert2017,regehr2012}. Probabilistic delta debugging (ProbDD) changes deletion selection through a probability model~\cite{wang2021probdd}. These mechanisms determine the search space and schedule; their configurable predicates can enforce source requirements when a suitable adapter supplies origins. The evaluated ProbDD adapter mechanically ports the original core to Python 3. The HDD baseline is an independent adaptation, distinguished from the published Picireny implementation~\cite{picirenytool}.
+
+Generator-based reduction shrinks choices or execution traces rather than only the generated text. QuickCheck, Hypothesis, and GReduce support validity through generation-aware shrinking~\cite{claessen2000,maciver2020,ren2025greduce}. conjdd accepts existing documents and uses their source or decoded reference representation. Generator traces and source-origin traces therefore serve different input and validity requirements. Work on reduction beyond ordinary 1-minimality and comparative benchmarks further motivates explicit neighborhoods and separately counted defect diversity~\cite{xu2023vulcan,kreutzer2021}.
+
+\subsection{Origins, source reconstruction, and representation fidelity}
+Origin tracking relates transformed terms to source subterms; Van Deursen, Klint, and Tip formalize such relations for rewriting~\cite{vandeursen1993origins}. Source-preserving refactoring reconstructs output while retaining unaffected layout and comments~\cite{dejonge2012layout}. These established techniques supply the foundations for carrying identities and lexical regions through transformations. The reduction-specific requirement is to make a selected origin relation part of admissibility and state which properties survive source deletion, reference editing, and consumer decoding.
+
+conjdd implements restricted origin representations: original offsets for deletion and typed node/edge identities for reference edits. A checked bridge relates supported source occurrences to reference units; anchored rendering retains lexical information that ordinary decoding can discard. These mechanisms provide distinct fidelity scopes. Table~\ref{tab:features} summarizes the evaluated capabilities and the roles of related approaches.
+
+\subsection{Failure observations, execution traces, and slicing}
+Differential testing compares implementations under a chosen observation policy, while the oracle problem concerns whether those observations establish the intended property~\cite{mckeeman1998,barr2015oracle}. Cross-language JSON testing uses normalization to expose semantic differences~\cite{moller2024}; public conformance cases exercise syntax and implementation boundaries~\cite{seriot2016}. Cause reduction also applies to interesting differences that are not software defects~\cite{groce2016cause}. Our experiments consequently distinguish specified assertions, documented trigger witnesses, and interoperability or context-dependent observations.
+
+Execution-aware reduction uses information beyond edit ancestry. RR-Reduce records and replays interactions around a target WebAssembly function~\cite{baek2025rr}; Storm combines program, data, and domain-specific transformations for probabilistic systems~\cite{dutta2019storm}. Traces and slicing can explain dependencies relevant to an execution criterion, as in provenance-aware database queries~\cite{cheney2014explain}. Source origins instead identify where the retained input came from. They support source-specific inspection but require an additional task-specific observation to establish regression relevance. We test diagnostic and Python line-coverage signals separately from source fidelity.
+
+\subsection{Caching, verification, and the remaining gap}
+Research on reduction caching studies representations and refresh policies~\cite{tian2023cache}. Proposition~4 states the additional obligation for trace-dependent predicates: cache keys must distinguish states with different admissibility. Separating consumer caching from fidelity checks avoids conflating equal bytes with equal origins.
+
+Pairwise Program Reduction minimizes seed/variant pairs to expose failure-relevant changes~\cite{zhang2023ppr}; conjdd tracks source-to-candidate edit ancestry across producers. Its contract links those origins to representation-specific fidelity and replayable verification. The minimal deletion control isolates basic callback functionality; representation and verification studies evaluate the additional obligations.
+
+\begin{table*}[t]\centering\small
+\caption{Reduction mechanisms and relation to provenance-aware verification. Evaluated adapters are identified explicitly; generator approaches provide related validity mechanisms. A configurable predicate requires suitable provenance information to enforce an occurrence contract.}
+\label{tab:features}
+\begin{tabular}{@{}lp{.20\textwidth}p{.23\textwidth}p{.25\textwidth}@{}}
+\toprule Approach & Reduction mechanism & Fidelity or validity basis & Demonstrated role in this study\\\midrule
+Flat ddmin & Sequence subset/complement search & Supplied predicate & Key-constrained and minimal trace-enabled controls\\
+HDD / Picireny & Hierarchical deletion & Tree/grammar adapter and predicate & Independent matched HDD; actual trace-enabled Picireny\\
+Perses / GTR & Syntax/tree transformations & Front end and supplied predicate & Published release/core on 14 path/type tasks; distinct front ends\\
+ProbDD & Probability-selected deletion & Supplied predicate and search history & Ported original core on 48 occurrence tasks\\
+Hypothesis / GReduce & Generator choices/traces & Generation-aware validity & Related approach; requires generation information\\
+conjdd & Interchangeable source and reference producers & Trace contract, checked bridges and audits & Cross-producer fidelity, applicability and final-state verification\\\bottomrule
+\end{tabular}\end{table*}
+
+\section{Reduction Contract and Guarantees}
+\label{sec:contract}
+Let $x_0$ be the original byte string, $C_1,\ldots,C_m$ the consumers, and $\pi$ an outcome-normalization policy. Consumer observations record acceptance with a value or a failure status. Detailed policies distinguish ordinary rejection, unexpected exception, timeout, resource exhaustion, and unmeasurable canonicalization failure. The fixed benchmark instead uses the documented coarse projection in Section~\ref{sec:design}. Let $s_\pi(x)$ contain the equality partition of normalized outcomes and the consumer-status categories distinguished by $\pi$. Equality is evaluated under $\pi$: retaining the partition fixes which consumers agree, rather than their particular returned values. Source identity and structural fidelity are separate obligations imposed by $F$. For producer trace $\tau$ (reference-node identities or original byte offsets), the predicate is
+\[
+ \phi(x,\tau)=[s_\pi(x)=s_\pi(x_0)]\land F(x,\tau;x_0).
+\]
+A byte-only constraint can ignore $\tau$. For producer state $u$, write $\phi_r(u)=\phi(r(u),\tau_u)$. This distinction is essential when identical candidate bytes have different source origins. A producer state consists of the fixed producer/renderer, its current representation, trace, and external context. Legal operators are partial transformations on the supported domain: original-offset subsequences or finite acyclic typed reference trees. Consumer versions, normalization, rendering policy, and any environment observed by the predicate belong to that context. The duplicate-field running example has two states with the same bytes but different origin traces.
+For targeted validator tests, the partition test is replaced by target rejection and acceptance by all controls. $F$ is a chosen fidelity constraint. A deterministic oracle and fixed external context are assumptions of every local certificate.
+
+\subsection{Observable agreement and diagnostic guards}
+An equality partition records which implementations agree; it does not identify a defect. A reduction can change an escaping disagreement into a numeric disagreement while retaining the partition. An optional guard additionally fixes exception classes and divergent leaf paths and value types. The guard uses unlimited paths by default and permits an explicit resource cap; cap sensitivity is reported in the Supplementary Methods. The optional diagnostic-reason guard compares normalized diagnostic messages: it uses the first diagnostic line with supported line and column location suffixes removed, retaining other input-dependent wording. It strengthens the observable constraint but does not identify the underlying failure cause. Paths are sorted deterministically; differing values contribute paths and types, not an invariant requirement that those values remain unchanged. The guard can therefore still admit different failure mechanisms. We call it a \emph{diagnostic/path proxy}, not a root-cause signature. No general coverage or failure-site equivalence is established; the documented-regression experiment separately records known loader sites.
+
+\subsection{Separate fidelity levels}
+Let $K(x)$ denote the key vocabulary of input $x$, defined as the union of keys in all accepting consumers' decoded values. The key-vocabulary constraint requires $K(x)\subseteq K(x_0)$. This is measurable even when some consumers reject, but it is relative to their decoding behavior. Duplicate keys may already have been collapsed. It does not certify the original occurrence, parent, scalar type, or meaning of a retained field.
+
+Three examples separate the contracts. Consider an original input containing \texttt{service.port=8080} and \texttt{database.port=5432}. A candidate containing only \texttt{database.port=8080} satisfies the original key-vocabulary subset constraint, even though \texttt{8080} originally belonged to \texttt{service.port}. Vocabulary preservation alone therefore does not establish the original association between a key and its value. This is a logical metric counterexample, not a claim that those exact source bytes can be transformed by deletion alone. More directly, duplicate fields can yield the same reduced bytes through different source traces, as tested in Section~\ref{sec:source-controls}. Finally, deleting \texttt{.0} from \texttt{\{"measure":100.0,"required":"BUG"\}} changes Python's native scalar type while preserving its field names and mathematical numeric value. The chosen contract determines whether native scalar-type fidelity is required.
+
+For the tree mode, assign each node of the selected reference representation a UID and every mapping edge an identifier with its original key and child identifier. Deletion removes identities. Scalar shrinking changes the value stored at its original node while retaining its Python type. Mapping edges retain their original key and child identities. No operation creates a new node or edge. The audit records four independent properties: original node provenance, original key--child binding, scalar-type preservation, and original-parent preservation. It also records each retained node's original path.
+
+Hoisting removes a wrapper edge and moves its child mapping's existing edges into the parent. It is allowed only if the promoted keys do not collide with any remaining parent key; otherwise, the entire candidate is skipped. It preserves edge identities and key--child bindings but changes the original parents and paths. Disable hoisting when original-parent preservation is required. 
+
+Moving the service port node beneath the database edge fails the key--child binding audit despite satisfying the vocabulary constraint. Section~\ref{sec:proofs} states the corresponding invariants and transfer assumptions.
+
+\subsection{Concrete syntax and uncertain fidelity}
+A Tree-sitter CST identifies mapping-key byte spans. Every retained byte has an original offset. A recognized output key must derive from a complete, contiguous original key span, preventing splicing a new key from fragments. The default fallback also applies the accepting-consumer key-vocabulary predicate. Grammar leaf spans and intervening gaps provide initial units; subsequent byte deletion can reduce quoted values, comments, and malformed syntax.
+
+These guarantees apply only to keys recognized by the pinned grammar. If the original or final CST contains error nodes, semantic association and hierarchy are reported as unverified rather than true. On error-free trees, an audit can check that a recognized value's bytes originate inside its original value span and that its parent key derives from the original parent span. The default fallback enforces key provenance, not these stronger optional checks. Tree-mode identities and CST span provenance must not be combined into a single ``structural fidelity'' percentage.
+
+\subsection{Render stability and applicability}
+For an accepted reference tree $T_j(x_0)$ and a fixed renderer profile $r$, tree reduction starts only if rendering preserves the required signature. Profiles specify requested scalar style and width, not a promise that every emitted scalar uses that style; emitters may choose a safe alternative. Each chosen renderer stays fixed throughout one search. Reference selection and profile discovery are explicit setup work. Rejected or malformed inputs may lack a suitable semantic-tree representation. If no attempted rendering is stable, the hybrid starts from the original bytes and uses the constrained CST fallback.
+
+
+\subsection{Source, reference, and rendered-input scopes}
+\label{sec:guarantee-scopes}
+Let $S$ denote original source byte occurrences, $T_j$ the selected consumer's decoded reference representation, and $r(T_j)$ the emitted consumer input. Tree UIDs originate in $T_j$, not automatically in $S$. The reference may already have merged duplicate keys, resolved aliases, normalized numeric spelling, or erased comments. A source-to-reference bridge $J$ is valid only where source occurrences map unambiguously to decoded nodes and the supported node kinds agree. Our mapping-fixture bridge checks unique key paths and source spans; it abstains on duplicate paths rather than selecting an occurrence by value. General alias/graph reconstruction is outside that bridge.
+
+The tree invariant proves retained UID and key--child relations over a finite acyclic reference representation. Hoisting can change parents. An emitter transports those edited values into new bytes; without a checked round trip, it does not preserve literal source occurrences or every consumer's native type. The source-span producer instead tracks $S$ directly. Its default contract concerns recognized keys; stronger region, parent, and type constraints are optional and unknown on malformed CSTs. Neither producer establishes a common failure mechanism. Where source bridges exist, we empirically check whether rendering and subsequent consumer decoding preserve the relevant native scalar types. These checks are separate from the internal invariant.
+
+Certificates bind the exact committed state to a fixed operational context. Section~\ref{sec:proofs} states the obligations for caching, identity transfer, and complete final-neighborhood evaluation.
+
+\input{contract-core}
+
+\subsection{Applicability of each guarantee}
+Table~\ref{tab:guarantee-applicability} separates availability from strength. In the fixed 180-input cohort, 20 have a stable semantic reference/profile and 160 require fallback. Extended discovery yields 42 partition-stable cases, but only 26 under the common reason guard (versus 17 for the baseline rendering configuration under that same guard). None of these counts certifies a source-to-reference bridge on the primary cohort: that bridge is separately validated on the 96 supported unique-path fixtures.
+
+The CST-K audit reports 55 original and 53 final error-containing CSTs, with both sides error-free in 120/180 pairs. Only 44 final outputs contain at least one recognized mapping key; 29 have recognized keys and error-free CSTs on both sides. The other 136 key-span checks are vacuous for mapping fields. Error freedom is a precondition for stronger association/type checks, not evidence that CST-K enforces them. With error nodes, the implementation checks only recognized complete key spans and any separately declared exact source-byte witness; unrecognized fields, semantic associations, parents, and scalar types remain unverified. If a required contract depends on such unverified structure, callers must reject that candidate or retain the original witness, rather than silently downgrade the requirement.
+\begin{table*}[t]\centering\small
+\caption{Guarantee availability. Counts refer to the stated cohort and policy; an available check is not automatically enabled by every configuration.}
+\label{tab:guarantee-applicability}
+\begin{tabular}{@{}lp{.29\textwidth}p{.35\textwidth}@{}}\toprule Contract & Required representation & Availability and boundary\\\midrule
+Original byte witness & Reliable original-offset deletion trace & Available without semantic rendering, including error-containing CSTs; checks only the explicitly selected byte region\\
+Recognized key occurrence & Complete recognized CST key spans plus offsets & CST-K: 44/180 nonempty final mapping-key audits; error nodes leave unrecognized structure outside scope\\
+Source association / parent / type & Both CSTs error-free plus enabled source checks & 120/180 meet error-freedom prerequisite; 29 also have recognized keys. CST-K alone does not enforce these stronger properties\\
+Reference-node / edge identity & Stable reference and renderer; explicit node/edge trace & 20/180 on baseline rendering configuration; hoisting relaxes original parent identity. Does not imply original-source identity\\
+Source-to-reference bridge & Unique supported source paths and faithful decoding & Verified on 96 controlled inputs; abstains on duplicate paths and alias/shared-object graphs\\\bottomrule
+\end{tabular}\end{table*}
+
+\section{Algorithm and Operator-Local Verification}
+\label{sec:algorithm}
+Figure~\ref{fig:algorithm} summarizes mapping deletion, optional collision-free hoisting, arbitrary list-subsequence reduction, and string and numeric shrinking. Each accepted scalar edit restarts the structural search. Numeric shrinking deletes characters from the canonical Python spelling, reparses using the original numeric type, and requires a shorter canonical spelling. Booleans are excluded.
+
+An optional JSON pair-deletion prepass preserves the original pair and separator offsets for trace-aware constraints. Its certificate covers only permitted single-byte deletions, not the pair prepass.
+
+A one-time YAML reflow seed may introduce line breaks into each original string node. Reflow is attempted at most once per original string node, regardless of whether the attempt succeeds. Reflow is a search seed, not part of the final minimality neighborhood.
+
+In Figure~\ref{fig:algorithm}, $x_0$ is the original input, $\phi$ is the complete admissibility predicate including fidelity constraint $F$, $r$ is the rendering policy used to select a fixed renderer, $k$ bounds string and numeric deletion windows, and $B$ is the predicate-request budget. Only an admissible candidate changes the committed state. Rejected or unsupported candidates leave it unchanged. Budget or cooperative-deadline interruption leaves certification incomplete; uncaught evaluation exceptions interrupt the call. Worker failures encoded as rejection by the coarse benchmark oracle remain Boolean verdicts, so the formal certificate additionally assumes reliable evaluations. Supplementary Methods specifies these operational conditions and the uncertified repeated-observation mode.
+
+\begin{figure}[t]
+\small
+\begin{tabular}{@{}p{.96\columnwidth}@{}}
+\textbf{Reduce}$(x_0,\phi,F,r,k,B)$\\
+1. Record the original signature; discover a stable reference and fixed rendering profile under $r$.\\
+2. Construct reference identities if supported; otherwise use original byte offsets and a tolerant CST.\\
+3. Try enabled structural edits and arbitrary list subsets. Commit an admissible edit and restart step 3.\\
+4. After structural search finds no edit, try unused reflow seeds, string shrinking and numeric shrinking. Commit an admissible edit and restart step 3.\\
+5. Test the declared final neighborhood $N_k$. Commit an admissible neighbor and restart step 3.\\
+6. Retest every neighbor of the committed result. Certify only if all are inadmissible, the deterministic assumptions hold and the budget suffices.\\
+7. On budget exhaustion, return the last committed admissible result with capped status and no certificate.\\
+\end{tabular}
+\caption{Search and certification. The fallback uses token then byte deletion and verifies every single-byte deletion. Setup, search requests, and actual consumer invocations are separate counters.}
+\label{fig:algorithm}
+\end{figure}
+
+For tree state $t$, define $N_k(t)$ as all legal single mapping-edge deletions, enabled collision-free hoists, individual list-item deletions, string-window deletions of lengths $1,\ldots,k$, trailing-whitespace stripping, and same-type numeric-window deletions whose canonical representation becomes shorter. No-scalar and no-hoist configurations remove those operators from their declared neighborhoods. A certificate establishes
+\[
+ \forall u\in N_k(t),\quad\neg\phi_r(u).
+\]
+It says nothing about larger simultaneous edits, a different renderer, reflow seeds, or a global optimum. In fallback mode, the final neighborhood is every single-byte deletion that meets the enabled constraints. A no-post-pass run is not certified.
+
+\emph{Termination.} There are finitely many original string identities, and each can consume one reflow permission. Between these finitely many events, structural deletion or hoisting strictly reduces the number of retained nodes plus mapping edges, while accepted scalar edits strictly reduce the string length or the canonical numeric representation length. These nonnegative integer measures give a lexicographic descent; reflow may increase length but cannot occur infinitely often. Each declared final neighborhood is finite. Thus, search without an explicit request budget terminates under the stated deterministic-predicate and finite-neighborhood assumptions. Budgets provide an additional operational bound; exhausted searches have no minimality claim. Serialized byte length need not decrease at every hoist, so it is not used as the termination measure.
+
+\section{Implementation and Reproducibility}
+\label{sec:implementation}
+The Python implementation provides a provenance engine, a CST adapter, detailed outcome workers, and experiment scripts. The recorded configurations and evaluated source are frozen in the repository release identified in Data and Code Availability. Its application programming interface (API) accepts trace-aware source constraints and fixed-profile rendering callbacks. Python, Ruby, and Node.js consumers are separately implemented parsers, but independently implemented controls do not guarantee a correct oracle. Persistent workers avoid process startup on every candidate. Request counts, unique cached inputs, actual parser invocations, render calls, render time, and verification calls are recorded separately.
+
+\subsection{Trace-aware API example}
+The complete API example in the Supplementary Methods selects the second original occurrence although either deletion yields the same bytes. Its callback requires actual deletion offsets; cached bytes alone are insufficient. The runnable \texttt{scripts/source\_selection\_example.py} checks output, occurrence, and certificate. Differential callers substitute their fixed target signature for the sentinel predicate. The recursive pair prepass remains opt-in.
+
+
+The fixed repository release contains the evaluated source, consumer versions, dependency locks, inputs, exclusions, and checksums. The artifact provides standard-library reanalysis, fresh pinned-consumer replay, table and figure regeneration, and a tested offline Python container recipe. Complete external-runtime search reruns require the separately documented environments. Supplementary Methods supplies the API listing and execution boundaries.
+
+\section{Experimental Design}
+\label{sec:design}
+We distinguish controlled contract tests, independently sourced regression observations, and repeated measurements. The fixed parser benchmark contains 180 disagreements from 1,497 public conformance inputs: 107/402 YAML, 35/777 TOML, and 38/318 JSON inputs disagree under its declared normalization. Matched comparisons keep this cohort fixed. Additional principal panels comprise 96 fidelity fixtures, 48 nested occurrence tasks, ten eligible js-yaml regression inputs, 26 eligible upstream assertion tasks, 459 method-independent mutation candidates, 24 exhaustive short-input tasks, and 41 scalability carriers. Their eligibility, overlap, and experimental units are stated with each result and mapped in the Supplementary Methods; none of these counts is automatically a distinct-defect count.
+
+\subsection{Evaluated configurations and budgets}
+Flat-K uses byte ddmin plus key vocabulary; Flat-KR restricts it to a fixed reference renderer. Token deletes syntax units then bytes without key constraints. CST-K additionally preserves recognized original-key spans and vocabulary. Tree uses typed reference operators; HDD-RS uses an independent hierarchical deletion schedule with the same renderer, scalar engine, and final verification, but no hoisting. Hybrid uses Tree when a stable rendering exists and CST fallback otherwise; Guarded adds the diagnostic/path constraint. Full configuration-level results are in the Supplementary Methods.
+
+The 180-input comparisons use 6,000 requests per method, empty per-method search caches, and the same target partition. Flat-K, Flat-KR, CST-K, Hybrid, and Guarded explicitly enforce the key-vocabulary constraint. Token does not; it is a signature-only control, not a constraint-equivalent size baseline. Tree and HDD-RS have no separate vocabulary predicate: their operators retain existing reference keys, and all 20 applicable outputs pass the post-hoc vocabulary audit. The separate equal-budget Hybrid/CST-K/Picireny comparison shares the vocabulary predicate and additionally checks original-key spans on its common fallback cohort. Comparisons therefore identify their shared constraints rather than treating all eight configurations as equivalent. Reference discovery is excluded from search-only timing and measured separately; cold-process timing includes it. The controlled source-occurrence tasks require successful JSON/YAML parsing and a retained BUG sentinel, rather than a multi-consumer disagreement. They use 3,000 consumer-predicate requests and 12,000 constraint attempts, counting constraint rejections separately. Pair-source, Picireny-source, Picireny-source+bytes, and ProbDD+bytes (ported) share the selected-occurrence contract. Picireny-source performs HDD without byte finishing; Picireny-source+bytes adds a remaining-budget byte finish, as does the ported ProbDD configuration. Pair-source combines its pair prepass with token and byte deletion. Smaller request budgets used by assertion, scalability, and secondary sensitivity panels are identified with those results.
+
+\subsection{Measures and outcome policies}
+We record Unicode code points, encoded bytes, and retained structural objects separately. Resident set size (RSS) measures sampled process memory; summed process-tree RSS can count shared pages more than once. We report 95\% confidence intervals (CIs) for the specified conditional comparisons. Byte deletion can expose surrogate-escaped input, so character and byte counts need not agree. Each result records the actual output, renderer, invariants, budget status, and certificate. Size ratios are output/input; lower is smaller. Pairwise comparisons use only jointly applicable inputs, with win/tie/loss counts, median paired ratios, and signed-rank biserial effects. A negative effect means lower values for the first method. We report medians and interpolated 95th percentiles without treating repeated inputs from one mechanism as independent bugs.
+
+Normalization is part of the observation contract. The fixed benchmark uses canonical type tags: integers and integral floats below magnitude $10^{300}$ share decimal encodings; other finite floats use bits, NaN/infinities use fixed tags, mapping keys normalize to sorted strings, and temporal values share one time tag. Accepted values beyond depth 200 or canonicalization recursion overflow use a deep-value sentinel. The signature records outcome equality and each consumer's rejection flag. Python exceptions and worker-reported errors, crashes, or ten-second response timeouts map to rejection; unresponsive workers are restarted. This declared coarse projection defines the fixed 180-input cohort.
+
+The separate sensitivity policies distinguish operational statuses explicitly. Wire-strict preserves represented numeric tags/bits, semantic normalization can equate integral floats and integers, and relaxed normalization merges further key and temporal representations. The wire encoding can already collapse tuple/list or set/map distinctions; exact reference checks use a separate typed representation and abstain when a graph is unsupported. These policies answer different observable questions and retain their own cohorts.
+
+\section{Results}
+Table~\ref{tab:principal-findings} summarizes the main findings and the evidence supporting each interpretation. The following RQ sections separate contract conformance from retained regression observations and computational cost.
+\input{principal-findings}
+\input{results-core}
+
+
+\section{Threats to Validity and Practical Interpretation}
+\subsection{Verification and measurement validity}
+Formal certificates assume a total deterministic predicate and fixed renderer, consumers, and callback context. The fixed benchmark's coarse oracle folds execution failures into rejection; a returned Boolean alone cannot establish failure-free evaluation. Reported local labels use that configured predicate, while the formal guarantee additionally requires reliable verdicts. The repeated-observation path detects reported instability and failures and returns no deterministic certificate. Finite repetition cannot establish determinism. Source audits remain a trusted component. Tree replay is independent of the search schedule but shares its neighborhood generator; the finite short-input verifier imports neither search implementation.
+
+Source identity, structural fidelity, assertion retention, and diagnostic agreement are separate measurements. The irrelevant-witness controls show why source selection must follow the debugging task. Upstream assertions and trigger labels establish specified regression observations; developer investigation time, patch quality, and causal equivalence require separate evaluation.
+
+\subsection{Generalizability and resources}
+Fixtures, contexts, mutations, and repeats are correlated. Confidence intervals are conditional on the stated cohorts; the diagnostic panel contains four mechanisms in two projects and only two negatives that retain the partition signal. It characterizes witness retention and identified blind spots rather than broad failure-mechanism classification. Bridges require supported, unambiguous correspondences; finite profile discovery can miss useful renderings, and initial applicability does not ensure a smaller output. Error-containing CSTs, aliases, and shared graphs leave some properties unverified.
+
+Costs depend on input, oracle, and worker configuration. Completed-run summaries retain caps and timeouts, hard termination can lose intermediate states, and Python RSS differs from summed process-tree RSS. The artifact specifies sources, dependencies, and tested host/container replay scopes; complete external-runtime search reruns require their documented environments. Coverage depends on native builds, and front ends, caches, and reachable outputs differ where stated in the tool panels.
+
+\subsection{Practical selection}
+Choose the required observation first: CST-K or Picireny plus bytes for a small signature witness; a complete source interval for original evidence; a strict clean-CST audit or validated no-hoist bridge for source associations and parents; and a stable renderer for typed reference edits. A representation bridge is required for source-level claims from reference edits, not for reference-only identities or direct byte-offset witnesses. Check a known mechanism witness directly when available, and report preservation scope, budget status, and certificate neighborhood with every result.
+
+\section{Conclusion}
+conjdd makes source-specific debugging evidence an explicit, verifiable part of differential test-case reduction. Its trace-dependent contract separates observable disagreement from source and structural requirements, while complementary producers and checked representation bridges support those requirements at their intended scopes. Construction invariants, audits, and local replay connect the requested contract to the committed output.
+
+The four research questions establish a coherent result: source contracts retain requested occurrences across published reducers and preserve specified upstream evidence (RQ1); reference and source-anchored renderers have measurable applicability under different configurations (RQ2); diagnostic and coverage signals retain different subsets of documented witnesses (RQ3); and matched cost studies and exhaustive checks quantify the work and scope of verifiable reduction (RQ4). All 48 requested source selections survive across the constrained reducers, demonstrating correct enforcement and portability. The upstream studies show that ordinary disagreement preservation can lose relevant evidence; source and direct-assertion constraints retain all 26 eligible assertions. Exhaustive checks distinguish local irreducibility from global size optimality.
+
+Applicability depends on supported source mappings and rendering behavior, and stronger constraints can increase output size and execution cost. Within these boundaries, the framework gives researchers and tool users a reusable way to specify the evidence an investigation needs, choose a compatible producer, and inspect the resulting guarantee. Its executable artifact supports replay of both the preservation decisions and their verification, providing a concrete foundation for further provenance-aware testing and regression investigation.

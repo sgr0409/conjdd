@@ -1,0 +1,10 @@
+{
+  "checks": {
+    "census_traces_reconstructed": 156,
+    "fresh_consumer_invocations": 112,
+    "fresh_assertion_checks": 156,
+    "anchored_initial_bridges_reconstructed": 14,
+    "compiled_schema_diagnostic_counterexample_replayed": 1
+  },
+  "scope": "fresh pinned Python consumers and exact traces; not a universal causal proof"
+}

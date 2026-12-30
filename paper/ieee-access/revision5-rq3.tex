@@ -1,0 +1,14 @@
+\subsubsection{Failure-site proxy and independent assertion labels}
+\label{sec:assertion-proxies}
+We add the last exception frame's file/function/line as an observable failure-site guard. Generated validation-code lines are schema-dependent, and successful consumers provide no exception site. This signal is therefore an additional proxy, not a causal identifier. In the expanded census it retains 24/26 upstream assertions, the same as the reason guard, versus 23/26 for partition/class-path guards and 26/26 for the direct assertion guard. Original source intervals are retained in 6/26 reason/site outputs and 26/26 source-constrained outputs. Per-project and per-constraint reduction time, invocations, cache hits and output sizes are recorded separately. Eligibility/selection and post-hoc structural audits are outside those census reduction times; the scalability study separately measures end-to-end cost. Compiled-schema keys retain original key order: an adversarial reordered-property case has the same validity but different first-error diagnostics, so a sorted semantic key would not preserve every declared observation.
+
+Table~\ref{tab:proxy-assertions} evaluates proxy agreement against retention of an independently specified \emph{upstream assertion} on 56 deduplicated case/output pairs. Because the outputs are reducer-selected, the matrix characterizes that post-hoc panel. The method-independent mutation panel below tests a different sampling design. Matrices distinguish true positives (TP), false positives (FP), true negatives (TN) and false negatives (FN) for the stated witness labels. The fixed-consumer MarkupSafe example separately establishes a documented mechanism change despite an unchanged proxy. Earlier before/after mechanism and path-limit results are retained in Supplementary Methods.
+\begin{table*}[t]\centering\small
+\caption{Post-hoc assertion-retention classification on 56 unique case/output pairs. TP/FP refer to a retained proxy predicting retained upstream assertion; they do not measure causal equivalence.}
+\label{tab:proxy-assertions}
+\begin{tabular}{@{}lrrrrr@{}}\toprule Proxy & TP & FP & TN & FN & Unclassified assertion\\\midrule
+Partition & 53 & 3 & 0 & 0 & 0\\
+Paths & 53 & 3 & 0 & 0 & 0\\
+Reason & 49 & 2 & 1 & 4 & 0\\
+Site & 49 & 2 & 1 & 4 & 0\\
+\bottomrule\end{tabular}\end{table*}

@@ -1,0 +1,1162 @@
+{
+  "case": "yaml-test-suite/FBC9/in.yaml",
+  "style": "plain",
+  "results": {
+    "full": {
+      "text": "safe colon: :f",
+      "calls": 23,
+      "seconds": 0.003526417014654726,
+      "renderer_seconds": 0.0009785809670574963,
+      "render_calls": 25,
+      "component_calls": {
+        "initial": 1,
+        "structural": 6,
+        "scalar": 8,
+        "verify-neighborhood": 4,
+        "certificate": 4
+      },
+      "events": [
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            9,
+            102,
+            4
+          ],
+          "after": [
+            7,
+            18,
+            3
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            7,
+            18,
+            3
+          ],
+          "after": [
+            5,
+            12,
+            2
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            5,
+            12,
+            2
+          ],
+          "after": [
+            3,
+            6,
+            1
+          ]
+        },
+        {
+          "operation": "scalar",
+          "uid": 6,
+          "source_path": [
+            "safe colon"
+          ],
+          "before": [
+            3,
+            6,
+            1
+          ],
+          "after": [
+            3,
+            4,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 1,
+        "source_paths": {
+          "0": [],
+          "6": [
+            "safe colon"
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 3,
+      "chars": 14,
+      "bytes": 14,
+      "initial_chars": 142,
+      "config": {
+        "hoist": true,
+        "reflow": true,
+        "post_window": 4,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "no-hoist": {
+      "text": "safe colon: :f",
+      "calls": 23,
+      "seconds": 0.0006768329767510295,
+      "renderer_seconds": 0.0006942080217413604,
+      "render_calls": 25,
+      "component_calls": {
+        "initial": 1,
+        "structural": 6,
+        "scalar": 8,
+        "verify-neighborhood": 4,
+        "certificate": 4
+      },
+      "events": [
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            9,
+            102,
+            4
+          ],
+          "after": [
+            7,
+            18,
+            3
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            7,
+            18,
+            3
+          ],
+          "after": [
+            5,
+            12,
+            2
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            5,
+            12,
+            2
+          ],
+          "after": [
+            3,
+            6,
+            1
+          ]
+        },
+        {
+          "operation": "scalar",
+          "uid": 6,
+          "source_path": [
+            "safe colon"
+          ],
+          "before": [
+            3,
+            6,
+            1
+          ],
+          "after": [
+            3,
+            4,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 1,
+        "source_paths": {
+          "0": [],
+          "6": [
+            "safe colon"
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 3,
+      "chars": 14,
+      "bytes": 14,
+      "initial_chars": 142,
+      "config": {
+        "hoist": false,
+        "reflow": true,
+        "post_window": 4,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "no-reflow": {
+      "text": "safe colon: :f",
+      "calls": 23,
+      "seconds": 0.0006534580024890602,
+      "renderer_seconds": 0.000674875162076205,
+      "render_calls": 25,
+      "component_calls": {
+        "initial": 1,
+        "structural": 6,
+        "scalar": 8,
+        "verify-neighborhood": 4,
+        "certificate": 4
+      },
+      "events": [
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            9,
+            102,
+            4
+          ],
+          "after": [
+            7,
+            18,
+            3
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            7,
+            18,
+            3
+          ],
+          "after": [
+            5,
+            12,
+            2
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            5,
+            12,
+            2
+          ],
+          "after": [
+            3,
+            6,
+            1
+          ]
+        },
+        {
+          "operation": "scalar",
+          "uid": 6,
+          "source_path": [
+            "safe colon"
+          ],
+          "before": [
+            3,
+            6,
+            1
+          ],
+          "after": [
+            3,
+            4,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 1,
+        "source_paths": {
+          "0": [],
+          "6": [
+            "safe colon"
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 3,
+      "chars": 14,
+      "bytes": 14,
+      "initial_chars": 142,
+      "config": {
+        "hoist": true,
+        "reflow": false,
+        "post_window": 4,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "no-postpass": {
+      "text": "safe colon: :f",
+      "calls": 15,
+      "seconds": 0.00047195900697261095,
+      "renderer_seconds": 0.0005221239407546818,
+      "render_calls": 17,
+      "component_calls": {
+        "initial": 1,
+        "structural": 6,
+        "scalar": 8
+      },
+      "events": [
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            9,
+            102,
+            4
+          ],
+          "after": [
+            7,
+            18,
+            3
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            7,
+            18,
+            3
+          ],
+          "after": [
+            5,
+            12,
+            2
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            5,
+            12,
+            2
+          ],
+          "after": [
+            3,
+            6,
+            1
+          ]
+        },
+        {
+          "operation": "scalar",
+          "uid": 6,
+          "source_path": [
+            "safe colon"
+          ],
+          "before": [
+            3,
+            6,
+            1
+          ],
+          "after": [
+            3,
+            4,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 1,
+        "source_paths": {
+          "0": [],
+          "6": [
+            "safe colon"
+          ]
+        }
+      },
+      "certified": false,
+      "capped": false,
+      "nodes": 3,
+      "chars": 14,
+      "bytes": 14,
+      "initial_chars": 142,
+      "config": {
+        "hoist": true,
+        "reflow": true,
+        "post_window": 0,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "no-scalars": {
+      "text": "safe colon: :foo",
+      "calls": 8,
+      "seconds": 0.00023737497394904494,
+      "renderer_seconds": 0.00033741595689207315,
+      "render_calls": 10,
+      "component_calls": {
+        "initial": 1,
+        "structural": 5,
+        "verify-neighborhood": 1,
+        "certificate": 1
+      },
+      "events": [
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            9,
+            102,
+            4
+          ],
+          "after": [
+            7,
+            18,
+            3
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            7,
+            18,
+            3
+          ],
+          "after": [
+            5,
+            12,
+            2
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            5,
+            12,
+            2
+          ],
+          "after": [
+            3,
+            6,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 1,
+        "source_paths": {
+          "0": [],
+          "6": [
+            "safe colon"
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 3,
+      "chars": 16,
+      "bytes": 16,
+      "initial_chars": 142,
+      "config": {
+        "hoist": true,
+        "reflow": true,
+        "post_window": 4,
+        "scalars": false,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "window-1": {
+      "text": "safe colon: :f",
+      "calls": 21,
+      "seconds": 0.0006293329643085599,
+      "renderer_seconds": 0.0006521238829009235,
+      "render_calls": 23,
+      "component_calls": {
+        "initial": 1,
+        "structural": 6,
+        "scalar": 8,
+        "verify-neighborhood": 3,
+        "certificate": 3
+      },
+      "events": [
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            9,
+            102,
+            4
+          ],
+          "after": [
+            7,
+            18,
+            3
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            7,
+            18,
+            3
+          ],
+          "after": [
+            5,
+            12,
+            2
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            5,
+            12,
+            2
+          ],
+          "after": [
+            3,
+            6,
+            1
+          ]
+        },
+        {
+          "operation": "scalar",
+          "uid": 6,
+          "source_path": [
+            "safe colon"
+          ],
+          "before": [
+            3,
+            6,
+            1
+          ],
+          "after": [
+            3,
+            4,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 1,
+        "source_paths": {
+          "0": [],
+          "6": [
+            "safe colon"
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 3,
+      "chars": 14,
+      "bytes": 14,
+      "initial_chars": 142,
+      "config": {
+        "hoist": true,
+        "reflow": true,
+        "post_window": 1,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "window-2": {
+      "text": "safe colon: :f",
+      "calls": 23,
+      "seconds": 0.0006510840030387044,
+      "renderer_seconds": 0.000668710854370147,
+      "render_calls": 25,
+      "component_calls": {
+        "initial": 1,
+        "structural": 6,
+        "scalar": 8,
+        "verify-neighborhood": 4,
+        "certificate": 4
+      },
+      "events": [
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            9,
+            102,
+            4
+          ],
+          "after": [
+            7,
+            18,
+            3
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            7,
+            18,
+            3
+          ],
+          "after": [
+            5,
+            12,
+            2
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            5,
+            12,
+            2
+          ],
+          "after": [
+            3,
+            6,
+            1
+          ]
+        },
+        {
+          "operation": "scalar",
+          "uid": 6,
+          "source_path": [
+            "safe colon"
+          ],
+          "before": [
+            3,
+            6,
+            1
+          ],
+          "after": [
+            3,
+            4,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 1,
+        "source_paths": {
+          "0": [],
+          "6": [
+            "safe colon"
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 3,
+      "chars": 14,
+      "bytes": 14,
+      "initial_chars": 142,
+      "config": {
+        "hoist": true,
+        "reflow": true,
+        "post_window": 2,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "window-8": {
+      "text": "safe colon: :f",
+      "calls": 23,
+      "seconds": 0.0006538750021718442,
+      "renderer_seconds": 0.0006708339788019657,
+      "render_calls": 25,
+      "component_calls": {
+        "initial": 1,
+        "structural": 6,
+        "scalar": 8,
+        "verify-neighborhood": 4,
+        "certificate": 4
+      },
+      "events": [
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            9,
+            102,
+            4
+          ],
+          "after": [
+            7,
+            18,
+            3
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            7,
+            18,
+            3
+          ],
+          "after": [
+            5,
+            12,
+            2
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            5,
+            12,
+            2
+          ],
+          "after": [
+            3,
+            6,
+            1
+          ]
+        },
+        {
+          "operation": "scalar",
+          "uid": 6,
+          "source_path": [
+            "safe colon"
+          ],
+          "before": [
+            3,
+            6,
+            1
+          ],
+          "after": [
+            3,
+            4,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 1,
+        "source_paths": {
+          "0": [],
+          "6": [
+            "safe colon"
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 3,
+      "chars": 14,
+      "bytes": 14,
+      "initial_chars": 142,
+      "config": {
+        "hoist": true,
+        "reflow": true,
+        "post_window": 8,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "probability": {
+      "text": "safe colon: :o",
+      "calls": 38,
+      "seconds": 0.005076625035144389,
+      "renderer_seconds": 0.0012992879492230713,
+      "render_calls": 40,
+      "component_calls": {
+        "initial": 1,
+        "structural": 7,
+        "scalar": 16,
+        "verify-neighborhood": 10,
+        "certificate": 4
+      },
+      "events": [
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            9,
+            102,
+            4
+          ],
+          "after": [
+            7,
+            18,
+            3
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            7,
+            18,
+            3
+          ],
+          "after": [
+            5,
+            12,
+            2
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            5,
+            12,
+            2
+          ],
+          "after": [
+            3,
+            6,
+            1
+          ]
+        },
+        {
+          "operation": "string-window",
+          "uid": 6,
+          "source_path": [
+            "safe colon"
+          ],
+          "before": [
+            3,
+            6,
+            1
+          ],
+          "after": [
+            3,
+            5,
+            1
+          ]
+        },
+        {
+          "operation": "string-window",
+          "uid": 6,
+          "source_path": [
+            "safe colon"
+          ],
+          "before": [
+            3,
+            5,
+            1
+          ],
+          "after": [
+            3,
+            4,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 1,
+        "source_paths": {
+          "0": [],
+          "6": [
+            "safe colon"
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 3,
+      "chars": 14,
+      "bytes": 14,
+      "initial_chars": 142,
+      "config": {
+        "hoist": true,
+        "reflow": true,
+        "post_window": 4,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "probability",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "one-at-a-time": {
+      "text": "safe colon: :o",
+      "calls": 25,
+      "seconds": 0.000754666980355978,
+      "renderer_seconds": 0.0007532080635428429,
+      "render_calls": 27,
+      "component_calls": {
+        "initial": 1,
+        "structural": 6,
+        "scalar": 10,
+        "verify-neighborhood": 4,
+        "certificate": 4
+      },
+      "events": [
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            9,
+            102,
+            4
+          ],
+          "after": [
+            7,
+            18,
+            3
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            7,
+            18,
+            3
+          ],
+          "after": [
+            5,
+            12,
+            2
+          ]
+        },
+        {
+          "operation": "drop",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            5,
+            12,
+            2
+          ],
+          "after": [
+            3,
+            6,
+            1
+          ]
+        },
+        {
+          "operation": "scalar",
+          "uid": 6,
+          "source_path": [
+            "safe colon"
+          ],
+          "before": [
+            3,
+            6,
+            1
+          ],
+          "after": [
+            3,
+            4,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 1,
+        "source_paths": {
+          "0": [],
+          "6": [
+            "safe colon"
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 3,
+      "chars": 14,
+      "bytes": 14,
+      "initial_chars": 142,
+      "config": {
+        "hoist": true,
+        "reflow": true,
+        "post_window": 4,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "naive",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "hdd-matched": {
+      "text": "safe colon: :f",
+      "calls": 25,
+      "seconds": 0.0033952920348383486,
+      "renderer_seconds": 0.0011081249103881419,
+      "render_calls": 27,
+      "component_calls": {
+        "initial": 1,
+        "hdd-level": 6,
+        "structural": 2,
+        "scalar": 8,
+        "verify-neighborhood": 4,
+        "certificate": 4
+      },
+      "events": [
+        {
+          "operation": "hdd-level",
+          "uid": 0,
+          "source_path": [],
+          "before": [
+            9,
+            102,
+            4
+          ],
+          "after": [
+            3,
+            6,
+            1
+          ]
+        },
+        {
+          "operation": "scalar",
+          "uid": 6,
+          "source_path": [
+            "safe colon"
+          ],
+          "before": [
+            3,
+            6,
+            1
+          ],
+          "after": [
+            3,
+            4,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 1,
+        "source_paths": {
+          "0": [],
+          "6": [
+            "safe colon"
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 3,
+      "chars": 14,
+      "bytes": 14,
+      "initial_chars": 142,
+      "config": {
+        "hoist": false,
+        "reflow": true,
+        "post_window": 4,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": true,
+        "max_calls": 10000
+      }
+    }
+  }
+}

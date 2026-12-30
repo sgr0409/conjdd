@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "json5-fixed": "npm:json5@^2.2.2",
+    "json5-old": "npm:json5@^2.2.1"
+  }
+}

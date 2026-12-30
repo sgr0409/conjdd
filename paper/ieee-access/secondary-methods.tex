@@ -1,0 +1,17 @@
+\documentclass[10pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,float,booktabs,amsmath,amssymb,enumitem,url,cite}
+\usepackage{xr}
+\externaldocument[M-]{manuscript}
+\usepackage[hidelinks]{hyperref}
+\input{revision-macros}
+\newcommand{\mainref}[1]{M\ref{M-#1}}
+\title{Supplementary Methods and Secondary Results\\conjdd: Verifiable Differential Test-Case Reduction}
+\author{Sagar Pradip Chaudhari}
+\date{29 December 2026}
+\begin{document}\maketitle
+This supplement documents extended proofs, representation protocols, regression witnesses, verification, published-reducer comparisons, and cost sensitivity supporting the main manuscript. An M prefix refers to a numbered item in the main manuscript. Counts of inputs and repeated contexts are not independent defect counts. The machine-readable source records, generators, and checksums are available in the fixed reproduction release at \url{https://github.com/sgr0409/conjdd/releases/tag/ieee-access-artifact-v1}. AI-assisted preparation and author responsibility follow the disclosure in the main manuscript.
+\input{supporting-methods}
+\bibliographystyle{IEEEtran}\bibliography{references}
+\end{document}

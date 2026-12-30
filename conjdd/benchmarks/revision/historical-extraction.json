@@ -1,0 +1,439 @@
+[
+  {
+    "file": "0008.js",
+    "issue": 8,
+    "titles": [
+      "Parse failed when no document start present"
+    ],
+    "inputs": [
+      "\nfoo: !!str bar\n"
+    ]
+  },
+  {
+    "file": "0017.js",
+    "issue": 17,
+    "titles": [
+      "Non-specific \"!\" tags should resolve to !!str"
+    ],
+    "inputs": [
+      "\n! 12\n"
+    ]
+  },
+  {
+    "file": "0019.js",
+    "issue": 19,
+    "titles": [
+      "Timestamp parsing is one month off"
+    ],
+    "inputs": [
+      "\n---\nxmas: 2011-12-24\n...\n"
+    ]
+  },
+  {
+    "file": "0026.js",
+    "issue": 26,
+    "titles": [
+      "should convert new line into white space"
+    ],
+    "inputs": [
+      "\ntest: >\n  a\n  b\n  c\n"
+    ]
+  },
+  {
+    "file": "0027.js",
+    "issue": 27,
+    "titles": [
+      "should not parse base60",
+      "should allow leading zero in int and float",
+      "should parse 0o prefix as octal",
+      "should dump in different styles",
+      "should quote all potential numbers",
+      "should not quote base60 in noCompatMode"
+    ],
+    "inputs": [
+      "1:23",
+      "1:23.45",
+      "01234",
+      "00999",
+      "-00999",
+      "001234.56",
+      "001234e4",
+      "-001234.56",
+      "-001234e4",
+      "0o1234",
+      "0o1289"
+    ]
+  },
+  {
+    "file": "0033.js",
+    "issue": 33,
+    "titles": [
+      "refactor compact variant of MarkedYAMLError.toString"
+    ],
+    "inputs": [
+      "\nfoo: {bar} baz\n"
+    ]
+  },
+  {
+    "file": "0046.js",
+    "issue": 46,
+    "titles": [
+      "Timestamps are incorrectly parsed in local time"
+    ],
+    "inputs": [
+      "\ndate1: 2010-10-20T20:45:00Z\ndate2: 2010-10-20T20:45:00+01:00\n"
+    ]
+  },
+  {
+    "file": "0054.js",
+    "issue": 54,
+    "titles": [
+      "Incorrect utf-8 handling on require('file.yaml')"
+    ],
+    "inputs": [
+      "\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n- ууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууууу\n"
+    ]
+  },
+  {
+    "file": "0080.js",
+    "issue": 80,
+    "titles": [
+      "should throw when tabs are used as indentation",
+      "should allow tabs inside separation spaces",
+      "should throw when tabs are used as indentation in strings"
+    ],
+    "inputs": [
+      "\n \tfoo: 1\n bar: 2\n",
+      "\n foo: 1\n \tbar: 2\n",
+      "\n \t- foo\n - bar\n",
+      "\n - foo\n \t- bar\n",
+      "\n foo\t \t:\t \t1\t \t\n\t \t \t\n bar \t : \t 2 \t\n",
+      "\n -\t \tfoo\t \t\n\t \t \t\n - \t bar \t \n",
+      "\n\t{\tfoo\t:\t1\t,\tbar\t:\t2\t}\t\n",
+      "\n\t[\tfoo\t,\tbar\t]\t\n",
+      "\nfoo: # string indent = 1\n \t \t1\n  \t 2\n \t \t3\n",
+      "\nfoo:\n  bar: |\n  \tbaz\n",
+      "\nfoo:\n  bar: |\n   \tbaz\n"
+    ]
+  },
+  {
+    "file": "0092.js",
+    "issue": 92,
+    "titles": [
+      "Invalid parse error on whitespace between quoted scalar keys and \":\" symbol in mappings"
+    ],
+    "inputs": [
+      "{ \"field1\" : \"v1\", \"field2\": \"v2\" }"
+    ]
+  },
+  {
+    "file": "0093.js",
+    "issue": 93,
+    "titles": [
+      "Unwanted line breaks in folded scalars"
+    ],
+    "inputs": [
+      "\nfirst: >\n  a\n  b\n    c\n    d\n  e\n  f\n\nsecond: >\n  a\n  b\n    c\n\n    d\n  e\n  f\n\nthird: >\n  a\n  b\n\n    c\n    d\n  e\n  f\n"
+    ]
+  },
+  {
+    "file": "0095.js",
+    "issue": 95,
+    "titles": [
+      "Empty block scalars loaded wrong"
+    ],
+    "inputs": [
+      "a: |\nb: .",
+      "a: |+\nb: .",
+      "a: |-\nb: .",
+      "a: >\nb: .",
+      "a: >+\nb: .",
+      "a: >-\nb: .",
+      "a: |\n\nb: .",
+      "a: |+\n\nb: .",
+      "a: |-\n\nb: .",
+      "a: >\n\nb: .",
+      "a: >+\n\nb: .",
+      "a: >-\n\nb: ."
+    ]
+  },
+  {
+    "file": "0108.js",
+    "issue": 108,
+    "titles": [
+      "Literal scalars have an unwanted leading line break"
+    ],
+    "inputs": [
+      "|\n  foobar\n",
+      "|\n  hello\n  world\n",
+      "|\n  war never changes\n"
+    ]
+  },
+  {
+    "file": "0112.js",
+    "issue": 112,
+    "titles": [
+      "Plain scalar \"constructor\" parsed as `null`"
+    ],
+    "inputs": [
+      "constructor",
+      "constructor: value",
+      "key: constructor",
+      "{ constructor: value }",
+      "{ key: constructor }"
+    ]
+  },
+  {
+    "file": "0144.js",
+    "issue": 144,
+    "titles": [
+      "Infinite loop when attempting to parse multi-line scalar document that is not indented"
+    ],
+    "inputs": [
+      "--- |\nfoo\n"
+    ]
+  },
+  {
+    "file": "0154.js",
+    "issue": 154,
+    "titles": [
+      "Indentation warning on empty lines within quoted scalars and flow collections"
+    ],
+    "inputs": [
+      "- 'hello\n\n  world'",
+      "- \"hello\n\n  world\"",
+      "- [hello,\n\n  world]",
+      "- {hello: world,\n\n  foo: bar}"
+    ]
+  },
+  {
+    "file": "0155.js",
+    "issue": 155,
+    "titles": [
+      "Named null"
+    ],
+    "inputs": [
+      "---\ntest: !!null \nfoo: bar"
+    ]
+  },
+  {
+    "file": "0156.js",
+    "issue": 156,
+    "titles": [
+      "Resolving of empty nodes are skipped in some cases"
+    ],
+    "inputs": [
+      "- foo: !test\n- bar: baz"
+    ]
+  },
+  {
+    "file": "0160.js",
+    "issue": 160,
+    "titles": [
+      "Correct encoding of UTF-16 surrogate pairs"
+    ],
+    "inputs": [
+      "\"\\U0001F431\""
+    ]
+  },
+  {
+    "file": "0164.js",
+    "issue": 164,
+    "titles": [
+      "should define __proto__ as a value (not invoke setter)"
+    ],
+    "inputs": [
+      "{ __proto__: {foo: bar} }",
+      "{}"
+    ]
+  },
+  {
+    "file": "0194.js",
+    "issue": 194,
+    "titles": [
+      "Don't throw on warning"
+    ],
+    "inputs": [
+      "\nfoo: {\n    bar: true\n}\n"
+    ]
+  },
+  {
+    "file": "0203.js",
+    "issue": 203,
+    "titles": [
+      "Don't throw on warning"
+    ],
+    "inputs": [
+      "\ntest: |-\n\n\n  Hello\n  world\n"
+    ]
+  },
+  {
+    "file": "0221.js",
+    "issue": 221,
+    "titles": [],
+    "inputs": [
+      "|-\nfoo\nbar"
+    ]
+  },
+  {
+    "file": "0243.js",
+    "issue": 243,
+    "titles": [
+      "on top level",
+      "inside of mapping values",
+      "inside flow collection",
+      "inside a set"
+    ],
+    "inputs": [
+      "{ foo: 123, foo: 456 }",
+      "   ? foo\n   ? foo\n   ? bar"
+    ]
+  },
+  {
+    "file": "0258.js",
+    "issue": 258,
+    "titles": [
+      "should shorthand tags with !! whenever possible"
+    ],
+    "inputs": [
+      "re: !!js/regexp .*\n"
+    ]
+  },
+  {
+    "file": "0301.js",
+    "issue": 301,
+    "titles": [
+      "should assign anchor to an empty node"
+    ],
+    "inputs": [
+      "foo: &a\nbar: *a\n",
+      "{ foo: &a, bar: *a }",
+      "- &a\n- *a\n",
+      "[ &a, *a ]"
+    ]
+  },
+  {
+    "file": "0303.js",
+    "issue": 303,
+    "titles": [
+      "Loader should not strip quotes before newlines"
+    ],
+    "inputs": [
+      "'''foo'' '",
+      "'''foo''\n'"
+    ]
+  },
+  {
+    "file": "0321.js",
+    "issue": 321,
+    "titles": [
+      "Should throw exception on extra comma in flow mappings"
+    ],
+    "inputs": [
+      "[foo, bar,, baz]",
+      "{foo, bar,, baz}",
+      "{foo,: bar}"
+    ]
+  },
+  {
+    "file": "0332.js",
+    "issue": 332,
+    "titles": [
+      "Should format errors"
+    ],
+    "inputs": [
+      "\"foo\u0001bar\"",
+      "*",
+      "foo:\n  bar: 1\na"
+    ]
+  },
+  {
+    "file": "0333.js",
+    "issue": 333,
+    "titles": [
+      "should allow cast integers as !!float"
+    ],
+    "inputs": [
+      "\nnegative: !!float -1\nzero: !!float 0\npositive: !!float 2.3e4\n"
+    ]
+  },
+  {
+    "file": "0335.js",
+    "issue": 335,
+    "titles": [
+      "Don't throw on warning"
+    ],
+    "inputs": [
+      "\nnot_num_1: -_123\nnot_num_2: _123\nnot_num_3: 123_\nnot_num_4: 0b00_\nnot_num_5: 0x00_\nnot_num_6: 011_\n"
+    ]
+  },
+  {
+    "file": "0350.js",
+    "issue": 350,
+    "titles": [
+      "should return parse docs from loadAll"
+    ],
+    "inputs": [
+      "\n---\na: 1\n---\nb: 2\n"
+    ]
+  },
+  {
+    "file": "0351.js",
+    "issue": 351,
+    "titles": [
+      "should include the error message in the error stack"
+    ],
+    "inputs": [
+      "\n# intentionally invalid yaml\n\n  foo: bar\nbaz: qux\n"
+    ]
+  },
+  {
+    "file": "0385.js",
+    "issue": 385,
+    "titles": [
+      "should process multi tags",
+      "should process tags depending on prefix",
+      "should dump multi types with custom tag"
+    ],
+    "inputs": [
+      "\n- !t1 123\n- !t2 [ 1, 2, 3 ]\n- !t3 { a: 1, b: 2 }\n",
+      "\n- !foo 1\n- !foo2 2\n- !bar 3\n- !bar2 4\n- !baz 5\n"
+    ]
+  },
+  {
+    "file": "0418.js",
+    "issue": 418,
+    "titles": [
+      "should error on invalid indentation in mappings"
+    ],
+    "inputs": [
+      "foo: \"1\" bar: \"2\"",
+      "- \"foo\" - \"bar\""
+    ]
+  },
+  {
+    "file": "0576.js",
+    "issue": 576,
+    "titles": [
+      "Should dump tags with proper encoding",
+      "Should decode tags when loading",
+      "Should url-decode built-in tags",
+      "Should url-decode %TAG prefix"
+    ],
+    "inputs": [
+      "!!%69nt 123",
+      "!!%73tr 123",
+      "\n%TAG !xx! %74a\n---\n!xx!g 123\n"
+    ]
+  },
+  {
+    "file": "0614.js",
+    "issue": 614,
+    "titles": [
+      "Should allow int override"
+    ],
+    "inputs": [
+      "\nint: -123_456_789\nbigint: -12_345_678_901_234_567_890\nfloat: -12_345_678_901_234_567_890.1234\n"
+    ]
+  }
+]

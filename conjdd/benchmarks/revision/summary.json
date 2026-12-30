@@ -1,0 +1,6154 @@
+{
+  "matched": {
+    "n": 180,
+    "single_stable": 20,
+    "multi_stable": 20,
+    "reducers": {
+      "flat-key": {
+        "applicable": 180,
+        "valid": 180,
+        "key_vocabulary": 180,
+        "certified": 180,
+        "capped": 0,
+        "cause_proxy_measurable": 180,
+        "cause_proxy_preserved": 76,
+        "node_provenance": 0,
+        "key_value_binding": 0,
+        "original_parent": 0,
+        "cst_keys": 166,
+        "cst_error_results": 52,
+        "errors": {},
+        "chars": {
+          "n": 180,
+          "median": 7.0,
+          "p95": 44.04999999999998,
+          "mean": 17.883333333333333
+        },
+        "bytes": {
+          "n": 180,
+          "median": 7.0,
+          "p95": 44.04999999999998,
+          "mean": 17.894444444444446
+        },
+        "calls": {
+          "n": 180,
+          "median": 40.5,
+          "p95": 388.24999999999886,
+          "mean": 142.31666666666666
+        },
+        "wall_seconds": {
+          "n": 180,
+          "median": 0.008698062505573034,
+          "p95": 0.1318550583091562,
+          "mean": 0.8314912261900543
+        },
+        "peak_python_bytes": {
+          "n": 180,
+          "median": 81254.0,
+          "p95": 224882.94999999998,
+          "mean": 147128.97222222222
+        },
+        "peak_rss_bytes": {
+          "n": 180,
+          "median": 53215232.0,
+          "p95": 99631104.0,
+          "mean": 55943987.2
+        },
+        "renderer_seconds": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "mean": null
+        },
+        "parser_invocations": {
+          "n": 180,
+          "median": 88.5,
+          "p95": 760.0499999999945,
+          "mean": 319.93333333333334
+        },
+        "reduction_ratio_chars": {
+          "n": 180,
+          "median": 0.3117408906882591,
+          "p95": 1.0,
+          "mean": 0.4052310260759475
+        },
+        "reduction_ratio_bytes": {
+          "n": 180,
+          "median": 0.3117408906882591,
+          "p95": 1.0,
+          "mean": 0.4021629778690104
+        }
+      },
+      "flat-key-profile": {
+        "applicable": 20,
+        "valid": 20,
+        "key_vocabulary": 20,
+        "certified": 20,
+        "capped": 0,
+        "cause_proxy_measurable": 20,
+        "cause_proxy_preserved": 19,
+        "node_provenance": 0,
+        "key_value_binding": 0,
+        "original_parent": 0,
+        "cst_keys": 20,
+        "cst_error_results": 3,
+        "errors": {
+          "not render-stable under reference profile": 160
+        },
+        "chars": {
+          "n": 20,
+          "median": 10.0,
+          "p95": 104.70000000000067,
+          "mean": 64.65
+        },
+        "bytes": {
+          "n": 20,
+          "median": 10.0,
+          "p95": 104.70000000000067,
+          "mean": 64.65
+        },
+        "calls": {
+          "n": 20,
+          "median": 6.5,
+          "p95": 175.10000000000008,
+          "mean": 35.2
+        },
+        "wall_seconds": {
+          "n": 20,
+          "median": 0.001983750000363216,
+          "p95": 0.32613404588482847,
+          "mean": 0.062301833351375534
+        },
+        "peak_python_bytes": {
+          "n": 20,
+          "median": 74306.5,
+          "p95": 228692.8500000008,
+          "mean": 144205.6
+        },
+        "peak_rss_bytes": {
+          "n": 20,
+          "median": 63881216.0,
+          "p95": 99631104.0,
+          "mean": 66351104
+        },
+        "renderer_seconds": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "mean": null
+        },
+        "parser_invocations": {
+          "n": 20,
+          "median": 13.5,
+          "p95": 389.40000000000026,
+          "mean": 79.35
+        },
+        "reduction_ratio_chars": {
+          "n": 20,
+          "median": 0.8712121212121212,
+          "p95": 1.0,
+          "mean": 0.7442193854359532
+        },
+        "reduction_ratio_bytes": {
+          "n": 20,
+          "median": 0.8712121212121212,
+          "p95": 1.0,
+          "mean": 0.7442193854359532
+        }
+      },
+      "token": {
+        "applicable": 180,
+        "valid": 180,
+        "key_vocabulary": 119,
+        "certified": 180,
+        "capped": 0,
+        "cause_proxy_measurable": 180,
+        "cause_proxy_preserved": 54,
+        "node_provenance": 0,
+        "key_value_binding": 0,
+        "original_parent": 0,
+        "cst_keys": 140,
+        "cst_error_results": 53,
+        "errors": {},
+        "chars": {
+          "n": 180,
+          "median": 5.0,
+          "p95": 19.0,
+          "mean": 12.116666666666667
+        },
+        "bytes": {
+          "n": 180,
+          "median": 5.0,
+          "p95": 19.0,
+          "mean": 12.127777777777778
+        },
+        "calls": {
+          "n": 180,
+          "median": 40.0,
+          "p95": 142.84999999999937,
+          "mean": 98.63333333333334
+        },
+        "wall_seconds": {
+          "n": 180,
+          "median": 0.005981708527542651,
+          "p95": 0.03961953124962741,
+          "mean": 0.01648197270438282
+        },
+        "peak_python_bytes": {
+          "n": 180,
+          "median": 80769.5,
+          "p95": 161472.24999999974,
+          "mean": 99531.05
+        },
+        "peak_rss_bytes": {
+          "n": 180,
+          "median": 53215232.0,
+          "p95": 99631104.0,
+          "mean": 55944715.37777778
+        },
+        "renderer_seconds": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "mean": null
+        },
+        "parser_invocations": {
+          "n": 180,
+          "median": 81.0,
+          "p95": 301.94999999999936,
+          "mean": 167.3
+        },
+        "reduction_ratio_chars": {
+          "n": 180,
+          "median": 0.18669985775248932,
+          "p95": 1.0,
+          "mean": 0.32495174128719134
+        },
+        "reduction_ratio_bytes": {
+          "n": 180,
+          "median": 0.18669985775248932,
+          "p95": 1.0,
+          "mean": 0.3218836930802542
+        }
+      },
+      "cst-provenance": {
+        "applicable": 180,
+        "valid": 180,
+        "key_vocabulary": 180,
+        "certified": 180,
+        "capped": 0,
+        "cause_proxy_measurable": 180,
+        "cause_proxy_preserved": 82,
+        "node_provenance": 0,
+        "key_value_binding": 0,
+        "original_parent": 0,
+        "cst_keys": 180,
+        "cst_error_results": 53,
+        "errors": {},
+        "chars": {
+          "n": 180,
+          "median": 6.0,
+          "p95": 43.2999999999999,
+          "mean": 16.738888888888887
+        },
+        "bytes": {
+          "n": 180,
+          "median": 6.0,
+          "p95": 43.2999999999999,
+          "mean": 16.75
+        },
+        "calls": {
+          "n": 180,
+          "median": 39.0,
+          "p95": 171.0,
+          "mean": 100.78333333333333
+        },
+        "wall_seconds": {
+          "n": 180,
+          "median": 0.007085291523253545,
+          "p95": 0.06581999406334926,
+          "mean": 0.21358289236571484
+        },
+        "peak_python_bytes": {
+          "n": 180,
+          "median": 92136.0,
+          "p95": 172959.84999999986,
+          "mean": 115254.5
+        },
+        "peak_rss_bytes": {
+          "n": 180,
+          "median": 53215232.0,
+          "p95": 99631104.0,
+          "mean": 55945170.48888889
+        },
+        "renderer_seconds": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "mean": null
+        },
+        "parser_invocations": {
+          "n": 180,
+          "median": 81.0,
+          "p95": 352.4999999999995,
+          "mean": 171.7
+        },
+        "reduction_ratio_chars": {
+          "n": 180,
+          "median": 0.27793103448275863,
+          "p95": 1.0,
+          "mean": 0.39886033624409534
+        },
+        "reduction_ratio_bytes": {
+          "n": 180,
+          "median": 0.27793103448275863,
+          "p95": 1.0,
+          "mean": 0.39579228803715827
+        }
+      },
+      "tree-full": {
+        "applicable": 20,
+        "valid": 20,
+        "key_vocabulary": 20,
+        "certified": 20,
+        "capped": 0,
+        "cause_proxy_measurable": 20,
+        "cause_proxy_preserved": 18,
+        "node_provenance": 20,
+        "key_value_binding": 20,
+        "original_parent": 20,
+        "cst_keys": 0,
+        "cst_error_results": 0,
+        "errors": {
+          "not render-stable under reference profile": 160
+        },
+        "chars": {
+          "n": 20,
+          "median": 10.0,
+          "p95": 36.35000000000005,
+          "mean": 16.8
+        },
+        "bytes": {
+          "n": 20,
+          "median": 10.0,
+          "p95": 36.35000000000005,
+          "mean": 16.8
+        },
+        "calls": {
+          "n": 20,
+          "median": 12.0,
+          "p95": 207.0,
+          "mean": 49.45
+        },
+        "wall_seconds": {
+          "n": 20,
+          "median": 0.0016163330001290888,
+          "p95": 0.30712214372470453,
+          "mean": 0.29310756039631086
+        },
+        "peak_python_bytes": {
+          "n": 20,
+          "median": 72262.0,
+          "p95": 1206124.4500000153,
+          "mean": 1155370.55
+        },
+        "peak_rss_bytes": {
+          "n": 20,
+          "median": 63881216.0,
+          "p95": 99631104.0,
+          "mean": 67676569.6
+        },
+        "renderer_seconds": {
+          "n": 20,
+          "median": 0.00020133407087996602,
+          "p95": 0.0030430509883444838,
+          "mean": 0.0013365814229473472
+        },
+        "parser_invocations": {
+          "n": 20,
+          "median": 15.0,
+          "p95": 212.25000000000003,
+          "mean": 51.9
+        },
+        "reduction_ratio_chars": {
+          "n": 20,
+          "median": 0.8611111111111112,
+          "p95": 1.0,
+          "mean": 0.6897581826413034
+        },
+        "reduction_ratio_bytes": {
+          "n": 20,
+          "median": 0.8611111111111112,
+          "p95": 1.0,
+          "mean": 0.6897581826413034
+        }
+      },
+      "hdd-render-scalar": {
+        "applicable": 20,
+        "valid": 20,
+        "key_vocabulary": 20,
+        "certified": 20,
+        "capped": 0,
+        "cause_proxy_measurable": 20,
+        "cause_proxy_preserved": 18,
+        "node_provenance": 20,
+        "key_value_binding": 20,
+        "original_parent": 20,
+        "cst_keys": 0,
+        "cst_error_results": 0,
+        "errors": {
+          "not render-stable under reference profile": 160
+        },
+        "chars": {
+          "n": 20,
+          "median": 10.0,
+          "p95": 36.35000000000005,
+          "mean": 16.8
+        },
+        "bytes": {
+          "n": 20,
+          "median": 10.0,
+          "p95": 36.35000000000005,
+          "mean": 16.8
+        },
+        "calls": {
+          "n": 20,
+          "median": 13.5,
+          "p95": 236.80000000000038,
+          "mean": 78.35
+        },
+        "wall_seconds": {
+          "n": 20,
+          "median": 0.0033758539939299226,
+          "p95": 1.3563462440826888,
+          "mean": 1.341017735400237
+        },
+        "peak_python_bytes": {
+          "n": 20,
+          "median": 72401.5,
+          "p95": 1202452.6000000152,
+          "mean": 1157345.8
+        },
+        "peak_rss_bytes": {
+          "n": 20,
+          "median": 31629312.0,
+          "p95": 91324416.0,
+          "mean": 43510988.8
+        },
+        "renderer_seconds": {
+          "n": 20,
+          "median": 0.000240688503254205,
+          "p95": 0.05043653890607015,
+          "mean": 0.048609738663071764
+        },
+        "parser_invocations": {
+          "n": 20,
+          "median": 15.0,
+          "p95": 212.25000000000003,
+          "mean": 51.3
+        },
+        "reduction_ratio_chars": {
+          "n": 20,
+          "median": 0.8611111111111112,
+          "p95": 1.0,
+          "mean": 0.6897581826413034
+        },
+        "reduction_ratio_bytes": {
+          "n": 20,
+          "median": 0.8611111111111112,
+          "p95": 1.0,
+          "mean": 0.6897581826413034
+        }
+      },
+      "hybrid": {
+        "applicable": 180,
+        "valid": 180,
+        "key_vocabulary": 180,
+        "certified": 180,
+        "capped": 0,
+        "cause_proxy_measurable": 180,
+        "cause_proxy_preserved": 83,
+        "node_provenance": 20,
+        "key_value_binding": 20,
+        "original_parent": 20,
+        "cst_keys": 160,
+        "cst_error_results": 50,
+        "errors": {},
+        "chars": {
+          "n": 180,
+          "median": 6.0,
+          "p95": 43.2999999999999,
+          "mean": 11.838888888888889
+        },
+        "bytes": {
+          "n": 180,
+          "median": 6.0,
+          "p95": 43.2999999999999,
+          "mean": 11.85
+        },
+        "calls": {
+          "n": 180,
+          "median": 33.0,
+          "p95": 206.04999999999998,
+          "mean": 72.96111111111111
+        },
+        "wall_seconds": {
+          "n": 180,
+          "median": 0.007003020989941433,
+          "p95": 0.06484956248314104,
+          "mean": 0.054927352086330455
+        },
+        "peak_python_bytes": {
+          "n": 180,
+          "median": 90990.5,
+          "p95": 177043.29999999993,
+          "mean": 225734.75555555554
+        },
+        "peak_rss_bytes": {
+          "n": 180,
+          "median": 53215232.0,
+          "p95": 99631104.0,
+          "mean": 56114835.91111111
+        },
+        "renderer_seconds": {
+          "n": 20,
+          "median": 0.0001825825311243534,
+          "p95": 0.0029568104131613006,
+          "mean": 0.001306853466667235
+        },
+        "parser_invocations": {
+          "n": 180,
+          "median": 75.0,
+          "p95": 352.4999999999995,
+          "mean": 166.66666666666666
+        },
+        "reduction_ratio_chars": {
+          "n": 180,
+          "median": 0.27793103448275863,
+          "p95": 1.0,
+          "mean": 0.39549840919007073
+        },
+        "reduction_ratio_bytes": {
+          "n": 180,
+          "median": 0.27793103448275863,
+          "p95": 1.0,
+          "mean": 0.3924303609831336
+        }
+      },
+      "cause-hybrid": {
+        "applicable": 180,
+        "valid": 180,
+        "key_vocabulary": 180,
+        "certified": 180,
+        "capped": 0,
+        "cause_proxy_measurable": 180,
+        "cause_proxy_preserved": 180,
+        "node_provenance": 20,
+        "key_value_binding": 20,
+        "original_parent": 20,
+        "cst_keys": 160,
+        "cst_error_results": 55,
+        "errors": {},
+        "chars": {
+          "n": 180,
+          "median": 12.0,
+          "p95": 111.34999999999988,
+          "mean": 24.988888888888887
+        },
+        "bytes": {
+          "n": 180,
+          "median": 12.0,
+          "p95": 111.34999999999988,
+          "mean": 25.033333333333335
+        },
+        "calls": {
+          "n": 180,
+          "median": 62.5,
+          "p95": 752.0999999999997,
+          "mean": 188.4777777777778
+        },
+        "wall_seconds": {
+          "n": 180,
+          "median": 0.017197416978888214,
+          "p95": 0.827531446123611,
+          "mean": 0.2397006004657467
+        },
+        "peak_python_bytes": {
+          "n": 180,
+          "median": 115169.5,
+          "p95": 1400109.849999992,
+          "mean": 473275.4944444444
+        },
+        "peak_rss_bytes": {
+          "n": 180,
+          "median": 53215232.0,
+          "p95": 99631104.0,
+          "mean": 56240082.48888889
+        },
+        "renderer_seconds": {
+          "n": 20,
+          "median": 0.00018304056720808148,
+          "p95": 0.0046727242646739196,
+          "mean": 0.00295709355850704
+        },
+        "parser_invocations": {
+          "n": 180,
+          "median": 132.0,
+          "p95": 1936.6499999999985,
+          "mean": 462.18333333333334
+        },
+        "reduction_ratio_chars": {
+          "n": 180,
+          "median": 0.6,
+          "p95": 1.0,
+          "mean": 0.5705050485879329
+        },
+        "reduction_ratio_bytes": {
+          "n": 180,
+          "median": 0.5916666666666667,
+          "p95": 1.0,
+          "mean": 0.5697775353604198
+        }
+      }
+    },
+    "families": {
+      "collection-syntax": {
+        "inputs": 4,
+        "key_preserving": {
+          "flat-key": 4,
+          "flat-key-profile": 0,
+          "token": 3,
+          "cst-provenance": 4,
+          "tree-full": 0,
+          "hdd-render-scalar": 0,
+          "hybrid": 4,
+          "cause-hybrid": 4
+        },
+        "cause_proxy_preserved": {
+          "flat-key": 3,
+          "flat-key-profile": 0,
+          "token": 3,
+          "cst-provenance": 3,
+          "tree-full": 0,
+          "hdd-render-scalar": 0,
+          "hybrid": 3,
+          "cause-hybrid": 4
+        }
+      },
+      "directives-anchors": {
+        "inputs": 14,
+        "key_preserving": {
+          "flat-key": 14,
+          "flat-key-profile": 0,
+          "token": 12,
+          "cst-provenance": 14,
+          "tree-full": 0,
+          "hdd-render-scalar": 0,
+          "hybrid": 14,
+          "cause-hybrid": 14
+        },
+        "cause_proxy_preserved": {
+          "flat-key": 3,
+          "flat-key-profile": 0,
+          "token": 3,
+          "cst-provenance": 3,
+          "tree-full": 0,
+          "hdd-render-scalar": 0,
+          "hybrid": 3,
+          "cause-hybrid": 14
+        }
+      },
+      "escaping": {
+        "inputs": 6,
+        "key_preserving": {
+          "flat-key": 6,
+          "flat-key-profile": 0,
+          "token": 3,
+          "cst-provenance": 6,
+          "tree-full": 0,
+          "hdd-render-scalar": 0,
+          "hybrid": 6,
+          "cause-hybrid": 6
+        },
+        "cause_proxy_preserved": {
+          "flat-key": 4,
+          "flat-key-profile": 0,
+          "token": 2,
+          "cst-provenance": 4,
+          "tree-full": 0,
+          "hdd-render-scalar": 0,
+          "hybrid": 4,
+          "cause-hybrid": 6
+        }
+      },
+      "nesting-resources": {
+        "inputs": 1,
+        "key_preserving": {
+          "flat-key": 1,
+          "flat-key-profile": 1,
+          "token": 1,
+          "cst-provenance": 1,
+          "tree-full": 1,
+          "hdd-render-scalar": 1,
+          "hybrid": 1,
+          "cause-hybrid": 1
+        },
+        "cause_proxy_preserved": {
+          "flat-key": 1,
+          "flat-key-profile": 1,
+          "token": 1,
+          "cst-provenance": 1,
+          "tree-full": 0,
+          "hdd-render-scalar": 0,
+          "hybrid": 0,
+          "cause-hybrid": 1
+        }
+      },
+      "numeric-range-precision": {
+        "inputs": 8,
+        "key_preserving": {
+          "flat-key": 8,
+          "flat-key-profile": 6,
+          "token": 7,
+          "cst-provenance": 8,
+          "tree-full": 6,
+          "hdd-render-scalar": 6,
+          "hybrid": 8,
+          "cause-hybrid": 8
+        },
+        "cause_proxy_preserved": {
+          "flat-key": 5,
+          "flat-key-profile": 6,
+          "token": 5,
+          "cst-provenance": 6,
+          "tree-full": 5,
+          "hdd-render-scalar": 5,
+          "hybrid": 5,
+          "cause-hybrid": 8
+        }
+      },
+      "other-syntax": {
+        "inputs": 86,
+        "key_preserving": {
+          "flat-key": 86,
+          "flat-key-profile": 2,
+          "token": 45,
+          "cst-provenance": 86,
+          "tree-full": 2,
+          "hdd-render-scalar": 2,
+          "hybrid": 86,
+          "cause-hybrid": 86
+        },
+        "cause_proxy_preserved": {
+          "flat-key": 27,
+          "flat-key-profile": 2,
+          "token": 10,
+          "cst-provenance": 28,
+          "tree-full": 2,
+          "hdd-render-scalar": 2,
+          "hybrid": 30,
+          "cause-hybrid": 86
+        }
+      },
+      "scalar-resolution": {
+        "inputs": 16,
+        "key_preserving": {
+          "flat-key": 16,
+          "flat-key-profile": 0,
+          "token": 14,
+          "cst-provenance": 16,
+          "tree-full": 0,
+          "hdd-render-scalar": 0,
+          "hybrid": 16,
+          "cause-hybrid": 16
+        },
+        "cause_proxy_preserved": {
+          "flat-key": 1,
+          "flat-key-profile": 0,
+          "token": 1,
+          "cst-provenance": 1,
+          "tree-full": 0,
+          "hdd-render-scalar": 0,
+          "hybrid": 1,
+          "cause-hybrid": 16
+        }
+      },
+      "unicode-encoding": {
+        "inputs": 29,
+        "key_preserving": {
+          "flat-key": 29,
+          "flat-key-profile": 10,
+          "token": 25,
+          "cst-provenance": 29,
+          "tree-full": 10,
+          "hdd-render-scalar": 10,
+          "hybrid": 29,
+          "cause-hybrid": 29
+        },
+        "cause_proxy_preserved": {
+          "flat-key": 23,
+          "flat-key-profile": 9,
+          "token": 24,
+          "cst-provenance": 28,
+          "tree-full": 10,
+          "hdd-render-scalar": 10,
+          "hybrid": 28,
+          "cause-hybrid": 29
+        }
+      },
+      "whitespace-comments": {
+        "inputs": 16,
+        "key_preserving": {
+          "flat-key": 16,
+          "flat-key-profile": 1,
+          "token": 9,
+          "cst-provenance": 16,
+          "tree-full": 1,
+          "hdd-render-scalar": 1,
+          "hybrid": 16,
+          "cause-hybrid": 16
+        },
+        "cause_proxy_preserved": {
+          "flat-key": 9,
+          "flat-key-profile": 1,
+          "token": 5,
+          "cst-provenance": 8,
+          "tree-full": 1,
+          "hdd-render-scalar": 1,
+          "hybrid": 9,
+          "cause-hybrid": 16
+        }
+      }
+    },
+    "paired": {
+      "tree-full/flat-key-profile/chars": {
+        "n": 20,
+        "a_smaller": 4,
+        "equal": 15,
+        "b_smaller": 1,
+        "median_ratio_a_over_b": 1.0,
+        "rank_biserial_a_minus_b": -0.8666666666666667
+      },
+      "tree-full/flat-key-profile/calls": {
+        "n": 20,
+        "a_smaller": 3,
+        "equal": 0,
+        "b_smaller": 17,
+        "median_ratio_a_over_b": 1.5714285714285714,
+        "rank_biserial_a_minus_b": 0.6523809523809524
+      },
+      "tree-full/flat-key-profile/wall_seconds": {
+        "n": 20,
+        "a_smaller": 13,
+        "equal": 0,
+        "b_smaller": 7,
+        "median_ratio_a_over_b": 0.8702541795907226,
+        "rank_biserial_a_minus_b": -0.2761904761904762
+      },
+      "tree-full/hdd-render-scalar/chars": {
+        "n": 20,
+        "a_smaller": 0,
+        "equal": 20,
+        "b_smaller": 0,
+        "median_ratio_a_over_b": 1.0,
+        "rank_biserial_a_minus_b": 0.0
+      },
+      "tree-full/hdd-render-scalar/calls": {
+        "n": 20,
+        "a_smaller": 20,
+        "equal": 0,
+        "b_smaller": 0,
+        "median_ratio_a_over_b": 0.875,
+        "rank_biserial_a_minus_b": -1.0
+      },
+      "tree-full/hdd-render-scalar/wall_seconds": {
+        "n": 20,
+        "a_smaller": 20,
+        "equal": 0,
+        "b_smaller": 0,
+        "median_ratio_a_over_b": 0.4999620540087589,
+        "rank_biserial_a_minus_b": -1.0
+      },
+      "hybrid/flat-key/chars": {
+        "n": 180,
+        "a_smaller": 30,
+        "equal": 125,
+        "b_smaller": 25,
+        "median_ratio_a_over_b": 1.0,
+        "rank_biserial_a_minus_b": -0.18766233766233767
+      },
+      "hybrid/flat-key/calls": {
+        "n": 180,
+        "a_smaller": 100,
+        "equal": 3,
+        "b_smaller": 77,
+        "median_ratio_a_over_b": 0.8861111111111111,
+        "rank_biserial_a_minus_b": -0.3919253475528471
+      },
+      "hybrid/flat-key/wall_seconds": {
+        "n": 180,
+        "a_smaller": 126,
+        "equal": 0,
+        "b_smaller": 54,
+        "median_ratio_a_over_b": 0.7999629896285865,
+        "rank_biserial_a_minus_b": -0.5172498465316144
+      },
+      "cause-hybrid/hybrid/chars": {
+        "n": 180,
+        "a_smaller": 0,
+        "equal": 84,
+        "b_smaller": 96,
+        "median_ratio_a_over_b": 1.2105263157894737,
+        "rank_biserial_a_minus_b": 1.0
+      },
+      "cause-hybrid/hybrid/calls": {
+        "n": 180,
+        "a_smaller": 1,
+        "equal": 83,
+        "b_smaller": 96,
+        "median_ratio_a_over_b": 1.1692216981132075,
+        "rank_biserial_a_minus_b": 0.9993688196928255
+      },
+      "cause-hybrid/hybrid/wall_seconds": {
+        "n": 180,
+        "a_smaller": 8,
+        "equal": 0,
+        "b_smaller": 172,
+        "median_ratio_a_over_b": 1.6129521254159678,
+        "rank_biserial_a_minus_b": 0.9797421731123389
+      }
+    }
+  },
+  "by_format": {
+    "yaml": {
+      "n": 107,
+      "single_stable": 3,
+      "multi_stable": 3,
+      "reducers": {
+        "flat-key": {
+          "applicable": 107,
+          "valid": 107,
+          "key_vocabulary": 107,
+          "certified": 107,
+          "capped": 0,
+          "cause_proxy_measurable": 107,
+          "cause_proxy_preserved": 20,
+          "node_provenance": 0,
+          "key_value_binding": 0,
+          "original_parent": 0,
+          "cst_keys": 99,
+          "cst_error_results": 12,
+          "errors": {},
+          "chars": {
+            "n": 107,
+            "median": 6,
+            "p95": 35.69999999999999,
+            "mean": 9.261682242990654
+          },
+          "bytes": {
+            "n": 107,
+            "median": 6,
+            "p95": 35.69999999999999,
+            "mean": 9.261682242990654
+          },
+          "calls": {
+            "n": 107,
+            "median": 36,
+            "p95": 250.6999999999993,
+            "mean": 73.85981308411215
+          },
+          "wall_seconds": {
+            "n": 107,
+            "median": 0.011197332991287112,
+            "p95": 0.10666310801170736,
+            "mean": 1.3685169494286544
+          },
+          "peak_python_bytes": {
+            "n": 107,
+            "median": 83729,
+            "p95": 213006.69999999995,
+            "mean": 158347.67289719626
+          },
+          "peak_rss_bytes": {
+            "n": 107,
+            "median": 53215232,
+            "p95": 63881216.0,
+            "mean": 46519535.25233645
+          },
+          "renderer_seconds": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "mean": null
+          },
+          "parser_invocations": {
+            "n": 107,
+            "median": 84,
+            "p95": 649.7999999999984,
+            "mean": 180.81308411214954
+          },
+          "reduction_ratio_chars": {
+            "n": 107,
+            "median": 0.21428571428571427,
+            "p95": 0.75,
+            "mean": 0.24976812628676648
+          },
+          "reduction_ratio_bytes": {
+            "n": 107,
+            "median": 0.21428571428571427,
+            "p95": 0.75,
+            "mean": 0.24972485872013442
+          }
+        },
+        "flat-key-profile": {
+          "applicable": 3,
+          "valid": 3,
+          "key_vocabulary": 3,
+          "certified": 3,
+          "capped": 0,
+          "cause_proxy_measurable": 3,
+          "cause_proxy_preserved": 3,
+          "node_provenance": 0,
+          "key_value_binding": 0,
+          "original_parent": 0,
+          "cst_keys": 3,
+          "cst_error_results": 0,
+          "errors": {
+            "not render-stable under reference profile": 104
+          },
+          "chars": {
+            "n": 3,
+            "median": 22,
+            "p95": 54.4,
+            "mean": 28
+          },
+          "bytes": {
+            "n": 3,
+            "median": 22,
+            "p95": 54.4,
+            "mean": 28
+          },
+          "calls": {
+            "n": 3,
+            "median": 57,
+            "p95": 267.59999999999997,
+            "mean": 116.66666666666667
+          },
+          "wall_seconds": {
+            "n": 3,
+            "median": 0.05192316701868549,
+            "p95": 0.27537332923384383,
+            "mean": 0.11851518067608897
+          },
+          "peak_python_bytes": {
+            "n": 3,
+            "median": 90215,
+            "p95": 164748.5,
+            "mean": 112682
+          },
+          "peak_rss_bytes": {
+            "n": 3,
+            "median": 53215232,
+            "p95": 53215232.0,
+            "mean": 44597248
+          },
+          "renderer_seconds": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "mean": null
+          },
+          "parser_invocations": {
+            "n": 3,
+            "median": 123,
+            "p95": 660.3,
+            "mean": 282
+          },
+          "reduction_ratio_chars": {
+            "n": 3,
+            "median": 0.4444444444444444,
+            "p95": 0.45546806649168853,
+            "mean": 0.34992866882630663
+          },
+          "reduction_ratio_bytes": {
+            "n": 3,
+            "median": 0.4444444444444444,
+            "p95": 0.45546806649168853,
+            "mean": 0.34992866882630663
+          }
+        },
+        "token": {
+          "applicable": 107,
+          "valid": 107,
+          "key_vocabulary": 79,
+          "certified": 107,
+          "capped": 0,
+          "cause_proxy_measurable": 107,
+          "cause_proxy_preserved": 15,
+          "node_provenance": 0,
+          "key_value_binding": 0,
+          "original_parent": 0,
+          "cst_keys": 85,
+          "cst_error_results": 9,
+          "errors": {},
+          "chars": {
+            "n": 107,
+            "median": 3,
+            "p95": 10.0,
+            "mean": 3.9626168224299065
+          },
+          "bytes": {
+            "n": 107,
+            "median": 3,
+            "p95": 10.0,
+            "mean": 3.9626168224299065
+          },
+          "calls": {
+            "n": 107,
+            "median": 31,
+            "p95": 100.09999999999997,
+            "mean": 40.373831775700936
+          },
+          "wall_seconds": {
+            "n": 107,
+            "median": 0.006963583990000188,
+            "p95": 0.031328953802585595,
+            "mean": 0.010338786251790752
+          },
+          "peak_python_bytes": {
+            "n": 107,
+            "median": 83080,
+            "p95": 147437.3999999999,
+            "mean": 91631.29906542056
+          },
+          "peak_rss_bytes": {
+            "n": 107,
+            "median": 53215232,
+            "p95": 63881216.0,
+            "mean": 46520760.224299066
+          },
+          "renderer_seconds": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "mean": null
+          },
+          "parser_invocations": {
+            "n": 107,
+            "median": 66,
+            "p95": 244.19999999999993,
+            "mean": 91.00934579439253
+          },
+          "reduction_ratio_chars": {
+            "n": 107,
+            "median": 0.0967741935483871,
+            "p95": 0.5699999999999988,
+            "mean": 0.16505118190296109
+          },
+          "reduction_ratio_bytes": {
+            "n": 107,
+            "median": 0.0967741935483871,
+            "p95": 0.5699999999999988,
+            "mean": 0.16500791433632903
+          }
+        },
+        "cst-provenance": {
+          "applicable": 107,
+          "valid": 107,
+          "key_vocabulary": 107,
+          "certified": 107,
+          "capped": 0,
+          "cause_proxy_measurable": 107,
+          "cause_proxy_preserved": 18,
+          "node_provenance": 0,
+          "key_value_binding": 0,
+          "original_parent": 0,
+          "cst_keys": 107,
+          "cst_error_results": 9,
+          "errors": {},
+          "chars": {
+            "n": 107,
+            "median": 4,
+            "p95": 24.099999999999966,
+            "mean": 7.177570093457944
+          },
+          "bytes": {
+            "n": 107,
+            "median": 4,
+            "p95": 24.099999999999966,
+            "mean": 7.177570093457944
+          },
+          "calls": {
+            "n": 107,
+            "median": 29,
+            "p95": 99.79999999999995,
+            "mean": 39.05607476635514
+          },
+          "wall_seconds": {
+            "n": 107,
+            "median": 0.007192583987489343,
+            "p95": 0.03998445889446883,
+            "mean": 0.0131711269452489
+          },
+          "peak_python_bytes": {
+            "n": 107,
+            "median": 91430,
+            "p95": 164049.29999999987,
+            "mean": 101530.67289719626
+          },
+          "peak_rss_bytes": {
+            "n": 107,
+            "median": 53215232,
+            "p95": 63881216.0,
+            "mean": 46521525.8317757
+          },
+          "renderer_seconds": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "mean": null
+          },
+          "parser_invocations": {
+            "n": 107,
+            "median": 63,
+            "p95": 254.69999999999976,
+            "mean": 89.49532710280374
+          },
+          "reduction_ratio_chars": {
+            "n": 107,
+            "median": 0.15384615384615385,
+            "p95": 0.75,
+            "mean": 0.22867902445184232
+          },
+          "reduction_ratio_bytes": {
+            "n": 107,
+            "median": 0.15384615384615385,
+            "p95": 0.75,
+            "mean": 0.22863575688521026
+          }
+        },
+        "tree-full": {
+          "applicable": 3,
+          "valid": 3,
+          "key_vocabulary": 3,
+          "certified": 3,
+          "capped": 0,
+          "cause_proxy_measurable": 3,
+          "cause_proxy_preserved": 3,
+          "node_provenance": 3,
+          "key_value_binding": 3,
+          "original_parent": 3,
+          "cst_keys": 0,
+          "cst_error_results": 0,
+          "errors": {
+            "not render-stable under reference profile": 104
+          },
+          "chars": {
+            "n": 3,
+            "median": 8,
+            "p95": 13.399999999999999,
+            "mean": 8.666666666666666
+          },
+          "bytes": {
+            "n": 3,
+            "median": 8,
+            "p95": 13.399999999999999,
+            "mean": 8.666666666666666
+          },
+          "calls": {
+            "n": 3,
+            "median": 19,
+            "p95": 22.6,
+            "mean": 18.333333333333332
+          },
+          "wall_seconds": {
+            "n": 3,
+            "median": 0.009018415992613882,
+            "p95": 0.009906004060758278,
+            "mean": 0.007656860980205238
+          },
+          "peak_python_bytes": {
+            "n": 3,
+            "median": 75467,
+            "p95": 79585.4,
+            "mean": 75709
+          },
+          "peak_rss_bytes": {
+            "n": 3,
+            "median": 53215232,
+            "p95": 53215232.0,
+            "mean": 44608170.666666664
+          },
+          "renderer_seconds": {
+            "n": 3,
+            "median": 0.002281710912939161,
+            "p95": 0.0024615947797428815,
+            "mean": 0.0018941255984827876
+          },
+          "parser_invocations": {
+            "n": 3,
+            "median": 33,
+            "p95": 35.7,
+            "mean": 28
+          },
+          "reduction_ratio_chars": {
+            "n": 3,
+            "median": 0.0945945945945946,
+            "p95": 0.4094594594594594,
+            "mean": 0.20067705500776367
+          },
+          "reduction_ratio_bytes": {
+            "n": 3,
+            "median": 0.0945945945945946,
+            "p95": 0.4094594594594594,
+            "mean": 0.20067705500776367
+          }
+        },
+        "hdd-render-scalar": {
+          "applicable": 3,
+          "valid": 3,
+          "key_vocabulary": 3,
+          "certified": 3,
+          "capped": 0,
+          "cause_proxy_measurable": 3,
+          "cause_proxy_preserved": 3,
+          "node_provenance": 3,
+          "key_value_binding": 3,
+          "original_parent": 3,
+          "cst_keys": 0,
+          "cst_error_results": 0,
+          "errors": {
+            "not render-stable under reference profile": 104
+          },
+          "chars": {
+            "n": 3,
+            "median": 8,
+            "p95": 13.399999999999999,
+            "mean": 8.666666666666666
+          },
+          "bytes": {
+            "n": 3,
+            "median": 8,
+            "p95": 13.399999999999999,
+            "mean": 8.666666666666666
+          },
+          "calls": {
+            "n": 3,
+            "median": 20,
+            "p95": 24.5,
+            "mean": 19.666666666666668
+          },
+          "wall_seconds": {
+            "n": 3,
+            "median": 0.01311787503072992,
+            "p95": 0.014303550292970613,
+            "mean": 0.011573111327985922
+          },
+          "peak_python_bytes": {
+            "n": 3,
+            "median": 80153,
+            "p95": 91084.4,
+            "mean": 81943
+          },
+          "peak_rss_bytes": {
+            "n": 3,
+            "median": 31342592,
+            "p95": 31431065.6,
+            "mean": 31260672
+          },
+          "renderer_seconds": {
+            "n": 3,
+            "median": 0.0025426631327718496,
+            "p95": 0.002632587437983602,
+            "mean": 0.0020718453840042153
+          },
+          "parser_invocations": {
+            "n": 3,
+            "median": 27,
+            "p95": 29.7,
+            "mean": 24
+          },
+          "reduction_ratio_chars": {
+            "n": 3,
+            "median": 0.0945945945945946,
+            "p95": 0.4094594594594594,
+            "mean": 0.20067705500776367
+          },
+          "reduction_ratio_bytes": {
+            "n": 3,
+            "median": 0.0945945945945946,
+            "p95": 0.4094594594594594,
+            "mean": 0.20067705500776367
+          }
+        },
+        "hybrid": {
+          "applicable": 107,
+          "valid": 107,
+          "key_vocabulary": 107,
+          "certified": 107,
+          "capped": 0,
+          "cause_proxy_measurable": 107,
+          "cause_proxy_preserved": 21,
+          "node_provenance": 3,
+          "key_value_binding": 3,
+          "original_parent": 3,
+          "cst_keys": 104,
+          "cst_error_results": 9,
+          "errors": {},
+          "chars": {
+            "n": 107,
+            "median": 4,
+            "p95": 24.099999999999966,
+            "mean": 7.364485981308412
+          },
+          "bytes": {
+            "n": 107,
+            "median": 4,
+            "p95": 24.099999999999966,
+            "mean": 7.364485981308412
+          },
+          "calls": {
+            "n": 107,
+            "median": 29,
+            "p95": 99.79999999999995,
+            "mean": 38.99065420560748
+          },
+          "wall_seconds": {
+            "n": 107,
+            "median": 0.007307457970455289,
+            "p95": 0.04024032950401303,
+            "mean": 0.013054401517484476
+          },
+          "peak_python_bytes": {
+            "n": 107,
+            "median": 90947,
+            "p95": 168134.39999999988,
+            "mean": 101640.72897196261
+          },
+          "peak_rss_bytes": {
+            "n": 107,
+            "median": 53215232,
+            "p95": 63881216.0,
+            "mean": 46522444.56074766
+          },
+          "renderer_seconds": {
+            "n": 3,
+            "median": 0.002218959969468415,
+            "p95": 0.002380246331449598,
+            "mean": 0.001832999987527728
+          },
+          "parser_invocations": {
+            "n": 107,
+            "median": 60,
+            "p95": 254.69999999999976,
+            "mean": 88.93457943925233
+          },
+          "reduction_ratio_chars": {
+            "n": 107,
+            "median": 0.15384615384615385,
+            "p95": 0.75,
+            "mean": 0.2319551683564357
+          },
+          "reduction_ratio_bytes": {
+            "n": 107,
+            "median": 0.15384615384615385,
+            "p95": 0.75,
+            "mean": 0.23191190078980364
+          }
+        },
+        "cause-hybrid": {
+          "applicable": 107,
+          "valid": 107,
+          "key_vocabulary": 107,
+          "certified": 107,
+          "capped": 0,
+          "cause_proxy_measurable": 107,
+          "cause_proxy_preserved": 107,
+          "node_provenance": 3,
+          "key_value_binding": 3,
+          "original_parent": 3,
+          "cst_keys": 104,
+          "cst_error_results": 14,
+          "errors": {},
+          "chars": {
+            "n": 107,
+            "median": 13,
+            "p95": 80.79999999999961,
+            "mean": 24.66355140186916
+          },
+          "bytes": {
+            "n": 107,
+            "median": 13,
+            "p95": 80.79999999999961,
+            "mean": 24.69158878504673
+          },
+          "calls": {
+            "n": 107,
+            "median": 73,
+            "p95": 530.7999999999998,
+            "mean": 175.10280373831776
+          },
+          "wall_seconds": {
+            "n": 107,
+            "median": 0.03538120799930766,
+            "p95": 0.8158388292940796,
+            "mean": 0.24835497078542362
+          },
+          "peak_python_bytes": {
+            "n": 107,
+            "median": 153102,
+            "p95": 1704996.8999999948,
+            "mean": 438747.26168224297
+          },
+          "peak_rss_bytes": {
+            "n": 107,
+            "median": 53215232,
+            "p95": 63881216.0,
+            "mean": 46683528.37383178
+          },
+          "renderer_seconds": {
+            "n": 3,
+            "median": 0.002351081930100918,
+            "p95": 0.002507380588212982,
+            "mean": 0.001916582676737259
+          },
+          "parser_invocations": {
+            "n": 107,
+            "median": 171,
+            "p95": 1496.3999999999996,
+            "mean": 428.57943925233644
+          },
+          "reduction_ratio_chars": {
+            "n": 107,
+            "median": 0.5,
+            "p95": 0.9348214285714285,
+            "mean": 0.5099770249832433
+          },
+          "reduction_ratio_bytes": {
+            "n": 107,
+            "median": 0.5,
+            "p95": 0.9348214285714285,
+            "mean": 0.5107558411826202
+          }
+        }
+      },
+      "families": {
+        "collection-syntax": {
+          "inputs": 1,
+          "key_preserving": {
+            "flat-key": 1,
+            "flat-key-profile": 0,
+            "token": 0,
+            "cst-provenance": 1,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 1,
+            "cause-hybrid": 1
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 0,
+            "flat-key-profile": 0,
+            "token": 0,
+            "cst-provenance": 0,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 0,
+            "cause-hybrid": 1
+          }
+        },
+        "directives-anchors": {
+          "inputs": 14,
+          "key_preserving": {
+            "flat-key": 14,
+            "flat-key-profile": 0,
+            "token": 12,
+            "cst-provenance": 14,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 14,
+            "cause-hybrid": 14
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 3,
+            "flat-key-profile": 0,
+            "token": 3,
+            "cst-provenance": 3,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 3,
+            "cause-hybrid": 14
+          }
+        },
+        "numeric-range-precision": {
+          "inputs": 2,
+          "key_preserving": {
+            "flat-key": 2,
+            "flat-key-profile": 0,
+            "token": 2,
+            "cst-provenance": 2,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 2,
+            "cause-hybrid": 2
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 0,
+            "flat-key-profile": 0,
+            "token": 0,
+            "cst-provenance": 0,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 0,
+            "cause-hybrid": 2
+          }
+        },
+        "other-syntax": {
+          "inputs": 66,
+          "key_preserving": {
+            "flat-key": 66,
+            "flat-key-profile": 2,
+            "token": 43,
+            "cst-provenance": 66,
+            "tree-full": 2,
+            "hdd-render-scalar": 2,
+            "hybrid": 66,
+            "cause-hybrid": 66
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 13,
+            "flat-key-profile": 2,
+            "token": 8,
+            "cst-provenance": 11,
+            "tree-full": 2,
+            "hdd-render-scalar": 2,
+            "hybrid": 13,
+            "cause-hybrid": 66
+          }
+        },
+        "scalar-resolution": {
+          "inputs": 16,
+          "key_preserving": {
+            "flat-key": 16,
+            "flat-key-profile": 0,
+            "token": 14,
+            "cst-provenance": 16,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 16,
+            "cause-hybrid": 16
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 1,
+            "flat-key-profile": 0,
+            "token": 1,
+            "cst-provenance": 1,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 1,
+            "cause-hybrid": 16
+          }
+        },
+        "unicode-encoding": {
+          "inputs": 1,
+          "key_preserving": {
+            "flat-key": 1,
+            "flat-key-profile": 0,
+            "token": 1,
+            "cst-provenance": 1,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 1,
+            "cause-hybrid": 1
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 0,
+            "flat-key-profile": 0,
+            "token": 0,
+            "cst-provenance": 0,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 0,
+            "cause-hybrid": 1
+          }
+        },
+        "whitespace-comments": {
+          "inputs": 7,
+          "key_preserving": {
+            "flat-key": 7,
+            "flat-key-profile": 1,
+            "token": 7,
+            "cst-provenance": 7,
+            "tree-full": 1,
+            "hdd-render-scalar": 1,
+            "hybrid": 7,
+            "cause-hybrid": 7
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 3,
+            "flat-key-profile": 1,
+            "token": 3,
+            "cst-provenance": 3,
+            "tree-full": 1,
+            "hdd-render-scalar": 1,
+            "hybrid": 4,
+            "cause-hybrid": 7
+          }
+        }
+      },
+      "paired": {
+        "tree-full/flat-key-profile/chars": {
+          "n": 3,
+          "a_smaller": 2,
+          "equal": 1,
+          "b_smaller": 0,
+          "median_ratio_a_over_b": 0.6363636363636364,
+          "rank_biserial_a_minus_b": -1.0
+        },
+        "tree-full/flat-key-profile/calls": {
+          "n": 3,
+          "a_smaller": 2,
+          "equal": 0,
+          "b_smaller": 1,
+          "median_ratio_a_over_b": 0.40350877192982454,
+          "rank_biserial_a_minus_b": -0.6666666666666666
+        },
+        "tree-full/flat-key-profile/wall_seconds": {
+          "n": 3,
+          "a_smaller": 2,
+          "equal": 0,
+          "b_smaller": 1,
+          "median_ratio_a_over_b": 0.17368771033108288,
+          "rank_biserial_a_minus_b": -0.6666666666666666
+        },
+        "tree-full/hdd-render-scalar/chars": {
+          "n": 3,
+          "a_smaller": 0,
+          "equal": 3,
+          "b_smaller": 0,
+          "median_ratio_a_over_b": 1.0,
+          "rank_biserial_a_minus_b": 0.0
+        },
+        "tree-full/hdd-render-scalar/calls": {
+          "n": 3,
+          "a_smaller": 3,
+          "equal": 0,
+          "b_smaller": 0,
+          "median_ratio_a_over_b": 0.9285714285714286,
+          "rank_biserial_a_minus_b": -1.0
+        },
+        "tree-full/hdd-render-scalar/wall_seconds": {
+          "n": 3,
+          "a_smaller": 3,
+          "equal": 0,
+          "b_smaller": 0,
+          "median_ratio_a_over_b": 0.6874906165432549,
+          "rank_biserial_a_minus_b": -1.0
+        },
+        "hybrid/flat-key/chars": {
+          "n": 107,
+          "a_smaller": 23,
+          "equal": 72,
+          "b_smaller": 12,
+          "median_ratio_a_over_b": 1.0,
+          "rank_biserial_a_minus_b": -0.5
+        },
+        "hybrid/flat-key/calls": {
+          "n": 107,
+          "a_smaller": 64,
+          "equal": 3,
+          "b_smaller": 40,
+          "median_ratio_a_over_b": 0.8289473684210527,
+          "rank_biserial_a_minus_b": -0.4868131868131868
+        },
+        "hybrid/flat-key/wall_seconds": {
+          "n": 107,
+          "a_smaller": 86,
+          "equal": 0,
+          "b_smaller": 21,
+          "median_ratio_a_over_b": 0.6923520909440845,
+          "rank_biserial_a_minus_b": -0.6801661474558671
+        },
+        "cause-hybrid/hybrid/chars": {
+          "n": 107,
+          "a_smaller": 0,
+          "equal": 21,
+          "b_smaller": 86,
+          "median_ratio_a_over_b": 2.75,
+          "rank_biserial_a_minus_b": 1.0
+        },
+        "cause-hybrid/hybrid/calls": {
+          "n": 107,
+          "a_smaller": 1,
+          "equal": 21,
+          "b_smaller": 85,
+          "median_ratio_a_over_b": 2.238095238095238,
+          "rank_biserial_a_minus_b": 0.9991980753809142
+        },
+        "cause-hybrid/hybrid/wall_seconds": {
+          "n": 107,
+          "a_smaller": 3,
+          "equal": 0,
+          "b_smaller": 104,
+          "median_ratio_a_over_b": 4.022808328732104,
+          "rank_biserial_a_minus_b": 0.9961924541363794
+        }
+      }
+    },
+    "toml": {
+      "n": 35,
+      "single_stable": 1,
+      "multi_stable": 1,
+      "reducers": {
+        "flat-key": {
+          "applicable": 35,
+          "valid": 35,
+          "key_vocabulary": 35,
+          "certified": 35,
+          "capped": 0,
+          "cause_proxy_measurable": 35,
+          "cause_proxy_preserved": 20,
+          "node_provenance": 0,
+          "key_value_binding": 0,
+          "original_parent": 0,
+          "cst_keys": 29,
+          "cst_error_results": 28,
+          "errors": {},
+          "chars": {
+            "n": 35,
+            "median": 20,
+            "p95": 65.79999999999987,
+            "mean": 26.514285714285716
+          },
+          "bytes": {
+            "n": 35,
+            "median": 20,
+            "p95": 65.79999999999987,
+            "mean": 26.514285714285716
+          },
+          "calls": {
+            "n": 35,
+            "median": 138,
+            "p95": 1496.2999999999934,
+            "mean": 385.22857142857146
+          },
+          "wall_seconds": {
+            "n": 35,
+            "median": 0.019567916984669864,
+            "p95": 0.3525064250105041,
+            "mean": 0.08318529880572377
+          },
+          "peak_python_bytes": {
+            "n": 35,
+            "median": 87194,
+            "p95": 379660.69999999856,
+            "mean": 148478.65714285715
+          },
+          "peak_rss_bytes": {
+            "n": 35,
+            "median": 63881216,
+            "p95": 63881216.0,
+            "mean": 63881216
+          },
+          "renderer_seconds": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "mean": null
+          },
+          "parser_invocations": {
+            "n": 35,
+            "median": 324,
+            "p95": 4220.099999999981,
+            "mean": 1022.5714285714286
+          },
+          "reduction_ratio_chars": {
+            "n": 35,
+            "median": 0.4244031830238727,
+            "p95": 0.9189969604863222,
+            "mean": 0.43702165157972406
+          },
+          "reduction_ratio_bytes": {
+            "n": 35,
+            "median": 0.4244031830238727,
+            "p95": 0.9189969604863222,
+            "mean": 0.43702165157972406
+          }
+        },
+        "flat-key-profile": {
+          "applicable": 1,
+          "valid": 1,
+          "key_vocabulary": 1,
+          "certified": 1,
+          "capped": 0,
+          "cause_proxy_measurable": 1,
+          "cause_proxy_preserved": 1,
+          "node_provenance": 0,
+          "key_value_binding": 0,
+          "original_parent": 0,
+          "cst_keys": 1,
+          "cst_error_results": 0,
+          "errors": {
+            "not render-stable under reference profile": 34
+          },
+          "chars": {
+            "n": 1,
+            "median": 46,
+            "p95": 46.0,
+            "mean": 46
+          },
+          "bytes": {
+            "n": 1,
+            "median": 46,
+            "p95": 46.0,
+            "mean": 46
+          },
+          "calls": {
+            "n": 1,
+            "median": 169,
+            "p95": 169.0,
+            "mean": 169
+          },
+          "wall_seconds": {
+            "n": 1,
+            "median": 0.03809250000631437,
+            "p95": 0.03809250000631437,
+            "mean": 0.03809250000631437
+          },
+          "peak_python_bytes": {
+            "n": 1,
+            "median": 133408,
+            "p95": 133408.0,
+            "mean": 133408
+          },
+          "peak_rss_bytes": {
+            "n": 1,
+            "median": 63881216,
+            "p95": 63881216.0,
+            "mean": 63881216
+          },
+          "renderer_seconds": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "mean": null
+          },
+          "parser_invocations": {
+            "n": 1,
+            "median": 372,
+            "p95": 372.0,
+            "mean": 372
+          },
+          "reduction_ratio_chars": {
+            "n": 1,
+            "median": 0.2929936305732484,
+            "p95": 0.2929936305732484,
+            "mean": 0.2929936305732484
+          },
+          "reduction_ratio_bytes": {
+            "n": 1,
+            "median": 0.2929936305732484,
+            "p95": 0.2929936305732484,
+            "mean": 0.2929936305732484
+          }
+        },
+        "token": {
+          "applicable": 35,
+          "valid": 35,
+          "key_vocabulary": 4,
+          "certified": 35,
+          "capped": 0,
+          "cause_proxy_measurable": 35,
+          "cause_proxy_preserved": 4,
+          "node_provenance": 0,
+          "key_value_binding": 0,
+          "original_parent": 0,
+          "cst_keys": 19,
+          "cst_error_results": 32,
+          "errors": {},
+          "chars": {
+            "n": 35,
+            "median": 12,
+            "p95": 22.799999999999983,
+            "mean": 12.942857142857143
+          },
+          "bytes": {
+            "n": 35,
+            "median": 12,
+            "p95": 22.799999999999983,
+            "mean": 12.942857142857143
+          },
+          "calls": {
+            "n": 35,
+            "median": 83,
+            "p95": 963.0999999999991,
+            "mean": 194.14285714285714
+          },
+          "wall_seconds": {
+            "n": 35,
+            "median": 0.009424916992429644,
+            "p95": 0.189776791812619,
+            "mean": 0.03130835600064269
+          },
+          "peak_python_bytes": {
+            "n": 35,
+            "median": 81260,
+            "p95": 294553.2,
+            "mean": 109589.2
+          },
+          "peak_rss_bytes": {
+            "n": 35,
+            "median": 63881216,
+            "p95": 63881216.0,
+            "mean": 63881216
+          },
+          "renderer_seconds": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "mean": null
+          },
+          "parser_invocations": {
+            "n": 35,
+            "median": 183,
+            "p95": 2768.0999999999976,
+            "mean": 496.37142857142857
+          },
+          "reduction_ratio_chars": {
+            "n": 35,
+            "median": 0.2,
+            "p95": 0.7649999999999999,
+            "mean": 0.27725112388488987
+          },
+          "reduction_ratio_bytes": {
+            "n": 35,
+            "median": 0.2,
+            "p95": 0.7649999999999999,
+            "mean": 0.27725112388488987
+          }
+        },
+        "cst-provenance": {
+          "applicable": 35,
+          "valid": 35,
+          "key_vocabulary": 35,
+          "certified": 35,
+          "capped": 0,
+          "cause_proxy_measurable": 35,
+          "cause_proxy_preserved": 27,
+          "node_provenance": 0,
+          "key_value_binding": 0,
+          "original_parent": 0,
+          "cst_keys": 35,
+          "cst_error_results": 32,
+          "errors": {},
+          "chars": {
+            "n": 35,
+            "median": 21,
+            "p95": 67.49999999999999,
+            "mean": 26.82857142857143
+          },
+          "bytes": {
+            "n": 35,
+            "median": 21,
+            "p95": 67.49999999999999,
+            "mean": 26.82857142857143
+          },
+          "calls": {
+            "n": 35,
+            "median": 87,
+            "p95": 971.1999999999991,
+            "mean": 209.45714285714286
+          },
+          "wall_seconds": {
+            "n": 35,
+            "median": 0.012592708982992917,
+            "p95": 0.4550508340005762,
+            "mean": 0.07077472383222942
+          },
+          "peak_python_bytes": {
+            "n": 35,
+            "median": 107513,
+            "p95": 398358.2999999999,
+            "mean": 147940.91428571427
+          },
+          "peak_rss_bytes": {
+            "n": 35,
+            "median": 63881216,
+            "p95": 63881216.0,
+            "mean": 63881216
+          },
+          "renderer_seconds": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "mean": null
+          },
+          "parser_invocations": {
+            "n": 35,
+            "median": 186,
+            "p95": 2690.6999999999985,
+            "mean": 523.1142857142858
+          },
+          "reduction_ratio_chars": {
+            "n": 35,
+            "median": 0.48,
+            "p95": 0.8834677419354838,
+            "mean": 0.4592066913874429
+          },
+          "reduction_ratio_bytes": {
+            "n": 35,
+            "median": 0.48,
+            "p95": 0.8834677419354838,
+            "mean": 0.4592066913874429
+          }
+        },
+        "tree-full": {
+          "applicable": 1,
+          "valid": 1,
+          "key_vocabulary": 1,
+          "certified": 1,
+          "capped": 0,
+          "cause_proxy_measurable": 1,
+          "cause_proxy_preserved": 0,
+          "node_provenance": 1,
+          "key_value_binding": 1,
+          "original_parent": 1,
+          "cst_keys": 0,
+          "cst_error_results": 0,
+          "errors": {
+            "not render-stable under reference profile": 34
+          },
+          "chars": {
+            "n": 1,
+            "median": 33,
+            "p95": 33.0,
+            "mean": 33
+          },
+          "bytes": {
+            "n": 1,
+            "median": 33,
+            "p95": 33.0,
+            "mean": 33
+          },
+          "calls": {
+            "n": 1,
+            "median": 207,
+            "p95": 207.0,
+            "mean": 207
+          },
+          "wall_seconds": {
+            "n": 1,
+            "median": 0.019535249972250313,
+            "p95": 0.019535249972250313,
+            "mean": 0.019535249972250313
+          },
+          "peak_python_bytes": {
+            "n": 1,
+            "median": 131029,
+            "p95": 131029.0,
+            "mean": 131029
+          },
+          "peak_rss_bytes": {
+            "n": 1,
+            "median": 63881216,
+            "p95": 63881216.0,
+            "mean": 63881216
+          },
+          "renderer_seconds": {
+            "n": 1,
+            "median": 0.001391925208736211,
+            "p95": 0.001391925208736211,
+            "mean": 0.001391925208736211
+          },
+          "parser_invocations": {
+            "n": 1,
+            "median": 210,
+            "p95": 210.0,
+            "mean": 210
+          },
+          "reduction_ratio_chars": {
+            "n": 1,
+            "median": 0.21019108280254778,
+            "p95": 0.21019108280254778,
+            "mean": 0.21019108280254778
+          },
+          "reduction_ratio_bytes": {
+            "n": 1,
+            "median": 0.21019108280254778,
+            "p95": 0.21019108280254778,
+            "mean": 0.21019108280254778
+          }
+        },
+        "hdd-render-scalar": {
+          "applicable": 1,
+          "valid": 1,
+          "key_vocabulary": 1,
+          "certified": 1,
+          "capped": 0,
+          "cause_proxy_measurable": 1,
+          "cause_proxy_preserved": 0,
+          "node_provenance": 1,
+          "key_value_binding": 1,
+          "original_parent": 1,
+          "cst_keys": 0,
+          "cst_error_results": 0,
+          "errors": {
+            "not render-stable under reference profile": 34
+          },
+          "chars": {
+            "n": 1,
+            "median": 33,
+            "p95": 33.0,
+            "mean": 33
+          },
+          "bytes": {
+            "n": 1,
+            "median": 33,
+            "p95": 33.0,
+            "mean": 33
+          },
+          "calls": {
+            "n": 1,
+            "median": 210,
+            "p95": 210.0,
+            "mean": 210
+          },
+          "wall_seconds": {
+            "n": 1,
+            "median": 0.023136667034123093,
+            "p95": 0.023136667034123093,
+            "mean": 0.023136667034123093
+          },
+          "peak_python_bytes": {
+            "n": 1,
+            "median": 126182,
+            "p95": 126182.0,
+            "mean": 126182
+          },
+          "peak_rss_bytes": {
+            "n": 1,
+            "median": 31506432,
+            "p95": 31506432.0,
+            "mean": 31506432
+          },
+          "renderer_seconds": {
+            "n": 1,
+            "median": 0.0013726631877943873,
+            "p95": 0.0013726631877943873,
+            "mean": 0.0013726631877943873
+          },
+          "parser_invocations": {
+            "n": 1,
+            "median": 210,
+            "p95": 210.0,
+            "mean": 210
+          },
+          "reduction_ratio_chars": {
+            "n": 1,
+            "median": 0.21019108280254778,
+            "p95": 0.21019108280254778,
+            "mean": 0.21019108280254778
+          },
+          "reduction_ratio_bytes": {
+            "n": 1,
+            "median": 0.21019108280254778,
+            "p95": 0.21019108280254778,
+            "mean": 0.21019108280254778
+          }
+        },
+        "hybrid": {
+          "applicable": 35,
+          "valid": 35,
+          "key_vocabulary": 35,
+          "certified": 35,
+          "capped": 0,
+          "cause_proxy_measurable": 35,
+          "cause_proxy_preserved": 26,
+          "node_provenance": 1,
+          "key_value_binding": 1,
+          "original_parent": 1,
+          "cst_keys": 34,
+          "cst_error_results": 32,
+          "errors": {},
+          "chars": {
+            "n": 35,
+            "median": 21,
+            "p95": 67.49999999999999,
+            "mean": 26.542857142857144
+          },
+          "bytes": {
+            "n": 35,
+            "median": 21,
+            "p95": 67.49999999999999,
+            "mean": 26.542857142857144
+          },
+          "calls": {
+            "n": 35,
+            "median": 87,
+            "p95": 971.1999999999991,
+            "mean": 211.4
+          },
+          "wall_seconds": {
+            "n": 35,
+            "median": 0.012632250029128045,
+            "p95": 0.4505339213064871,
+            "mean": 0.0696389464594956
+          },
+          "peak_python_bytes": {
+            "n": 35,
+            "median": 108332,
+            "p95": 394298.8999999999,
+            "mean": 146174.2
+          },
+          "peak_rss_bytes": {
+            "n": 35,
+            "median": 63881216,
+            "p95": 63881216.0,
+            "mean": 63881216
+          },
+          "renderer_seconds": {
+            "n": 1,
+            "median": 0.001400330860633403,
+            "p95": 0.001400330860633403,
+            "mean": 0.001400330860633403
+          },
+          "parser_invocations": {
+            "n": 35,
+            "median": 186,
+            "p95": 2690.6999999999985,
+            "mean": 519.7714285714286
+          },
+          "reduction_ratio_chars": {
+            "n": 35,
+            "median": 0.48,
+            "p95": 0.8834677419354838,
+            "mean": 0.4573868551727022
+          },
+          "reduction_ratio_bytes": {
+            "n": 35,
+            "median": 0.48,
+            "p95": 0.8834677419354838,
+            "mean": 0.4573868551727022
+          }
+        },
+        "cause-hybrid": {
+          "applicable": 35,
+          "valid": 35,
+          "key_vocabulary": 35,
+          "certified": 35,
+          "capped": 0,
+          "cause_proxy_measurable": 35,
+          "cause_proxy_preserved": 35,
+          "node_provenance": 1,
+          "key_value_binding": 1,
+          "original_parent": 1,
+          "cst_keys": 34,
+          "cst_error_results": 32,
+          "errors": {},
+          "chars": {
+            "n": 35,
+            "median": 21,
+            "p95": 128.3,
+            "mean": 38.371428571428574
+          },
+          "bytes": {
+            "n": 35,
+            "median": 21,
+            "p95": 128.3,
+            "mean": 38.371428571428574
+          },
+          "calls": {
+            "n": 35,
+            "median": 87,
+            "p95": 2129.2999999999993,
+            "mean": 383.2857142857143
+          },
+          "wall_seconds": {
+            "n": 35,
+            "median": 0.014495708979666233,
+            "p95": 1.4862078294041565,
+            "mean": 0.21101616070871906
+          },
+          "peak_python_bytes": {
+            "n": 35,
+            "median": 115078,
+            "p95": 1620035.599999997,
+            "mean": 345501.14285714284
+          },
+          "peak_rss_bytes": {
+            "n": 35,
+            "median": 63881216,
+            "p95": 63881216.0,
+            "mean": 63881216
+          },
+          "renderer_seconds": {
+            "n": 1,
+            "median": 0.002131258195731789,
+            "p95": 0.002131258195731789,
+            "mean": 0.002131258195731789
+          },
+          "parser_invocations": {
+            "n": 35,
+            "median": 195,
+            "p95": 6020.999999999999,
+            "mean": 996.7714285714286
+          },
+          "reduction_ratio_chars": {
+            "n": 35,
+            "median": 0.4897959183673469,
+            "p95": 0.8834677419354838,
+            "mean": 0.5045541818168963
+          },
+          "reduction_ratio_bytes": {
+            "n": 35,
+            "median": 0.4897959183673469,
+            "p95": 0.8834677419354838,
+            "mean": 0.5045541818168963
+          }
+        }
+      },
+      "families": {
+        "escaping": {
+          "inputs": 3,
+          "key_preserving": {
+            "flat-key": 3,
+            "flat-key-profile": 0,
+            "token": 0,
+            "cst-provenance": 3,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 3,
+            "cause-hybrid": 3
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 2,
+            "flat-key-profile": 0,
+            "token": 0,
+            "cst-provenance": 2,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 2,
+            "cause-hybrid": 3
+          }
+        },
+        "numeric-range-precision": {
+          "inputs": 1,
+          "key_preserving": {
+            "flat-key": 1,
+            "flat-key-profile": 1,
+            "token": 0,
+            "cst-provenance": 1,
+            "tree-full": 1,
+            "hdd-render-scalar": 1,
+            "hybrid": 1,
+            "cause-hybrid": 1
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 0,
+            "flat-key-profile": 1,
+            "token": 0,
+            "cst-provenance": 1,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 0,
+            "cause-hybrid": 1
+          }
+        },
+        "other-syntax": {
+          "inputs": 19,
+          "key_preserving": {
+            "flat-key": 19,
+            "flat-key-profile": 0,
+            "token": 1,
+            "cst-provenance": 19,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 19,
+            "cause-hybrid": 19
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 13,
+            "flat-key-profile": 0,
+            "token": 1,
+            "cst-provenance": 16,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 16,
+            "cause-hybrid": 19
+          }
+        },
+        "unicode-encoding": {
+          "inputs": 5,
+          "key_preserving": {
+            "flat-key": 5,
+            "flat-key-profile": 0,
+            "token": 1,
+            "cst-provenance": 5,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 5,
+            "cause-hybrid": 5
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 1,
+            "flat-key-profile": 0,
+            "token": 1,
+            "cst-provenance": 5,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 5,
+            "cause-hybrid": 5
+          }
+        },
+        "whitespace-comments": {
+          "inputs": 7,
+          "key_preserving": {
+            "flat-key": 7,
+            "flat-key-profile": 0,
+            "token": 2,
+            "cst-provenance": 7,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 7,
+            "cause-hybrid": 7
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 4,
+            "flat-key-profile": 0,
+            "token": 2,
+            "cst-provenance": 3,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 3,
+            "cause-hybrid": 7
+          }
+        }
+      },
+      "paired": {
+        "tree-full/flat-key-profile/chars": {
+          "n": 1,
+          "a_smaller": 1,
+          "equal": 0,
+          "b_smaller": 0,
+          "median_ratio_a_over_b": 0.717391304347826,
+          "rank_biserial_a_minus_b": -1.0
+        },
+        "tree-full/flat-key-profile/calls": {
+          "n": 1,
+          "a_smaller": 0,
+          "equal": 0,
+          "b_smaller": 1,
+          "median_ratio_a_over_b": 1.2248520710059172,
+          "rank_biserial_a_minus_b": 1.0
+        },
+        "tree-full/flat-key-profile/wall_seconds": {
+          "n": 1,
+          "a_smaller": 1,
+          "equal": 0,
+          "b_smaller": 0,
+          "median_ratio_a_over_b": 0.5128371718582941,
+          "rank_biserial_a_minus_b": -1.0
+        },
+        "tree-full/hdd-render-scalar/chars": {
+          "n": 1,
+          "a_smaller": 0,
+          "equal": 1,
+          "b_smaller": 0,
+          "median_ratio_a_over_b": 1.0,
+          "rank_biserial_a_minus_b": 0.0
+        },
+        "tree-full/hdd-render-scalar/calls": {
+          "n": 1,
+          "a_smaller": 1,
+          "equal": 0,
+          "b_smaller": 0,
+          "median_ratio_a_over_b": 0.9857142857142858,
+          "rank_biserial_a_minus_b": -1.0
+        },
+        "tree-full/hdd-render-scalar/wall_seconds": {
+          "n": 1,
+          "a_smaller": 1,
+          "equal": 0,
+          "b_smaller": 0,
+          "median_ratio_a_over_b": 0.8443415788211313,
+          "rank_biserial_a_minus_b": -1.0
+        },
+        "hybrid/flat-key/chars": {
+          "n": 35,
+          "a_smaller": 6,
+          "equal": 17,
+          "b_smaller": 12,
+          "median_ratio_a_over_b": 1.0,
+          "rank_biserial_a_minus_b": 0.42105263157894735
+        },
+        "hybrid/flat-key/calls": {
+          "n": 35,
+          "a_smaller": 22,
+          "equal": 0,
+          "b_smaller": 13,
+          "median_ratio_a_over_b": 0.8767123287671232,
+          "rank_biserial_a_minus_b": -0.5158730158730159
+        },
+        "hybrid/flat-key/wall_seconds": {
+          "n": 35,
+          "a_smaller": 24,
+          "equal": 0,
+          "b_smaller": 11,
+          "median_ratio_a_over_b": 0.8523622058390042,
+          "rank_biserial_a_minus_b": -0.3619047619047619
+        },
+        "cause-hybrid/hybrid/chars": {
+          "n": 35,
+          "a_smaller": 0,
+          "equal": 26,
+          "b_smaller": 9,
+          "median_ratio_a_over_b": 1.0,
+          "rank_biserial_a_minus_b": 1.0
+        },
+        "cause-hybrid/hybrid/calls": {
+          "n": 35,
+          "a_smaller": 0,
+          "equal": 26,
+          "b_smaller": 9,
+          "median_ratio_a_over_b": 1.0,
+          "rank_biserial_a_minus_b": 1.0
+        },
+        "cause-hybrid/hybrid/wall_seconds": {
+          "n": 35,
+          "a_smaller": 0,
+          "equal": 0,
+          "b_smaller": 35,
+          "median_ratio_a_over_b": 1.143440030209258,
+          "rank_biserial_a_minus_b": 1.0
+        }
+      }
+    },
+    "json": {
+      "n": 38,
+      "single_stable": 16,
+      "multi_stable": 16,
+      "reducers": {
+        "flat-key": {
+          "applicable": 38,
+          "valid": 38,
+          "key_vocabulary": 38,
+          "certified": 38,
+          "capped": 0,
+          "cause_proxy_measurable": 38,
+          "cause_proxy_preserved": 36,
+          "node_provenance": 0,
+          "key_value_binding": 0,
+          "original_parent": 0,
+          "cst_keys": 38,
+          "cst_error_results": 12,
+          "errors": {},
+          "chars": {
+            "n": 38,
+            "median": 8.0,
+            "p95": 19.0,
+            "mean": 34.21052631578947
+          },
+          "bytes": {
+            "n": 38,
+            "median": 8.0,
+            "p95": 19.0,
+            "mean": 34.26315789473684
+          },
+          "calls": {
+            "n": 38,
+            "median": 31.0,
+            "p95": 76.89999999999999,
+            "mean": 111.34210526315789
+          },
+          "wall_seconds": {
+            "n": 38,
+            "median": 0.0038013750163372606,
+            "p95": 0.008892079518409444,
+            "mean": 0.008568991240616398
+          },
+          "peak_python_bytes": {
+            "n": 38,
+            "median": 75627.5,
+            "p95": 91265.95,
+            "mean": 114296.34210526316
+          },
+          "peak_rss_bytes": {
+            "n": 38,
+            "median": 63881216.0,
+            "p95": 99631104.0,
+            "mean": 75170654.31578948
+          },
+          "renderer_seconds": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "mean": null
+          },
+          "parser_invocations": {
+            "n": 38,
+            "median": 60.0,
+            "p95": 130.49999999999994,
+            "mean": 64.5
+          },
+          "reduction_ratio_chars": {
+            "n": 38,
+            "median": 0.8712121212121212,
+            "p95": 1.0,
+            "mean": 0.8137009835709527
+          },
+          "reduction_ratio_bytes": {
+            "n": 38,
+            "median": 0.8333333333333334,
+            "p95": 1.0,
+            "mean": 0.7992899560020303
+          }
+        },
+        "flat-key-profile": {
+          "applicable": 16,
+          "valid": 16,
+          "key_vocabulary": 16,
+          "certified": 16,
+          "capped": 0,
+          "cause_proxy_measurable": 16,
+          "cause_proxy_preserved": 15,
+          "node_provenance": 0,
+          "key_value_binding": 0,
+          "original_parent": 0,
+          "cst_keys": 16,
+          "cst_error_results": 3,
+          "errors": {
+            "not render-stable under reference profile": 22
+          },
+          "chars": {
+            "n": 16,
+            "median": 10.0,
+            "p95": 262.25,
+            "mean": 72.6875
+          },
+          "bytes": {
+            "n": 16,
+            "median": 10.0,
+            "p95": 262.25,
+            "mean": 72.6875
+          },
+          "calls": {
+            "n": 16,
+            "median": 5.5,
+            "p95": 52.5,
+            "mean": 11.5625
+          },
+          "wall_seconds": {
+            "n": 16,
+            "median": 0.0018583124910946935,
+            "p95": 0.2099415724951541,
+            "mean": 0.05327491406205809
+          },
+          "peak_python_bytes": {
+            "n": 16,
+            "median": 74152.5,
+            "p95": 384782.5,
+            "mean": 150791.125
+          },
+          "peak_rss_bytes": {
+            "n": 16,
+            "median": 63881216.0,
+            "p95": 99631104.0,
+            "mean": 70584320
+          },
+          "renderer_seconds": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "mean": null
+          },
+          "parser_invocations": {
+            "n": 16,
+            "median": 10.5,
+            "p95": 100.5,
+            "mean": 23.0625
+          },
+          "reduction_ratio_chars": {
+            "n": 16,
+            "median": 0.9505454545454546,
+            "p95": 1.0,
+            "mean": 0.8463505044791809
+          },
+          "reduction_ratio_bytes": {
+            "n": 16,
+            "median": 0.9505454545454546,
+            "p95": 1.0,
+            "mean": 0.8463505044791809
+          }
+        },
+        "token": {
+          "applicable": 38,
+          "valid": 38,
+          "key_vocabulary": 36,
+          "certified": 38,
+          "capped": 0,
+          "cause_proxy_measurable": 38,
+          "cause_proxy_preserved": 35,
+          "node_provenance": 0,
+          "key_value_binding": 0,
+          "original_parent": 0,
+          "cst_keys": 36,
+          "cst_error_results": 12,
+          "errors": {},
+          "chars": {
+            "n": 38,
+            "median": 8.0,
+            "p95": 19.0,
+            "mean": 34.31578947368421
+          },
+          "bytes": {
+            "n": 38,
+            "median": 8.0,
+            "p95": 19.0,
+            "mean": 34.36842105263158
+          },
+          "calls": {
+            "n": 38,
+            "median": 43.5,
+            "p95": 79.44999999999999,
+            "mean": 174.71052631578948
+          },
+          "wall_seconds": {
+            "n": 38,
+            "median": 0.0035412085126154125,
+            "p95": 0.007503885612823068,
+            "mean": 0.02012401310065271
+          },
+          "peak_python_bytes": {
+            "n": 38,
+            "median": 76774.0,
+            "p95": 83613.7,
+            "mean": 112511
+          },
+          "peak_rss_bytes": {
+            "n": 38,
+            "median": 63881216.0,
+            "p95": 99631104.0,
+            "mean": 75170654.31578948
+          },
+          "renderer_seconds": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "mean": null
+          },
+          "parser_invocations": {
+            "n": 38,
+            "median": 72.0,
+            "p95": 142.49999999999994,
+            "mean": 79.02631578947368
+          },
+          "reduction_ratio_chars": {
+            "n": 38,
+            "median": 0.8675213675213675,
+            "p95": 1.0,
+            "mean": 0.8191328324238542
+          },
+          "reduction_ratio_bytes": {
+            "n": 38,
+            "median": 0.8397435897435898,
+            "p95": 1.0,
+            "mean": 0.8047218048549318
+          }
+        },
+        "cst-provenance": {
+          "applicable": 38,
+          "valid": 38,
+          "key_vocabulary": 38,
+          "certified": 38,
+          "capped": 0,
+          "cause_proxy_measurable": 38,
+          "cause_proxy_preserved": 37,
+          "node_provenance": 0,
+          "key_value_binding": 0,
+          "original_parent": 0,
+          "cst_keys": 38,
+          "cst_error_results": 12,
+          "errors": {},
+          "chars": {
+            "n": 38,
+            "median": 8.0,
+            "p95": 19.0,
+            "mean": 34.36842105263158
+          },
+          "bytes": {
+            "n": 38,
+            "median": 8.0,
+            "p95": 19.0,
+            "mean": 34.421052631578945
+          },
+          "calls": {
+            "n": 38,
+            "median": 40.5,
+            "p95": 83.64999999999998,
+            "mean": 174.5
+          },
+          "wall_seconds": {
+            "n": 38,
+            "median": 0.004640291503164917,
+            "p95": 0.010411095572635526,
+            "mean": 0.9094340712778687
+          },
+          "peak_python_bytes": {
+            "n": 38,
+            "median": 87545.0,
+            "p95": 112504.34999999999,
+            "mean": 123792
+          },
+          "peak_rss_bytes": {
+            "n": 38,
+            "median": 63881216.0,
+            "p95": 99631104.0,
+            "mean": 75170654.31578948
+          },
+          "renderer_seconds": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "mean": null
+          },
+          "parser_invocations": {
+            "n": 38,
+            "median": 72.0,
+            "p95": 142.49999999999994,
+            "mean": 79.5
+          },
+          "reduction_ratio_chars": {
+            "n": 38,
+            "median": 0.898989898989899,
+            "p95": 1.0,
+            "mean": 0.822472913395514
+          },
+          "reduction_ratio_bytes": {
+            "n": 38,
+            "median": 0.8611111111111112,
+            "p95": 1.0,
+            "mean": 0.8080618858265917
+          }
+        },
+        "tree-full": {
+          "applicable": 16,
+          "valid": 16,
+          "key_vocabulary": 16,
+          "certified": 16,
+          "capped": 0,
+          "cause_proxy_measurable": 16,
+          "cause_proxy_preserved": 15,
+          "node_provenance": 16,
+          "key_value_binding": 16,
+          "original_parent": 16,
+          "cst_keys": 0,
+          "cst_error_results": 0,
+          "errors": {
+            "not render-stable under reference profile": 22
+          },
+          "chars": {
+            "n": 16,
+            "median": 10.0,
+            "p95": 39.25,
+            "mean": 17.3125
+          },
+          "bytes": {
+            "n": 16,
+            "median": 10.0,
+            "p95": 39.25,
+            "mean": 17.3125
+          },
+          "calls": {
+            "n": 16,
+            "median": 10.5,
+            "p95": 206.25,
+            "mean": 45.4375
+          },
+          "wall_seconds": {
+            "n": 16,
+            "median": 0.0014734999858774245,
+            "p95": 1.4556211562594399,
+            "mean": 0.36372783593833447
+          },
+          "peak_python_bytes": {
+            "n": 16,
+            "median": 71962.0,
+            "p95": 5482661.5,
+            "mean": 1421828.4375
+          },
+          "peak_rss_bytes": {
+            "n": 16,
+            "median": 63881216.0,
+            "p95": 99631104.0,
+            "mean": 72239104
+          },
+          "renderer_seconds": {
+            "n": 16,
+            "median": 0.0001759990118443966,
+            "p95": 0.004903548528091051,
+            "mean": 0.001228582903422648
+          },
+          "parser_invocations": {
+            "n": 16,
+            "median": 13.5,
+            "p95": 203.25,
+            "mean": 46.5
+          },
+          "reduction_ratio_chars": {
+            "n": 16,
+            "median": 0.9090909090909091,
+            "p95": 1.0,
+            "mean": 0.8114338378125143
+          },
+          "reduction_ratio_bytes": {
+            "n": 16,
+            "median": 0.9090909090909091,
+            "p95": 1.0,
+            "mean": 0.8114338378125143
+          }
+        },
+        "hdd-render-scalar": {
+          "applicable": 16,
+          "valid": 16,
+          "key_vocabulary": 16,
+          "certified": 16,
+          "capped": 0,
+          "cause_proxy_measurable": 16,
+          "cause_proxy_preserved": 15,
+          "node_provenance": 16,
+          "key_value_binding": 16,
+          "original_parent": 16,
+          "cst_keys": 0,
+          "cst_error_results": 0,
+          "errors": {
+            "not render-stable under reference profile": 22
+          },
+          "chars": {
+            "n": 16,
+            "median": 10.0,
+            "p95": 39.25,
+            "mean": 17.3125
+          },
+          "bytes": {
+            "n": 16,
+            "median": 10.0,
+            "p95": 39.25,
+            "mean": 17.3125
+          },
+          "calls": {
+            "n": 16,
+            "median": 12.5,
+            "p95": 343.25,
+            "mean": 81.125
+          },
+          "wall_seconds": {
+            "n": 16,
+            "median": 0.0030620209872722626,
+            "p95": 6.68666958322865,
+            "mean": 1.6726561691866664
+          },
+          "peak_python_bytes": {
+            "n": 16,
+            "median": 71754.0,
+            "p95": 5489347.5,
+            "mean": 1423431.5625
+          },
+          "peak_rss_bytes": {
+            "n": 16,
+            "median": 31703040.0,
+            "p95": 91324416.0,
+            "mean": 46558208
+          },
+          "renderer_seconds": {
+            "n": 16,
+            "median": 0.0002158331626560539,
+            "p95": 0.2410061332193436,
+            "mean": 0.06028791087010177
+          },
+          "parser_invocations": {
+            "n": 16,
+            "median": 13.5,
+            "p95": 203.25,
+            "mean": 46.5
+          },
+          "reduction_ratio_chars": {
+            "n": 16,
+            "median": 0.9090909090909091,
+            "p95": 1.0,
+            "mean": 0.8114338378125143
+          },
+          "reduction_ratio_bytes": {
+            "n": 16,
+            "median": 0.9090909090909091,
+            "p95": 1.0,
+            "mean": 0.8114338378125143
+          }
+        },
+        "hybrid": {
+          "applicable": 38,
+          "valid": 38,
+          "key_vocabulary": 38,
+          "certified": 38,
+          "capped": 0,
+          "cause_proxy_measurable": 38,
+          "cause_proxy_preserved": 36,
+          "node_provenance": 16,
+          "key_value_binding": 16,
+          "original_parent": 16,
+          "cst_keys": 22,
+          "cst_error_results": 9,
+          "errors": {},
+          "chars": {
+            "n": 38,
+            "median": 8.0,
+            "p95": 19.0,
+            "mean": 10.894736842105264
+          },
+          "bytes": {
+            "n": 38,
+            "median": 8.0,
+            "p95": 19.0,
+            "mean": 10.947368421052632
+          },
+          "calls": {
+            "n": 38,
+            "median": 30.0,
+            "p95": 199.2,
+            "mean": 41.10526315789474
+          },
+          "wall_seconds": {
+            "n": 38,
+            "median": 0.0032472084858454764,
+            "p95": 0.01389071613666601,
+            "mean": 0.15928261281806044
+          },
+          "peak_python_bytes": {
+            "n": 38,
+            "median": 82929.0,
+            "p95": 102124.84999999998,
+            "mean": 648436.8684210526
+          },
+          "peak_rss_bytes": {
+            "n": 38,
+            "median": 63881216.0,
+            "p95": 99631104.0,
+            "mean": 75971745.68421052
+          },
+          "renderer_seconds": {
+            "n": 16,
+            "median": 0.00016376996063627303,
+            "p95": 0.004845095143537037,
+            "mean": 0.001202358656883007
+          },
+          "parser_invocations": {
+            "n": 38,
+            "median": 46.5,
+            "p95": 191.84999999999994,
+            "mean": 60.31578947368421
+          },
+          "reduction_ratio_chars": {
+            "n": 38,
+            "median": 0.8611111111111112,
+            "p95": 1.0,
+            "mean": 0.7989992291849877
+          },
+          "reduction_ratio_bytes": {
+            "n": 38,
+            "median": 0.8333333333333334,
+            "p95": 1.0,
+            "mean": 0.7845882016160654
+          }
+        },
+        "cause-hybrid": {
+          "applicable": 38,
+          "valid": 38,
+          "key_vocabulary": 38,
+          "certified": 38,
+          "capped": 0,
+          "cause_proxy_measurable": 38,
+          "cause_proxy_preserved": 38,
+          "node_provenance": 16,
+          "key_value_binding": 16,
+          "original_parent": 16,
+          "cst_keys": 22,
+          "cst_error_results": 9,
+          "errors": {},
+          "chars": {
+            "n": 38,
+            "median": 8.0,
+            "p95": 19.0,
+            "mean": 13.578947368421053
+          },
+          "bytes": {
+            "n": 38,
+            "median": 8.0,
+            "p95": 19.0,
+            "mean": 13.710526315789474
+          },
+          "calls": {
+            "n": 38,
+            "median": 30.0,
+            "p95": 206.15,
+            "mean": 46.71052631578947
+          },
+          "wall_seconds": {
+            "n": 38,
+            "median": 0.0032119795214384794,
+            "p95": 0.014643241013982329,
+            "mean": 0.24175159434181345
+          },
+          "peak_python_bytes": {
+            "n": 38,
+            "median": 85016.5,
+            "p95": 102193.34999999999,
+            "mean": 688186.6315789474
+          },
+          "peak_rss_bytes": {
+            "n": 38,
+            "median": 63881216.0,
+            "p95": 99631104.0,
+            "mean": 76111440.84210527
+          },
+          "renderer_seconds": {
+            "n": 16,
+            "median": 0.00016589599545113742,
+            "p95": 0.012884603391285054,
+            "mean": 0.0032038040590123273
+          },
+          "parser_invocations": {
+            "n": 38,
+            "median": 46.5,
+            "p95": 229.49999999999994,
+            "mean": 64.42105263157895
+          },
+          "reduction_ratio_chars": {
+            "n": 38,
+            "median": 0.8611111111111112,
+            "p95": 1.0,
+            "mean": 0.8016834397113035
+          },
+          "reduction_ratio_bytes": {
+            "n": 38,
+            "median": 0.8611111111111112,
+            "p95": 1.0,
+            "mean": 0.7960443419669426
+          }
+        }
+      },
+      "families": {
+        "collection-syntax": {
+          "inputs": 3,
+          "key_preserving": {
+            "flat-key": 3,
+            "flat-key-profile": 0,
+            "token": 3,
+            "cst-provenance": 3,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 3,
+            "cause-hybrid": 3
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 3,
+            "flat-key-profile": 0,
+            "token": 3,
+            "cst-provenance": 3,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 3,
+            "cause-hybrid": 3
+          }
+        },
+        "escaping": {
+          "inputs": 3,
+          "key_preserving": {
+            "flat-key": 3,
+            "flat-key-profile": 0,
+            "token": 3,
+            "cst-provenance": 3,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 3,
+            "cause-hybrid": 3
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 2,
+            "flat-key-profile": 0,
+            "token": 2,
+            "cst-provenance": 2,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 2,
+            "cause-hybrid": 3
+          }
+        },
+        "nesting-resources": {
+          "inputs": 1,
+          "key_preserving": {
+            "flat-key": 1,
+            "flat-key-profile": 1,
+            "token": 1,
+            "cst-provenance": 1,
+            "tree-full": 1,
+            "hdd-render-scalar": 1,
+            "hybrid": 1,
+            "cause-hybrid": 1
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 1,
+            "flat-key-profile": 1,
+            "token": 1,
+            "cst-provenance": 1,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 0,
+            "cause-hybrid": 1
+          }
+        },
+        "numeric-range-precision": {
+          "inputs": 5,
+          "key_preserving": {
+            "flat-key": 5,
+            "flat-key-profile": 5,
+            "token": 5,
+            "cst-provenance": 5,
+            "tree-full": 5,
+            "hdd-render-scalar": 5,
+            "hybrid": 5,
+            "cause-hybrid": 5
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 5,
+            "flat-key-profile": 5,
+            "token": 5,
+            "cst-provenance": 5,
+            "tree-full": 5,
+            "hdd-render-scalar": 5,
+            "hybrid": 5,
+            "cause-hybrid": 5
+          }
+        },
+        "other-syntax": {
+          "inputs": 1,
+          "key_preserving": {
+            "flat-key": 1,
+            "flat-key-profile": 0,
+            "token": 1,
+            "cst-provenance": 1,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 1,
+            "cause-hybrid": 1
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 1,
+            "flat-key-profile": 0,
+            "token": 1,
+            "cst-provenance": 1,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 1,
+            "cause-hybrid": 1
+          }
+        },
+        "unicode-encoding": {
+          "inputs": 23,
+          "key_preserving": {
+            "flat-key": 23,
+            "flat-key-profile": 10,
+            "token": 23,
+            "cst-provenance": 23,
+            "tree-full": 10,
+            "hdd-render-scalar": 10,
+            "hybrid": 23,
+            "cause-hybrid": 23
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 22,
+            "flat-key-profile": 9,
+            "token": 23,
+            "cst-provenance": 23,
+            "tree-full": 10,
+            "hdd-render-scalar": 10,
+            "hybrid": 23,
+            "cause-hybrid": 23
+          }
+        },
+        "whitespace-comments": {
+          "inputs": 2,
+          "key_preserving": {
+            "flat-key": 2,
+            "flat-key-profile": 0,
+            "token": 0,
+            "cst-provenance": 2,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 2,
+            "cause-hybrid": 2
+          },
+          "cause_proxy_preserved": {
+            "flat-key": 2,
+            "flat-key-profile": 0,
+            "token": 0,
+            "cst-provenance": 2,
+            "tree-full": 0,
+            "hdd-render-scalar": 0,
+            "hybrid": 2,
+            "cause-hybrid": 2
+          }
+        }
+      },
+      "paired": {
+        "tree-full/flat-key-profile/chars": {
+          "n": 16,
+          "a_smaller": 1,
+          "equal": 14,
+          "b_smaller": 1,
+          "median_ratio_a_over_b": 1.0,
+          "rank_biserial_a_minus_b": -0.3333333333333333
+        },
+        "tree-full/flat-key-profile/calls": {
+          "n": 16,
+          "a_smaller": 1,
+          "equal": 0,
+          "b_smaller": 15,
+          "median_ratio_a_over_b": 1.7857142857142856,
+          "rank_biserial_a_minus_b": 0.9779411764705882
+        },
+        "tree-full/flat-key-profile/wall_seconds": {
+          "n": 16,
+          "a_smaller": 10,
+          "equal": 0,
+          "b_smaller": 6,
+          "median_ratio_a_over_b": 0.9095614856453098,
+          "rank_biserial_a_minus_b": -0.14705882352941177
+        },
+        "tree-full/hdd-render-scalar/chars": {
+          "n": 16,
+          "a_smaller": 0,
+          "equal": 16,
+          "b_smaller": 0,
+          "median_ratio_a_over_b": 1.0,
+          "rank_biserial_a_minus_b": 0.0
+        },
+        "tree-full/hdd-render-scalar/calls": {
+          "n": 16,
+          "a_smaller": 16,
+          "equal": 0,
+          "b_smaller": 0,
+          "median_ratio_a_over_b": 0.8564102564102565,
+          "rank_biserial_a_minus_b": -1.0
+        },
+        "tree-full/hdd-render-scalar/wall_seconds": {
+          "n": 16,
+          "a_smaller": 16,
+          "equal": 0,
+          "b_smaller": 0,
+          "median_ratio_a_over_b": 0.4840954124206479,
+          "rank_biserial_a_minus_b": -1.0
+        },
+        "hybrid/flat-key/chars": {
+          "n": 38,
+          "a_smaller": 1,
+          "equal": 36,
+          "b_smaller": 1,
+          "median_ratio_a_over_b": 1.0,
+          "rank_biserial_a_minus_b": -0.3333333333333333
+        },
+        "hybrid/flat-key/calls": {
+          "n": 38,
+          "a_smaller": 14,
+          "equal": 0,
+          "b_smaller": 24,
+          "median_ratio_a_over_b": 1.4838709677419355,
+          "rank_biserial_a_minus_b": -0.1039136302294197
+        },
+        "hybrid/flat-key/wall_seconds": {
+          "n": 38,
+          "a_smaller": 16,
+          "equal": 0,
+          "b_smaller": 22,
+          "median_ratio_a_over_b": 1.079477697562841,
+          "rank_biserial_a_minus_b": -0.06612685560053981
+        },
+        "cause-hybrid/hybrid/chars": {
+          "n": 38,
+          "a_smaller": 0,
+          "equal": 37,
+          "b_smaller": 1,
+          "median_ratio_a_over_b": 1.0,
+          "rank_biserial_a_minus_b": 1.0
+        },
+        "cause-hybrid/hybrid/calls": {
+          "n": 38,
+          "a_smaller": 0,
+          "equal": 36,
+          "b_smaller": 2,
+          "median_ratio_a_over_b": 1.0,
+          "rank_biserial_a_minus_b": 1.0
+        },
+        "cause-hybrid/hybrid/wall_seconds": {
+          "n": 38,
+          "a_smaller": 5,
+          "equal": 0,
+          "b_smaller": 33,
+          "median_ratio_a_over_b": 1.102846486354614,
+          "rank_biserial_a_minus_b": 0.7678812415654521
+        }
+      }
+    }
+  },
+  "canonicalization": {
+    "yaml": {
+      "inputs": 402,
+      "statuses": {
+        "accept": 785,
+        "reject": 421
+      },
+      "policies": {
+        "strict": {
+          "disagreements": 133,
+          "render_stable": 32,
+          "unmeasurable": 0
+        },
+        "semantic": {
+          "disagreements": 109,
+          "render_stable": 5,
+          "unmeasurable": 0
+        },
+        "relaxed": {
+          "disagreements": 107,
+          "render_stable": 3,
+          "unmeasurable": 0
+        }
+      }
+    },
+    "toml": {
+      "inputs": 777,
+      "statuses": {
+        "reject": 1490,
+        "accept": 798,
+        "crash": 43
+      },
+      "policies": {
+        "strict": {
+          "disagreements": 181,
+          "render_stable": 114,
+          "unmeasurable": 0
+        },
+        "semantic": {
+          "disagreements": 69,
+          "render_stable": 4,
+          "unmeasurable": 0
+        },
+        "relaxed": {
+          "disagreements": 66,
+          "render_stable": 1,
+          "unmeasurable": 0
+        }
+      }
+    },
+    "json": {
+      "inputs": 318,
+      "statuses": {
+        "accept": 378,
+        "reject": 574,
+        "resource-exhaustion": 2
+      },
+      "policies": {
+        "strict": {
+          "disagreements": 77,
+          "render_stable": 48,
+          "unmeasurable": 0
+        },
+        "semantic": {
+          "disagreements": 40,
+          "render_stable": 16,
+          "unmeasurable": 0
+        },
+        "relaxed": {
+          "disagreements": 40,
+          "render_stable": 16,
+          "unmeasurable": 0
+        }
+      }
+    }
+  },
+  "external": {
+    "production": {
+      "inputs": 16,
+      "fetch_failures": [
+        {
+          "repository": "microsoft/vscode",
+          "fetch_error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "disagreements": 9,
+      "single_stable": 0,
+      "multi_stable": 1,
+      "reducers": {
+        "n": 9,
+        "single_stable": 0,
+        "multi_stable": 1,
+        "reducers": {
+          "flat-key": {
+            "applicable": 9,
+            "valid": 9,
+            "key_vocabulary": 9,
+            "certified": 8,
+            "capped": 1,
+            "cause_proxy_measurable": 9,
+            "cause_proxy_preserved": 1,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 9,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 9,
+              "median": 9,
+              "p95": 1107.5999999999995,
+              "mean": 218.77777777777777
+            },
+            "bytes": {
+              "n": 9,
+              "median": 9,
+              "p95": 1107.5999999999995,
+              "mean": 218.77777777777777
+            },
+            "calls": {
+              "n": 9,
+              "median": 80,
+              "p95": 4342.399999999999,
+              "mean": 1021.3333333333334
+            },
+            "wall_seconds": {
+              "n": 9,
+              "median": 0.1860851250239648,
+              "p95": 5.853732225194105,
+              "mean": 1.3287516528895746
+            },
+            "peak_python_bytes": {
+              "n": 9,
+              "median": 727024,
+              "p95": 2607058.9999999995,
+              "mean": 1066732.111111111
+            },
+            "peak_rss_bytes": {
+              "n": 9,
+              "median": 218988544,
+              "p95": 262360268.79999998,
+              "mean": 198803456
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 9,
+              "median": 204,
+              "p95": 12485.399999999996,
+              "mean": 2897.6666666666665
+            },
+            "reduction_ratio_chars": {
+              "n": 9,
+              "median": 0.004405286343612335,
+              "p95": 0.6230912476722529,
+              "mean": 0.1257120098120387
+            },
+            "reduction_ratio_bytes": {
+              "n": 9,
+              "median": 0.004405286343612335,
+              "p95": 0.6230912476722529,
+              "mean": 0.1257120098120387
+            }
+          },
+          "flat-key-profile": {
+            "applicable": 0,
+            "valid": 0,
+            "key_vocabulary": 0,
+            "certified": 0,
+            "capped": 0,
+            "cause_proxy_measurable": 0,
+            "cause_proxy_preserved": 0,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 0,
+            "cst_error_results": 0,
+            "errors": {
+              "not render-stable under reference profile": 9
+            },
+            "chars": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "calls": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "wall_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "peak_python_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "peak_rss_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "reduction_ratio_chars": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "reduction_ratio_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            }
+          },
+          "token": {
+            "applicable": 9,
+            "valid": 9,
+            "key_vocabulary": 8,
+            "certified": 9,
+            "capped": 0,
+            "cause_proxy_measurable": 9,
+            "cause_proxy_preserved": 0,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 8,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 9,
+              "median": 2,
+              "p95": 4.399999999999999,
+              "mean": 2.4444444444444446
+            },
+            "bytes": {
+              "n": 9,
+              "median": 2,
+              "p95": 4.399999999999999,
+              "mean": 2.4444444444444446
+            },
+            "calls": {
+              "n": 9,
+              "median": 92,
+              "p95": 792.4,
+              "mean": 257.8888888888889
+            },
+            "wall_seconds": {
+              "n": 9,
+              "median": 0.05311341700144112,
+              "p95": 1.7895933503983539,
+              "mean": 0.4711969538928113
+            },
+            "peak_python_bytes": {
+              "n": 9,
+              "median": 418681,
+              "p95": 3646121.5999999996,
+              "mean": 1198017
+            },
+            "peak_rss_bytes": {
+              "n": 9,
+              "median": 218988544,
+              "p95": 262360268.79999998,
+              "mean": 198803456
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 9,
+              "median": 228,
+              "p95": 2306.3999999999996,
+              "mean": 737.6666666666666
+            },
+            "reduction_ratio_chars": {
+              "n": 9,
+              "median": 0.0011198208286674132,
+              "p95": 0.003722793938421112,
+              "mean": 0.0015959984521285804
+            },
+            "reduction_ratio_bytes": {
+              "n": 9,
+              "median": 0.0011198208286674132,
+              "p95": 0.003722793938421112,
+              "mean": 0.0015959984521285804
+            }
+          },
+          "cst-provenance": {
+            "applicable": 9,
+            "valid": 9,
+            "key_vocabulary": 9,
+            "certified": 9,
+            "capped": 0,
+            "cause_proxy_measurable": 9,
+            "cause_proxy_preserved": 0,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 9,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 9,
+              "median": 2,
+              "p95": 6.1999999999999975,
+              "mean": 2.7777777777777777
+            },
+            "bytes": {
+              "n": 9,
+              "median": 2,
+              "p95": 6.1999999999999975,
+              "mean": 2.7777777777777777
+            },
+            "calls": {
+              "n": 9,
+              "median": 66,
+              "p95": 783.9999999999999,
+              "mean": 203.11111111111111
+            },
+            "wall_seconds": {
+              "n": 9,
+              "median": 0.054262250021565706,
+              "p95": 2.3308522835839534,
+              "mean": 0.5964035046700802
+            },
+            "peak_python_bytes": {
+              "n": 9,
+              "median": 469420,
+              "p95": 4151246.399999999,
+              "mean": 1358403.7777777778
+            },
+            "peak_rss_bytes": {
+              "n": 9,
+              "median": 218988544,
+              "p95": 262360268.79999998,
+              "mean": 198803456
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 9,
+              "median": 177,
+              "p95": 2321.3999999999996,
+              "mean": 589.3333333333334
+            },
+            "reduction_ratio_chars": {
+              "n": 9,
+              "median": 0.0011198208286674132,
+              "p95": 0.003722793938421112,
+              "mean": 0.0016171517287711322
+            },
+            "reduction_ratio_bytes": {
+              "n": 9,
+              "median": 0.0011198208286674132,
+              "p95": 0.003722793938421112,
+              "mean": 0.0016171517287711322
+            }
+          },
+          "tree-full": {
+            "applicable": 0,
+            "valid": 0,
+            "key_vocabulary": 0,
+            "certified": 0,
+            "capped": 0,
+            "cause_proxy_measurable": 0,
+            "cause_proxy_preserved": 0,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 0,
+            "cst_error_results": 0,
+            "errors": {
+              "not render-stable under reference profile": 9
+            },
+            "chars": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "calls": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "wall_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "peak_python_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "peak_rss_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "reduction_ratio_chars": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "reduction_ratio_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            }
+          },
+          "hdd-render-scalar": {
+            "applicable": 0,
+            "valid": 0,
+            "key_vocabulary": 0,
+            "certified": 0,
+            "capped": 0,
+            "cause_proxy_measurable": 0,
+            "cause_proxy_preserved": 0,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 0,
+            "cst_error_results": 0,
+            "errors": {
+              "not render-stable under reference profile": 9
+            },
+            "chars": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "calls": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "wall_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "peak_python_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "peak_rss_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "reduction_ratio_chars": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "reduction_ratio_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            }
+          },
+          "hybrid": {
+            "applicable": 9,
+            "valid": 9,
+            "key_vocabulary": 9,
+            "certified": 9,
+            "capped": 0,
+            "cause_proxy_measurable": 9,
+            "cause_proxy_preserved": 0,
+            "node_provenance": 1,
+            "key_value_binding": 1,
+            "original_parent": 0,
+            "cst_keys": 8,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 9,
+              "median": 2,
+              "p95": 16.799999999999997,
+              "mean": 5
+            },
+            "bytes": {
+              "n": 9,
+              "median": 2,
+              "p95": 16.799999999999997,
+              "mean": 5
+            },
+            "calls": {
+              "n": 9,
+              "median": 66,
+              "p95": 783.9999999999999,
+              "mean": 199.44444444444446
+            },
+            "wall_seconds": {
+              "n": 9,
+              "median": 0.054984542017336935,
+              "p95": 16.07757519980659,
+              "mean": 3.2043016018966832
+            },
+            "peak_python_bytes": {
+              "n": 9,
+              "median": 468780,
+              "p95": 55422748.199999966,
+              "mean": 10829947.222222222
+            },
+            "peak_rss_bytes": {
+              "n": 9,
+              "median": 218988544,
+              "p95": 291274752.0,
+              "mean": 206835256.8888889
+            },
+            "renderer_seconds": {
+              "n": 1,
+              "median": 0.5437432870385237,
+              "p95": 0.5437432870385237,
+              "mean": 0.5437432870385237
+            },
+            "parser_invocations": {
+              "n": 9,
+              "median": 120,
+              "p95": 2321.3999999999996,
+              "mean": 567
+            },
+            "reduction_ratio_chars": {
+              "n": 9,
+              "median": 0.0011198208286674132,
+              "p95": 0.003722793938421112,
+              "mean": 0.001699107185980139
+            },
+            "reduction_ratio_bytes": {
+              "n": 9,
+              "median": 0.0011198208286674132,
+              "p95": 0.003722793938421112,
+              "mean": 0.001699107185980139
+            }
+          },
+          "cause-hybrid": {
+            "applicable": 8,
+            "valid": 8,
+            "key_vocabulary": 8,
+            "certified": 8,
+            "capped": 0,
+            "cause_proxy_measurable": 8,
+            "cause_proxy_preserved": 8,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 8,
+            "cst_error_results": 0,
+            "errors": {
+              "no cause-stable rendering": 1
+            },
+            "chars": {
+              "n": 8,
+              "median": 69.5,
+              "p95": 306.9999999999999,
+              "mean": 112.75
+            },
+            "bytes": {
+              "n": 8,
+              "median": 69.5,
+              "p95": 306.9999999999999,
+              "mean": 112.75
+            },
+            "calls": {
+              "n": 8,
+              "median": 448.0,
+              "p95": 4573.899999999999,
+              "mean": 1285.25
+            },
+            "wall_seconds": {
+              "n": 8,
+              "median": 0.7545348750136327,
+              "p95": 22.83141595459309,
+              "mean": 5.320774286636151
+            },
+            "peak_python_bytes": {
+              "n": 8,
+              "median": 2244893.5,
+              "p95": 42551653.049999975,
+              "mean": 10245381.625
+            },
+            "peak_rss_bytes": {
+              "n": 8,
+              "median": 218988544.0,
+              "p95": 265974579.19999996,
+              "mean": 212152320
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 8,
+              "median": 1000.5,
+              "p95": 12349.199999999993,
+              "mean": 3273.375
+            },
+            "reduction_ratio_chars": {
+              "n": 8,
+              "median": 0.038959129667744785,
+              "p95": 0.19009858863110532,
+              "mean": 0.07111612941834329
+            },
+            "reduction_ratio_bytes": {
+              "n": 8,
+              "median": 0.038959129667744785,
+              "p95": 0.19009858863110532,
+              "mean": 0.07111612941834329
+            }
+          }
+        },
+        "families": {
+          "numeric-range-precision": {
+            "inputs": 4,
+            "key_preserving": {
+              "flat-key": 4,
+              "flat-key-profile": 0,
+              "token": 4,
+              "cst-provenance": 4,
+              "tree-full": 0,
+              "hdd-render-scalar": 0,
+              "hybrid": 4,
+              "cause-hybrid": 4
+            },
+            "cause_proxy_preserved": {
+              "flat-key": 1,
+              "flat-key-profile": 0,
+              "token": 0,
+              "cst-provenance": 0,
+              "tree-full": 0,
+              "hdd-render-scalar": 0,
+              "hybrid": 0,
+              "cause-hybrid": 4
+            }
+          },
+          "other-syntax": {
+            "inputs": 3,
+            "key_preserving": {
+              "flat-key": 3,
+              "flat-key-profile": 0,
+              "token": 3,
+              "cst-provenance": 3,
+              "tree-full": 0,
+              "hdd-render-scalar": 0,
+              "hybrid": 3,
+              "cause-hybrid": 2
+            },
+            "cause_proxy_preserved": {
+              "flat-key": 0,
+              "flat-key-profile": 0,
+              "token": 0,
+              "cst-provenance": 0,
+              "tree-full": 0,
+              "hdd-render-scalar": 0,
+              "hybrid": 0,
+              "cause-hybrid": 2
+            }
+          },
+          "scalar-resolution": {
+            "inputs": 2,
+            "key_preserving": {
+              "flat-key": 2,
+              "flat-key-profile": 0,
+              "token": 1,
+              "cst-provenance": 2,
+              "tree-full": 0,
+              "hdd-render-scalar": 0,
+              "hybrid": 2,
+              "cause-hybrid": 2
+            },
+            "cause_proxy_preserved": {
+              "flat-key": 0,
+              "flat-key-profile": 0,
+              "token": 0,
+              "cst-provenance": 0,
+              "tree-full": 0,
+              "hdd-render-scalar": 0,
+              "hybrid": 0,
+              "cause-hybrid": 2
+            }
+          }
+        },
+        "paired": {
+          "tree-full/flat-key-profile/chars": {
+            "n": 0,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": null,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "tree-full/flat-key-profile/calls": {
+            "n": 0,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": null,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "tree-full/flat-key-profile/wall_seconds": {
+            "n": 0,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": null,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "tree-full/hdd-render-scalar/chars": {
+            "n": 0,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": null,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "tree-full/hdd-render-scalar/calls": {
+            "n": 0,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": null,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "tree-full/hdd-render-scalar/wall_seconds": {
+            "n": 0,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": null,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "hybrid/flat-key/chars": {
+            "n": 9,
+            "a_smaller": 5,
+            "equal": 2,
+            "b_smaller": 2,
+            "median_ratio_a_over_b": 0.2222222222222222,
+            "rank_biserial_a_minus_b": -0.5714285714285714
+          },
+          "hybrid/flat-key/calls": {
+            "n": 9,
+            "a_smaller": 5,
+            "equal": 0,
+            "b_smaller": 4,
+            "median_ratio_a_over_b": 0.30158730158730157,
+            "rank_biserial_a_minus_b": -0.4666666666666667
+          },
+          "hybrid/flat-key/wall_seconds": {
+            "n": 9,
+            "a_smaller": 5,
+            "equal": 0,
+            "b_smaller": 4,
+            "median_ratio_a_over_b": 0.3394249189933312,
+            "rank_biserial_a_minus_b": -0.15555555555555556
+          },
+          "cause-hybrid/hybrid/chars": {
+            "n": 8,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 8,
+            "median_ratio_a_over_b": 27.0,
+            "rank_biserial_a_minus_b": 1.0
+          },
+          "cause-hybrid/hybrid/calls": {
+            "n": 8,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 8,
+            "median_ratio_a_over_b": 7.328644501278772,
+            "rank_biserial_a_minus_b": 1.0
+          },
+          "cause-hybrid/hybrid/wall_seconds": {
+            "n": 8,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 8,
+            "median_ratio_a_over_b": 9.731186916751824,
+            "rank_biserial_a_minus_b": 1.0
+          }
+        }
+      }
+    },
+    "historical": {
+      "inputs": 30,
+      "fetch_failures": [],
+      "disagreements": 5,
+      "single_stable": 0,
+      "multi_stable": 0,
+      "reducers": {
+        "n": 5,
+        "single_stable": 0,
+        "multi_stable": 0,
+        "reducers": {
+          "flat-key": {
+            "applicable": 5,
+            "valid": 5,
+            "key_vocabulary": 5,
+            "certified": 5,
+            "capped": 0,
+            "cause_proxy_measurable": 5,
+            "cause_proxy_preserved": 2,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 5,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 5,
+              "median": 3,
+              "p95": 7.799999999999999,
+              "mean": 3.8
+            },
+            "bytes": {
+              "n": 5,
+              "median": 3,
+              "p95": 7.799999999999999,
+              "mean": 3.8
+            },
+            "calls": {
+              "n": 5,
+              "median": 14,
+              "p95": 68.79999999999998,
+              "mean": 27.6
+            },
+            "wall_seconds": {
+              "n": 5,
+              "median": 0.005048083956353366,
+              "p95": 0.021059650008101012,
+              "mean": 0.00854577518766746
+            },
+            "peak_python_bytes": {
+              "n": 5,
+              "median": 76852,
+              "p95": 88331.4,
+              "mean": 79784.2
+            },
+            "peak_rss_bytes": {
+              "n": 5,
+              "median": 291274752,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 5,
+              "median": 30,
+              "p95": 162.59999999999997,
+              "mean": 62.4
+            },
+            "reduction_ratio_chars": {
+              "n": 5,
+              "median": 0.4090909090909091,
+              "p95": 0.7,
+              "mean": 0.37026211774495527
+            },
+            "reduction_ratio_bytes": {
+              "n": 5,
+              "median": 0.4090909090909091,
+              "p95": 0.7,
+              "mean": 0.37026211774495527
+            }
+          },
+          "flat-key-profile": {
+            "applicable": 0,
+            "valid": 0,
+            "key_vocabulary": 0,
+            "certified": 0,
+            "capped": 0,
+            "cause_proxy_measurable": 0,
+            "cause_proxy_preserved": 0,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 0,
+            "cst_error_results": 0,
+            "errors": {
+              "not render-stable under reference profile": 5
+            },
+            "chars": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "calls": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "wall_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "peak_python_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "peak_rss_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "reduction_ratio_chars": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "reduction_ratio_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            }
+          },
+          "token": {
+            "applicable": 5,
+            "valid": 5,
+            "key_vocabulary": 5,
+            "certified": 5,
+            "capped": 0,
+            "cause_proxy_measurable": 5,
+            "cause_proxy_preserved": 2,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 5,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 5,
+              "median": 3,
+              "p95": 7.799999999999999,
+              "mean": 3.8
+            },
+            "bytes": {
+              "n": 5,
+              "median": 3,
+              "p95": 7.799999999999999,
+              "mean": 3.8
+            },
+            "calls": {
+              "n": 5,
+              "median": 18,
+              "p95": 69.79999999999998,
+              "mean": 30.8
+            },
+            "wall_seconds": {
+              "n": 5,
+              "median": 0.0044737919815815985,
+              "p95": 0.01758239996852353,
+              "mean": 0.007445308391470462
+            },
+            "peak_python_bytes": {
+              "n": 5,
+              "median": 79353,
+              "p95": 90316.6,
+              "mean": 81632.8
+            },
+            "peak_rss_bytes": {
+              "n": 5,
+              "median": 291274752,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 5,
+              "median": 39,
+              "p95": 157.79999999999995,
+              "mean": 66.6
+            },
+            "reduction_ratio_chars": {
+              "n": 5,
+              "median": 0.4090909090909091,
+              "p95": 0.7,
+              "mean": 0.37026211774495527
+            },
+            "reduction_ratio_bytes": {
+              "n": 5,
+              "median": 0.4090909090909091,
+              "p95": 0.7,
+              "mean": 0.37026211774495527
+            }
+          },
+          "cst-provenance": {
+            "applicable": 5,
+            "valid": 5,
+            "key_vocabulary": 5,
+            "certified": 5,
+            "capped": 0,
+            "cause_proxy_measurable": 5,
+            "cause_proxy_preserved": 2,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 5,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 5,
+              "median": 3,
+              "p95": 7.799999999999999,
+              "mean": 3.8
+            },
+            "bytes": {
+              "n": 5,
+              "median": 3,
+              "p95": 7.799999999999999,
+              "mean": 3.8
+            },
+            "calls": {
+              "n": 5,
+              "median": 18,
+              "p95": 61.79999999999999,
+              "mean": 28.2
+            },
+            "wall_seconds": {
+              "n": 5,
+              "median": 0.0049103329656645656,
+              "p95": 0.018536525010131297,
+              "mean": 0.007807391602545977
+            },
+            "peak_python_bytes": {
+              "n": 5,
+              "median": 85249,
+              "p95": 107409.4,
+              "mean": 89066.2
+            },
+            "peak_rss_bytes": {
+              "n": 5,
+              "median": 291274752,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 5,
+              "median": 39,
+              "p95": 133.79999999999998,
+              "mean": 60
+            },
+            "reduction_ratio_chars": {
+              "n": 5,
+              "median": 0.4090909090909091,
+              "p95": 0.7,
+              "mean": 0.37026211774495527
+            },
+            "reduction_ratio_bytes": {
+              "n": 5,
+              "median": 0.4090909090909091,
+              "p95": 0.7,
+              "mean": 0.37026211774495527
+            }
+          },
+          "tree-full": {
+            "applicable": 0,
+            "valid": 0,
+            "key_vocabulary": 0,
+            "certified": 0,
+            "capped": 0,
+            "cause_proxy_measurable": 0,
+            "cause_proxy_preserved": 0,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 0,
+            "cst_error_results": 0,
+            "errors": {
+              "not render-stable under reference profile": 5
+            },
+            "chars": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "calls": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "wall_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "peak_python_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "peak_rss_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "reduction_ratio_chars": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "reduction_ratio_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            }
+          },
+          "hdd-render-scalar": {
+            "applicable": 0,
+            "valid": 0,
+            "key_vocabulary": 0,
+            "certified": 0,
+            "capped": 0,
+            "cause_proxy_measurable": 0,
+            "cause_proxy_preserved": 0,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 0,
+            "cst_error_results": 0,
+            "errors": {
+              "not render-stable under reference profile": 5
+            },
+            "chars": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "calls": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "wall_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "peak_python_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "peak_rss_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "reduction_ratio_chars": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "reduction_ratio_bytes": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            }
+          },
+          "hybrid": {
+            "applicable": 5,
+            "valid": 5,
+            "key_vocabulary": 5,
+            "certified": 5,
+            "capped": 0,
+            "cause_proxy_measurable": 5,
+            "cause_proxy_preserved": 2,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 5,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 5,
+              "median": 3,
+              "p95": 7.799999999999999,
+              "mean": 3.8
+            },
+            "bytes": {
+              "n": 5,
+              "median": 3,
+              "p95": 7.799999999999999,
+              "mean": 3.8
+            },
+            "calls": {
+              "n": 5,
+              "median": 18,
+              "p95": 61.79999999999999,
+              "mean": 28.2
+            },
+            "wall_seconds": {
+              "n": 5,
+              "median": 0.0046730000176467,
+              "p95": 0.01897156659979373,
+              "mean": 0.007923625013791024
+            },
+            "peak_python_bytes": {
+              "n": 5,
+              "median": 83408,
+              "p95": 105927.79999999999,
+              "mean": 88010.2
+            },
+            "peak_rss_bytes": {
+              "n": 5,
+              "median": 291274752,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 5,
+              "median": 39,
+              "p95": 133.79999999999998,
+              "mean": 60
+            },
+            "reduction_ratio_chars": {
+              "n": 5,
+              "median": 0.4090909090909091,
+              "p95": 0.7,
+              "mean": 0.37026211774495527
+            },
+            "reduction_ratio_bytes": {
+              "n": 5,
+              "median": 0.4090909090909091,
+              "p95": 0.7,
+              "mean": 0.37026211774495527
+            }
+          },
+          "cause-hybrid": {
+            "applicable": 5,
+            "valid": 5,
+            "key_vocabulary": 5,
+            "certified": 5,
+            "capped": 0,
+            "cause_proxy_measurable": 5,
+            "cause_proxy_preserved": 5,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 5,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 5,
+              "median": 8,
+              "p95": 16.799999999999997,
+              "mean": 8.8
+            },
+            "bytes": {
+              "n": 5,
+              "median": 8,
+              "p95": 16.799999999999997,
+              "mean": 8.8
+            },
+            "calls": {
+              "n": 5,
+              "median": 54,
+              "p95": 65.2,
+              "mean": 42.8
+            },
+            "wall_seconds": {
+              "n": 5,
+              "median": 0.026987541001290083,
+              "p95": 0.047279824805445965,
+              "mean": 0.023329008009750397
+            },
+            "peak_python_bytes": {
+              "n": 5,
+              "median": 136473,
+              "p95": 171055.4,
+              "mean": 125602.4
+            },
+            "peak_rss_bytes": {
+              "n": 5,
+              "median": 291274752,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 5,
+              "median": 129,
+              "p95": 147.0,
+              "mean": 96
+            },
+            "reduction_ratio_chars": {
+              "n": 5,
+              "median": 0.5454545454545454,
+              "p95": 0.7760869565217392,
+              "mean": 0.5998231745371333
+            },
+            "reduction_ratio_bytes": {
+              "n": 5,
+              "median": 0.5454545454545454,
+              "p95": 0.7760869565217392,
+              "mean": 0.5998231745371333
+            }
+          }
+        },
+        "families": {
+          "other-syntax": {
+            "inputs": 5,
+            "key_preserving": {
+              "flat-key": 5,
+              "flat-key-profile": 0,
+              "token": 5,
+              "cst-provenance": 5,
+              "tree-full": 0,
+              "hdd-render-scalar": 0,
+              "hybrid": 5,
+              "cause-hybrid": 5
+            },
+            "cause_proxy_preserved": {
+              "flat-key": 2,
+              "flat-key-profile": 0,
+              "token": 2,
+              "cst-provenance": 2,
+              "tree-full": 0,
+              "hdd-render-scalar": 0,
+              "hybrid": 2,
+              "cause-hybrid": 5
+            }
+          }
+        },
+        "paired": {
+          "tree-full/flat-key-profile/chars": {
+            "n": 0,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": null,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "tree-full/flat-key-profile/calls": {
+            "n": 0,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": null,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "tree-full/flat-key-profile/wall_seconds": {
+            "n": 0,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": null,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "tree-full/hdd-render-scalar/chars": {
+            "n": 0,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": null,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "tree-full/hdd-render-scalar/calls": {
+            "n": 0,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": null,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "tree-full/hdd-render-scalar/wall_seconds": {
+            "n": 0,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": null,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "hybrid/flat-key/chars": {
+            "n": 5,
+            "a_smaller": 0,
+            "equal": 5,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": 1.0,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "hybrid/flat-key/calls": {
+            "n": 5,
+            "a_smaller": 2,
+            "equal": 0,
+            "b_smaller": 3,
+            "median_ratio_a_over_b": 1.2142857142857142,
+            "rank_biserial_a_minus_b": 0.13333333333333333
+          },
+          "hybrid/flat-key/wall_seconds": {
+            "n": 5,
+            "a_smaller": 3,
+            "equal": 0,
+            "b_smaller": 2,
+            "median_ratio_a_over_b": 0.8891970346526097,
+            "rank_biserial_a_minus_b": -0.4666666666666667
+          },
+          "cause-hybrid/hybrid/chars": {
+            "n": 5,
+            "a_smaller": 0,
+            "equal": 2,
+            "b_smaller": 3,
+            "median_ratio_a_over_b": 1.3333333333333333,
+            "rank_biserial_a_minus_b": 1.0
+          },
+          "cause-hybrid/hybrid/calls": {
+            "n": 5,
+            "a_smaller": 1,
+            "equal": 2,
+            "b_smaller": 2,
+            "median_ratio_a_over_b": 1.0,
+            "rank_biserial_a_minus_b": 0.6666666666666666
+          },
+          "cause-hybrid/hybrid/wall_seconds": {
+            "n": 5,
+            "a_smaller": 0,
+            "equal": 0,
+            "b_smaller": 5,
+            "median_ratio_a_over_b": 1.3107811619075598,
+            "rank_biserial_a_minus_b": 1.0
+          }
+        }
+      }
+    },
+    "generated": {
+      "inputs": 120,
+      "fetch_failures": [],
+      "disagreements": 28,
+      "single_stable": 16,
+      "multi_stable": 16,
+      "reducers": {
+        "n": 28,
+        "single_stable": 16,
+        "multi_stable": 16,
+        "reducers": {
+          "flat-key": {
+            "applicable": 28,
+            "valid": 28,
+            "key_vocabulary": 28,
+            "certified": 28,
+            "capped": 0,
+            "cause_proxy_measurable": 28,
+            "cause_proxy_preserved": 18,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 28,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 28,
+              "median": 12.0,
+              "p95": 30.0,
+              "mean": 16.464285714285715
+            },
+            "bytes": {
+              "n": 28,
+              "median": 12.0,
+              "p95": 30.0,
+              "mean": 16.464285714285715
+            },
+            "calls": {
+              "n": 28,
+              "median": 48.0,
+              "p95": 119.6,
+              "mean": 68.85714285714286
+            },
+            "wall_seconds": {
+              "n": 28,
+              "median": 0.011990333470748737,
+              "p95": 0.040443196156411426,
+              "mean": 0.01672808625153266
+            },
+            "peak_python_bytes": {
+              "n": 28,
+              "median": 79141.0,
+              "p95": 90602.65,
+              "mean": 82004.5
+            },
+            "peak_rss_bytes": {
+              "n": 28,
+              "median": 291274752.0,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 28,
+              "median": 105.0,
+              "p95": 287.7,
+              "mean": 148.92857142857142
+            },
+            "reduction_ratio_chars": {
+              "n": 28,
+              "median": 0.8571428571428571,
+              "p95": 0.932451923076923,
+              "mean": 0.7602928471606963
+            },
+            "reduction_ratio_bytes": {
+              "n": 28,
+              "median": 0.8571428571428571,
+              "p95": 0.932451923076923,
+              "mean": 0.7602928471606963
+            }
+          },
+          "flat-key-profile": {
+            "applicable": 16,
+            "valid": 16,
+            "key_vocabulary": 16,
+            "certified": 16,
+            "capped": 0,
+            "cause_proxy_measurable": 16,
+            "cause_proxy_preserved": 16,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 16,
+            "cst_error_results": 0,
+            "errors": {
+              "not render-stable under reference profile": 12
+            },
+            "chars": {
+              "n": 16,
+              "median": 14.5,
+              "p95": 30.0,
+              "mean": 18.5625
+            },
+            "bytes": {
+              "n": 16,
+              "median": 14.5,
+              "p95": 30.0,
+              "mean": 18.5625
+            },
+            "calls": {
+              "n": 16,
+              "median": 27.0,
+              "p95": 80.5,
+              "mean": 45.25
+            },
+            "wall_seconds": {
+              "n": 16,
+              "median": 0.015417270973557606,
+              "p95": 0.01864177103561815,
+              "mean": 0.013560859501012601
+            },
+            "peak_python_bytes": {
+              "n": 16,
+              "median": 79700.0,
+              "p95": 103607.0,
+              "mean": 82605.8125
+            },
+            "peak_rss_bytes": {
+              "n": 16,
+              "median": 291274752.0,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 16,
+              "median": 51.0,
+              "p95": 159.0,
+              "mean": 85.875
+            },
+            "reduction_ratio_chars": {
+              "n": 16,
+              "median": 0.906158357771261,
+              "p95": 0.9583333333333333,
+              "mean": 0.9014239820439417
+            },
+            "reduction_ratio_bytes": {
+              "n": 16,
+              "median": 0.906158357771261,
+              "p95": 0.9583333333333333,
+              "mean": 0.9014239820439417
+            }
+          },
+          "token": {
+            "applicable": 28,
+            "valid": 28,
+            "key_vocabulary": 21,
+            "certified": 28,
+            "capped": 0,
+            "cause_proxy_measurable": 28,
+            "cause_proxy_preserved": 0,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 21,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 28,
+              "median": 5.5,
+              "p95": 21.0,
+              "mean": 11
+            },
+            "bytes": {
+              "n": 28,
+              "median": 5.5,
+              "p95": 21.0,
+              "mean": 11
+            },
+            "calls": {
+              "n": 28,
+              "median": 26.5,
+              "p95": 98.0,
+              "mean": 50.142857142857146
+            },
+            "wall_seconds": {
+              "n": 28,
+              "median": 0.004500833456404507,
+              "p95": 0.026523570940480568,
+              "mean": 0.009355967317657945
+            },
+            "peak_python_bytes": {
+              "n": 28,
+              "median": 78319.0,
+              "p95": 88482.4,
+              "mean": 80442.17857142857
+            },
+            "peak_rss_bytes": {
+              "n": 28,
+              "median": 291274752.0,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 28,
+              "median": 48.0,
+              "p95": 207.0,
+              "mean": 100.28571428571429
+            },
+            "reduction_ratio_chars": {
+              "n": 28,
+              "median": 0.32936507936507936,
+              "p95": 0.7875,
+              "mean": 0.42123715199180994
+            },
+            "reduction_ratio_bytes": {
+              "n": 28,
+              "median": 0.32936507936507936,
+              "p95": 0.7875,
+              "mean": 0.42123715199180994
+            }
+          },
+          "cst-provenance": {
+            "applicable": 28,
+            "valid": 28,
+            "key_vocabulary": 28,
+            "certified": 28,
+            "capped": 0,
+            "cause_proxy_measurable": 28,
+            "cause_proxy_preserved": 7,
+            "node_provenance": 0,
+            "key_value_binding": 0,
+            "original_parent": 0,
+            "cst_keys": 28,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 28,
+              "median": 5.5,
+              "p95": 30.0,
+              "mean": 12.857142857142858
+            },
+            "bytes": {
+              "n": 28,
+              "median": 5.5,
+              "p95": 30.0,
+              "mean": 12.857142857142858
+            },
+            "calls": {
+              "n": 28,
+              "median": 25.5,
+              "p95": 89.89999999999999,
+              "mean": 37
+            },
+            "wall_seconds": {
+              "n": 28,
+              "median": 0.0049523124762345105,
+              "p95": 0.0149561085680034,
+              "mean": 0.008026889857969113
+            },
+            "peak_python_bytes": {
+              "n": 28,
+              "median": 84168.0,
+              "p95": 114484.0,
+              "mean": 92764.96428571429
+            },
+            "peak_rss_bytes": {
+              "n": 28,
+              "median": 291274752.0,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 0,
+              "median": null,
+              "p95": null,
+              "mean": null
+            },
+            "parser_invocations": {
+              "n": 28,
+              "median": 48.0,
+              "p95": 185.7,
+              "mean": 74.67857142857143
+            },
+            "reduction_ratio_chars": {
+              "n": 28,
+              "median": 0.32936507936507936,
+              "p95": 0.9275568181818181,
+              "mean": 0.48485846011916645
+            },
+            "reduction_ratio_bytes": {
+              "n": 28,
+              "median": 0.32936507936507936,
+              "p95": 0.9275568181818181,
+              "mean": 0.48485846011916645
+            }
+          },
+          "tree-full": {
+            "applicable": 16,
+            "valid": 16,
+            "key_vocabulary": 16,
+            "certified": 16,
+            "capped": 0,
+            "cause_proxy_measurable": 16,
+            "cause_proxy_preserved": 16,
+            "node_provenance": 16,
+            "key_value_binding": 16,
+            "original_parent": 16,
+            "cst_keys": 0,
+            "cst_error_results": 0,
+            "errors": {
+              "not render-stable under reference profile": 12
+            },
+            "chars": {
+              "n": 16,
+              "median": 14.5,
+              "p95": 29.25,
+              "mean": 18.5
+            },
+            "bytes": {
+              "n": 16,
+              "median": 14.5,
+              "p95": 29.25,
+              "mean": 18.5
+            },
+            "calls": {
+              "n": 16,
+              "median": 32.0,
+              "p95": 189.0,
+              "mean": 83
+            },
+            "wall_seconds": {
+              "n": 16,
+              "median": 0.009711437538499013,
+              "p95": 0.018004520738031715,
+              "mean": 0.009785507940250682
+            },
+            "peak_python_bytes": {
+              "n": 16,
+              "median": 73633.0,
+              "p95": 121392.25,
+              "mean": 81168.0625
+            },
+            "peak_rss_bytes": {
+              "n": 16,
+              "median": 291274752.0,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 16,
+              "median": 0.0016337720153387636,
+              "p95": 0.0029434900206979364,
+              "mean": 0.001755750759912189
+            },
+            "parser_invocations": {
+              "n": 16,
+              "median": 36.0,
+              "p95": 192.0,
+              "mean": 85.875
+            },
+            "reduction_ratio_chars": {
+              "n": 16,
+              "median": 0.9047379032258065,
+              "p95": 0.9583333333333333,
+              "mean": 0.8994708570439417
+            },
+            "reduction_ratio_bytes": {
+              "n": 16,
+              "median": 0.9047379032258065,
+              "p95": 0.9583333333333333,
+              "mean": 0.8994708570439417
+            }
+          },
+          "hdd-render-scalar": {
+            "applicable": 16,
+            "valid": 16,
+            "key_vocabulary": 16,
+            "certified": 16,
+            "capped": 0,
+            "cause_proxy_measurable": 16,
+            "cause_proxy_preserved": 16,
+            "node_provenance": 16,
+            "key_value_binding": 16,
+            "original_parent": 16,
+            "cst_keys": 0,
+            "cst_error_results": 0,
+            "errors": {
+              "not render-stable under reference profile": 12
+            },
+            "chars": {
+              "n": 16,
+              "median": 14.5,
+              "p95": 29.25,
+              "mean": 18.5
+            },
+            "bytes": {
+              "n": 16,
+              "median": 14.5,
+              "p95": 29.25,
+              "mean": 18.5
+            },
+            "calls": {
+              "n": 16,
+              "median": 32.0,
+              "p95": 189.0,
+              "mean": 83
+            },
+            "wall_seconds": {
+              "n": 16,
+              "median": 0.009138791472651064,
+              "p95": 0.017784770752768964,
+              "mean": 0.009547372435918078
+            },
+            "peak_python_bytes": {
+              "n": 16,
+              "median": 74349.0,
+              "p95": 120211.25,
+              "mean": 80516.3125
+            },
+            "peak_rss_bytes": {
+              "n": 16,
+              "median": 291274752.0,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 16,
+              "median": 0.0016840788011904806,
+              "p95": 0.0029252185340737924,
+              "mean": 0.001741708143526921
+            },
+            "parser_invocations": {
+              "n": 16,
+              "median": 36.0,
+              "p95": 192.0,
+              "mean": 85.875
+            },
+            "reduction_ratio_chars": {
+              "n": 16,
+              "median": 0.9047379032258065,
+              "p95": 0.9583333333333333,
+              "mean": 0.8994708570439417
+            },
+            "reduction_ratio_bytes": {
+              "n": 16,
+              "median": 0.9047379032258065,
+              "p95": 0.9583333333333333,
+              "mean": 0.8994708570439417
+            }
+          },
+          "hybrid": {
+            "applicable": 28,
+            "valid": 28,
+            "key_vocabulary": 28,
+            "certified": 28,
+            "capped": 0,
+            "cause_proxy_measurable": 28,
+            "cause_proxy_preserved": 16,
+            "node_provenance": 16,
+            "key_value_binding": 16,
+            "original_parent": 16,
+            "cst_keys": 12,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 28,
+              "median": 14.5,
+              "p95": 29.65,
+              "mean": 15.821428571428571
+            },
+            "bytes": {
+              "n": 28,
+              "median": 14.5,
+              "p95": 29.65,
+              "mean": 15.821428571428571
+            },
+            "calls": {
+              "n": 28,
+              "median": 32.0,
+              "p95": 189.0,
+              "mean": 58.714285714285715
+            },
+            "wall_seconds": {
+              "n": 28,
+              "median": 0.008742125006392598,
+              "p95": 0.01770442673296202,
+              "mean": 0.009383788677431377
+            },
+            "peak_python_bytes": {
+              "n": 28,
+              "median": 78512.0,
+              "p95": 113774.74999999999,
+              "mean": 84662.10714285714
+            },
+            "peak_rss_bytes": {
+              "n": 28,
+              "median": 291274752.0,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 16,
+              "median": 0.0016257085953839123,
+              "p95": 0.002843291251338087,
+              "mean": 0.001713499896141002
+            },
+            "parser_invocations": {
+              "n": 28,
+              "median": 36.0,
+              "p95": 192.0,
+              "mean": 72.85714285714286
+            },
+            "reduction_ratio_chars": {
+              "n": 28,
+              "median": 0.8571428571428571,
+              "p95": 0.9347222222222221,
+              "mean": 0.7044525349191744
+            },
+            "reduction_ratio_bytes": {
+              "n": 28,
+              "median": 0.8571428571428571,
+              "p95": 0.9347222222222221,
+              "mean": 0.7044525349191744
+            }
+          },
+          "cause-hybrid": {
+            "applicable": 28,
+            "valid": 28,
+            "key_vocabulary": 28,
+            "certified": 28,
+            "capped": 0,
+            "cause_proxy_measurable": 28,
+            "cause_proxy_preserved": 28,
+            "node_provenance": 16,
+            "key_value_binding": 16,
+            "original_parent": 16,
+            "cst_keys": 12,
+            "cst_error_results": 0,
+            "errors": {},
+            "chars": {
+              "n": 28,
+              "median": 14.5,
+              "p95": 29.65,
+              "mean": 18.25
+            },
+            "bytes": {
+              "n": 28,
+              "median": 14.5,
+              "p95": 29.65,
+              "mean": 18.25
+            },
+            "calls": {
+              "n": 28,
+              "median": 31.0,
+              "p95": 189.0,
+              "mean": 61.57142857142857
+            },
+            "wall_seconds": {
+              "n": 28,
+              "median": 0.013920604047598317,
+              "p95": 0.01893755614000838,
+              "mean": 0.011908037217965881
+            },
+            "peak_python_bytes": {
+              "n": 28,
+              "median": 88897.5,
+              "p95": 125601.25,
+              "mean": 93278.92857142857
+            },
+            "peak_rss_bytes": {
+              "n": 28,
+              "median": 291274752.0,
+              "p95": 291274752.0,
+              "mean": 291274752
+            },
+            "renderer_seconds": {
+              "n": 16,
+              "median": 0.0016694316582288593,
+              "p95": 0.002897956146625802,
+              "mean": 0.001729074658214813
+            },
+            "parser_invocations": {
+              "n": 28,
+              "median": 57.0,
+              "p95": 192.0,
+              "mean": 76.71428571428571
+            },
+            "reduction_ratio_chars": {
+              "n": 28,
+              "median": 0.8777915632754343,
+              "p95": 0.9608585858585859,
+              "mean": 0.8593319227727002
+            },
+            "reduction_ratio_bytes": {
+              "n": 28,
+              "median": 0.8777915632754343,
+              "p95": 0.9608585858585859,
+              "mean": 0.8593319227727002
+            }
+          }
+        },
+        "families": {
+          "duplicate-keys": {
+            "inputs": 7,
+            "key_preserving": {
+              "flat-key": 7,
+              "flat-key-profile": 1,
+              "token": 6,
+              "cst-provenance": 7,
+              "tree-full": 1,
+              "hdd-render-scalar": 1,
+              "hybrid": 7,
+              "cause-hybrid": 7
+            },
+            "cause_proxy_preserved": {
+              "flat-key": 1,
+              "flat-key-profile": 1,
+              "token": 0,
+              "cst-provenance": 1,
+              "tree-full": 1,
+              "hdd-render-scalar": 1,
+              "hybrid": 1,
+              "cause-hybrid": 7
+            }
+          },
+          "other-syntax": {
+            "inputs": 21,
+            "key_preserving": {
+              "flat-key": 21,
+              "flat-key-profile": 15,
+              "token": 15,
+              "cst-provenance": 21,
+              "tree-full": 15,
+              "hdd-render-scalar": 15,
+              "hybrid": 21,
+              "cause-hybrid": 21
+            },
+            "cause_proxy_preserved": {
+              "flat-key": 17,
+              "flat-key-profile": 15,
+              "token": 0,
+              "cst-provenance": 6,
+              "tree-full": 15,
+              "hdd-render-scalar": 15,
+              "hybrid": 15,
+              "cause-hybrid": 21
+            }
+          }
+        },
+        "paired": {
+          "tree-full/flat-key-profile/chars": {
+            "n": 16,
+            "a_smaller": 1,
+            "equal": 15,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": 1.0,
+            "rank_biserial_a_minus_b": -1.0
+          },
+          "tree-full/flat-key-profile/calls": {
+            "n": 16,
+            "a_smaller": 6,
+            "equal": 0,
+            "b_smaller": 10,
+            "median_ratio_a_over_b": 1.1851851851851851,
+            "rank_biserial_a_minus_b": 0.3382352941176471
+          },
+          "tree-full/flat-key-profile/wall_seconds": {
+            "n": 16,
+            "a_smaller": 10,
+            "equal": 0,
+            "b_smaller": 6,
+            "median_ratio_a_over_b": 0.5488708714153117,
+            "rank_biserial_a_minus_b": -0.6029411764705882
+          },
+          "tree-full/hdd-render-scalar/chars": {
+            "n": 16,
+            "a_smaller": 0,
+            "equal": 16,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": 1.0,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "tree-full/hdd-render-scalar/calls": {
+            "n": 16,
+            "a_smaller": 0,
+            "equal": 16,
+            "b_smaller": 0,
+            "median_ratio_a_over_b": 1.0,
+            "rank_biserial_a_minus_b": 0.0
+          },
+          "tree-full/hdd-render-scalar/wall_seconds": {
+            "n": 16,
+            "a_smaller": 3,
+            "equal": 0,
+            "b_smaller": 13,
+            "median_ratio_a_over_b": 1.02565226157693,
+            "rank_biserial_a_minus_b": 0.6323529411764706
+          },
+          "hybrid/flat-key/chars": {
+            "n": 28,
+            "a_smaller": 4,
+            "equal": 21,
+            "b_smaller": 3,
+            "median_ratio_a_over_b": 1.0,
+            "rank_biserial_a_minus_b": -0.35714285714285715
+          },
+          "hybrid/flat-key/calls": {
+            "n": 28,
+            "a_smaller": 22,
+            "equal": 0,
+            "b_smaller": 6,
+            "median_ratio_a_over_b": 0.47817240103588604,
+            "rank_biserial_a_minus_b": -0.30049261083743845
+          },
+          "hybrid/flat-key/wall_seconds": {
+            "n": 28,
+            "a_smaller": 23,
+            "equal": 0,
+            "b_smaller": 5,
+            "median_ratio_a_over_b": 0.5269207638520423,
+            "rank_biserial_a_minus_b": -0.7783251231527094
+          },
+          "cause-hybrid/hybrid/chars": {
+            "n": 28,
+            "a_smaller": 0,
+            "equal": 16,
+            "b_smaller": 12,
+            "median_ratio_a_over_b": 1.0,
+            "rank_biserial_a_minus_b": 1.0
+          },
+          "cause-hybrid/hybrid/calls": {
+            "n": 28,
+            "a_smaller": 6,
+            "equal": 16,
+            "b_smaller": 6,
+            "median_ratio_a_over_b": 1.0,
+            "rank_biserial_a_minus_b": 0.46153846153846156
+          },
+          "cause-hybrid/hybrid/wall_seconds": {
+            "n": 28,
+            "a_smaller": 4,
+            "equal": 0,
+            "b_smaller": 24,
+            "median_ratio_a_over_b": 1.0816769246129403,
+            "rank_biserial_a_minus_b": 0.8817733990147784
+          }
+        }
+      }
+    }
+  },
+  "correlations": {
+    "all": {
+      "start_chars": -0.07884500529712685,
+      "floor_chars": 0.9711212425982421
+    },
+    "without_outlier": {
+      "start_chars": -0.06140836382347221,
+      "floor_chars": 0.09672430231324651
+    }
+  },
+  "ablation": {
+    "cases": 44,
+    "cohort": {
+      "okf": 24,
+      "conformance": 20
+    },
+    "variants": {
+      "changed-profile": {
+        "n": 22,
+        "chars": {
+          "n": 22,
+          "median": 110.0,
+          "p95": 182.0,
+          "mean": 104.95454545454545
+        },
+        "calls": {
+          "n": 22,
+          "median": 1089.0,
+          "p95": 2141.25,
+          "mean": 1131.2272727272727
+        },
+        "full_smaller": 11,
+        "equal": 0,
+        "variant_smaller": 11,
+        "certified": 22,
+        "capped": 0,
+        "postpass_calls": 13728
+      },
+      "full": {
+        "n": 44,
+        "chars": {
+          "n": 44,
+          "median": 29.0,
+          "p95": 182.0,
+          "mean": 65.72727272727273
+        },
+        "calls": {
+          "n": 44,
+          "median": 147.0,
+          "p95": 2175.15,
+          "mean": 633.5227272727273
+        },
+        "full_smaller": 0,
+        "equal": 44,
+        "variant_smaller": 0,
+        "certified": 44,
+        "capped": 0,
+        "postpass_calls": 15340
+      },
+      "hdd-matched": {
+        "n": 44,
+        "chars": {
+          "n": 44,
+          "median": 47.0,
+          "p95": 196.0,
+          "mean": 73.29545454545455
+        },
+        "calls": {
+          "n": 44,
+          "median": 155.0,
+          "p95": 2091.3,
+          "mean": 632.4318181818181
+        },
+        "full_smaller": 21,
+        "equal": 22,
+        "variant_smaller": 1,
+        "certified": 44,
+        "capped": 0,
+        "postpass_calls": 15063
+      },
+      "no-hoist": {
+        "n": 44,
+        "chars": {
+          "n": 44,
+          "median": 47.0,
+          "p95": 196.0,
+          "mean": 73.81818181818181
+        },
+        "calls": {
+          "n": 44,
+          "median": 161.0,
+          "p95": 2101.3,
+          "mean": 623.9772727272727
+        },
+        "full_smaller": 22,
+        "equal": 22,
+        "variant_smaller": 0,
+        "certified": 44,
+        "capped": 0,
+        "postpass_calls": 15066
+      },
+      "no-postpass": {
+        "n": 44,
+        "chars": {
+          "n": 44,
+          "median": 29.0,
+          "p95": 182.0,
+          "mean": 65.79545454545455
+        },
+        "calls": {
+          "n": 44,
+          "median": 109.5,
+          "p95": 957.1500000000001,
+          "mean": 284.40909090909093
+        },
+        "full_smaller": 2,
+        "equal": 41,
+        "variant_smaller": 1,
+        "certified": 0,
+        "capped": 0,
+        "postpass_calls": 0
+      },
+      "no-reflow": {
+        "n": 44,
+        "chars": {
+          "n": 44,
+          "median": 178.0,
+          "p95": 182.0,
+          "mean": 106.13636363636364
+        },
+        "calls": {
+          "n": 44,
+          "median": 1982.5,
+          "p95": 2235.6,
+          "mean": 1169.2954545454545
+        },
+        "full_smaller": 12,
+        "equal": 32,
+        "variant_smaller": 0,
+        "certified": 44,
+        "capped": 0,
+        "postpass_calls": 29706
+      },
+      "no-scalars": {
+        "n": 44,
+        "chars": {
+          "n": 44,
+          "median": 348.5,
+          "p95": 596.75,
+          "mean": 277.1136363636364
+        },
+        "calls": {
+          "n": 44,
+          "median": 45.0,
+          "p95": 49.25000000000001,
+          "mean": 31.34090909090909
+        },
+        "full_smaller": 35,
+        "equal": 9,
+        "variant_smaller": 0,
+        "certified": 44,
+        "capped": 0,
+        "postpass_calls": 236
+      },
+      "one-at-a-time": {
+        "n": 44,
+        "chars": {
+          "n": 44,
+          "median": 29.0,
+          "p95": 182.0,
+          "mean": 69.52272727272727
+        },
+        "calls": {
+          "n": 44,
+          "median": 449.5,
+          "p95": 2422.5,
+          "mean": 764.3863636363636
+        },
+        "full_smaller": 3,
+        "equal": 41,
+        "variant_smaller": 0,
+        "certified": 44,
+        "capped": 0,
+        "postpass_calls": 16606
+      },
+      "probability": {
+        "n": 44,
+        "chars": {
+          "n": 44,
+          "median": 341.5,
+          "p95": 591.85,
+          "mean": 272.72727272727275
+        },
+        "calls": {
+          "n": 44,
+          "median": 10000.0,
+          "p95": 10000.0,
+          "mean": 5477.022727272727
+        },
+        "full_smaller": 24,
+        "equal": 20,
+        "variant_smaller": 0,
+        "certified": 20,
+        "capped": 24,
+        "postpass_calls": 1419
+      },
+      "window-1": {
+        "n": 44,
+        "chars": {
+          "n": 44,
+          "median": 29.0,
+          "p95": 182.0,
+          "mean": 65.81818181818181
+        },
+        "calls": {
+          "n": 44,
+          "median": 129.0,
+          "p95": 1269.15,
+          "mean": 379.25
+        },
+        "full_smaller": 2,
+        "equal": 42,
+        "variant_smaller": 0,
+        "certified": 44,
+        "capped": 0,
+        "postpass_calls": 4172
+      },
+      "window-2": {
+        "n": 44,
+        "chars": {
+          "n": 44,
+          "median": 29.0,
+          "p95": 182.0,
+          "mean": 65.72727272727273
+        },
+        "calls": {
+          "n": 44,
+          "median": 141.0,
+          "p95": 1573.15,
+          "mean": 465.9318181818182
+        },
+        "full_smaller": 0,
+        "equal": 44,
+        "variant_smaller": 0,
+        "certified": 44,
+        "capped": 0,
+        "postpass_calls": 7966
+      },
+      "window-8": {
+        "n": 44,
+        "chars": {
+          "n": 44,
+          "median": 29.0,
+          "p95": 182.0,
+          "mean": 65.72727272727273
+        },
+        "calls": {
+          "n": 44,
+          "median": 147.0,
+          "p95": 3355.15,
+          "mean": 957.4318181818181
+        },
+        "full_smaller": 0,
+        "equal": 44,
+        "variant_smaller": 0,
+        "certified": 44,
+        "capped": 0,
+        "postpass_calls": 29592
+      }
+    }
+  }
+}

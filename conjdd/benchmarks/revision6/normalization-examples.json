@@ -1,0 +1,50 @@
+[
+  {
+    "name": "native integer/float",
+    "left_native": "1",
+    "right_native": "1.0",
+    "task_dependence": "strict distinction can be irrelevant to a value-only task; meaningful to typed edits",
+    "equal": {
+      "wire-strict": false,
+      "semantic": true,
+      "relaxed": true
+    },
+    "exact_reference_equal": false
+  },
+  {
+    "name": "typed mapping key",
+    "left_native": "{1: 'v'}",
+    "right_native": "{'1': 'v'}",
+    "task_dependence": "relaxed stringification erases native key-type evidence",
+    "equal": {
+      "wire-strict": false,
+      "semantic": false,
+      "relaxed": true
+    },
+    "exact_reference_equal": false
+  },
+  {
+    "name": "tuple/list",
+    "left_native": "[1, 2]",
+    "right_native": "(1, 2)",
+    "task_dependence": "worker wire model has already erased this native distinction",
+    "equal": {
+      "wire-strict": true,
+      "semantic": true,
+      "relaxed": true
+    },
+    "exact_reference_equal": false
+  },
+  {
+    "name": "negative zero",
+    "left_native": "-0.0",
+    "right_native": "0.0",
+    "task_dependence": "numeric normalization may erase a sign-sensitive observation",
+    "equal": {
+      "wire-strict": false,
+      "semantic": true,
+      "relaxed": true
+    },
+    "exact_reference_equal": false
+  }
+]

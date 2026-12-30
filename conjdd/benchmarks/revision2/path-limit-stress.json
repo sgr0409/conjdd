@@ -1,0 +1,50 @@
+[
+  {
+    "fields": 16,
+    "original_path_count": 17,
+    "tolerated_single_field_deletions": {
+      "0": 16,
+      "1": 15,
+      "8": 8,
+      "32": 0,
+      "128": 0,
+      "None": 0
+    }
+  },
+  {
+    "fields": 32,
+    "original_path_count": 33,
+    "tolerated_single_field_deletions": {
+      "0": 32,
+      "1": 31,
+      "8": 24,
+      "32": 0,
+      "128": 0,
+      "None": 0
+    }
+  },
+  {
+    "fields": 64,
+    "original_path_count": 65,
+    "tolerated_single_field_deletions": {
+      "0": 64,
+      "1": 63,
+      "8": 56,
+      "32": 32,
+      "128": 0,
+      "None": 0
+    }
+  },
+  {
+    "fields": 128,
+    "original_path_count": 129,
+    "tolerated_single_field_deletions": {
+      "0": 128,
+      "1": 127,
+      "8": 120,
+      "32": 96,
+      "128": 0,
+      "None": 0
+    }
+  }
+]

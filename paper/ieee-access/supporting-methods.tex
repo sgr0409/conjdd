@@ -1,0 +1,232 @@
+\section{Evidence, API and replay environment}
+This supplement supplies extended proofs and protocols for the principal panels. The 48 occurrence tasks test parsing with a BUG sentinel, not differential failures. Fixtures, contexts, operations and repeats are distinct, sometimes overlapping units. The artifact records their inputs, selectors, exclusions, configurations, and raw outcomes. 
+
+\subsection{Trace-aware API}
+\begin{figure}[H]
+\begin{minipage}{\columnwidth}\small
+\begin{verbatim}
+import json
+from conjdd.concrete import reduce_concrete
+from conjdd.source_audit import SourceAudit
+x = b'{"k":"BUG","k":"BUG"}'
+audit = SourceAudit('json', x)
+wanted = audit.original_pairs[1][0]
+def fidelity(raw, ids):
+    rows = audit.report(raw, ids)['rows']
+    return (audit.strict(raw, ids) and
+        any(r['original_key_span'] == wanted
+            for r in rows))
+def interesting(raw):
+    try:
+        return json.loads(raw).get('k')=='BUG'
+    except (ValueError, AttributeError):
+        return False
+r = reduce_concrete(x, 'json', interesting,
+    origin_constraint=fidelity,
+    recursive_pairs=True)
+assert r['data'] == b'{"k":"BUG"}'
+assert fidelity(r['data'],r['byte_origins'])
+\end{verbatim}
+\end{minipage}
+\caption{Selecting an original occurrence through the Python API. Source spans are half-open original byte offsets; the audit must receive the producer's actual offsets.}
+\label{fig:api-selection}
+\end{figure}
+
+\subsection{Environment and commands}
+The primary consumers are PyYAML, Ruby Psych and js-yaml 4.3.2; Python tomllib, tomlrb 2.0.4 and smol-toml 1.9.0; and the three languages' JSON implementations. The artifact pins package/runtime versions and distribution hashes. Its README gives installation, recorded-evidence reanalysis, fresh Python replay, complete external-runtime generation and paper-regeneration commands. The tested Linux ARM64 container rebuilds native regression targets and replays Python checks offline under two CPU cores and 1\,GiB memory; full external-runtime searches use their declared environments.
+
+From the extracted software root, run \path{scripts/reproduce.py} with \texttt{--paper ../paper} for fresh Python replay and paper regeneration. The two certificate entry points are \path{scripts/verify_provenance_artifact.py} and \path{scripts/verify_reduction_certificates.py}, with \texttt{PYTHONPATH=src}. The standalone source ZIP contains the IEEE assets and both documents; compile the main article before the supplement so its imported labels resolve. Archived measurements remain reproducible without being promoted to principal evidence.
+
+\section{Extended contract proofs}
+\label{sup:proofs}
+The admissibility contract uses an origin relation supplied by the producer. Its verification obligations are trace soundness, preservation of the stated reference identities, enforcement of the requested source constraint and a certificate for the exact committed state. The following conditional arguments establish these obligations separately, allowing a reducer adapter to reuse the contract when it supplies a trustworthy trace.
+
+\textbf{Definition 1 (deletion trace and selected witness).}
+For the byte alphabet $\Sigma=\{0,\ldots,255\}$, let $x_0\in\Sigma^n$ be the original byte string and $x\in\Sigma^\ell$ a candidate with $0\le\ell\le n$. A deletion trace is a strictly increasing sequence $I=(i_0,\ldots,i_{\ell-1})$ of original offsets in $[0,n)$, with $x[j]=x_0[i_j]$ for each $0\le j<\ell$. A selected original interval $W=[a,b)$, $0\le a<b\le n$, is preserved intact if some consecutive subsequence of $I$ equals $(a,a+1,\ldots,b-1)$. Multiple required witnesses use a conjunction of these conditions. A recognized key occurrence additionally requires that its complete current CST span maps to its original key interval. Association and parent conditions refer to the selected grammar's original value region and parent-key interval; they do not follow from byte ancestry alone. Region association for an implicit YAML collection is weaker than reference-edge identity.
+
+\textbf{Proposition 1 (deletion-trace soundness).}
+Starting with $I=(0,\ldots,n-1)$, every sequence of the implemented pair, token and byte deletions has a deletion trace. \emph{Proof.} Each edit selects a subsequence $J$ of current positions and emits $x[J]$ together with $I[J]$. A subsequence of a strictly increasing in-range sequence remains strictly increasing and in range; pointwise substitution gives $x[J][t]=x_0[I[J][t]]$. Induction establishes the result for any finite sequence. This includes composing Picireny's original token offsets with a byte finish. Witness retention is \emph{not} established by this construction: the callback must reject every candidate failing the interval condition. The strict audit validates trace reconstruction and rejects offsets that are out of range, incorrectly ordered or inconsistent with the candidate bytes. Correct attribution additionally depends on the producer generating trustworthy provenance traces.\hfill$\square$
+
+\textbf{Definition 2 (reference invariants).}
+Let $V_0,E_0$ be the immutable original node and edge identifiers. Each edge $e\in E_0$ records $(k_e,c_e,p_e)$, its key, child UID and original parent UID. For a retained reference tree require unique node UIDs in $V_0$, unique edge UIDs in $E_0$, unchanged $(k_e,c_e)$ for each retained edge, and unchanged node kind and scalar runtime type. The optional stronger parent invariant requires every retained node's immediate parent UID to equal its original parent UID. This is not a requirement to preserve list indices or scalar values.
+
+\textbf{Proposition 2 (reference invariants by construction).}
+The enabled tree operators preserve node/edge membership, uniqueness, edge binding, and scalar type; with hoisting disabled they also preserve immediate parents. \emph{Proof.} Mapping/list deletion and retained-subsequence selection only remove whole edges or nodes. Recursive rebuilding copies existing UIDs without duplicating a subtree. Scalar shrinking replaces a value at its own UID: strings remain strings, and numeric candidates are parsed using the original numeric type, with booleans excluded. Reflow changes only a string's contents. Collision-free hoisting moves existing child edges to an ancestor mapping without altering their keys or child UIDs, but can change their immediate parents. Thus hoisting preserves the first properties and is deliberately excluded from the parent claim. Induction over committed edits proves the stated invariants. These are properties of the specified operators on supported immutable tree states, not of arbitrary caller-supplied mutated states.\hfill$\square$
+
+\textbf{Proposition 3 (conditional local certificate).}
+Let $N(u)$ be the finite enabled structural, scalar-window and numeric-window neighborhood of the committed state $u$, or all single-byte deletions for a concrete result. If the final pass tests every $v\in N(u)$, none satisfies $\phi_r(v)$, and no budget expires, $u$ is locally irreducible in that neighborhood. \emph{Proof.} Otherwise some $v\in N(u)$ satisfies $\phi_r$, contradicting its completed negative test. This requires a total deterministic predicate, fixed renderer, consumers, fidelity constraint, and external context. Byte-caching consumer observations is compatible with this argument; byte-caching the full trace-dependent $\phi$ is not. In the latter case two equal byte strings with different traces can reuse opposite fidelity decisions. The artifact exercises both traces and a deliberately unsafe full-predicate cache. A certificate belongs to the tested committed state, not another best-observed output, global minimum or failure mechanism.\hfill$\square$
+
+\emph{Construction, checking and observation.} Proposition~2 concerns the internal reference tree. Transfer to original source requires an unambiguous validated source-to-reference bridge; transfer to rendered consumer types additionally requires that consumer's decoding to preserve the relevant types for the tested candidate. Neither follows from initial render stability. The 96 bridge cases and 720 consumer-type checks validate these conditions on the measured inputs and renderers. Exact source witnesses and required recognized associations are enforced by callbacks; unparseable fragments or alias-dependent value types remain unknown and are rejected by the strict audit. The YAML audit restores the CST value's indentation column before standalone fragment decoding. Adversarial identity, binding, type and trace checks test conformance to these construction arguments.
+
+\textbf{Proposition 4 (cache-key congruence).}
+For a fixed deterministic context $c$, let $P_c(s)$ be admissibility of producer state $s$ and $k_c(s)$ a memoization key. Reusing Boolean outcomes by that key is sound for all evaluation histories if and only if
+\[
+ k_c(s)=k_c(t)\ \Longrightarrow\ P_c(s)=P_c(t).
+\]
+\emph{Proof.} Sufficiency follows because any previously stored value for a key equals the required value of every state with that key. For necessity, evaluate first $s$ and then $t$ with the same key but opposite admissibility; reuse necessarily returns the wrong second decision. This standard memoization congruence obligation determines which reduction observations can share a cache entry. For $k(s)=r(s)$, a witness with identical candidate bytes but different source origins falsifies congruence of the full predicate. Caching only deterministic consumer observations remains valid. An exact tuple including fixed context, original-input identity, candidate bytes and all fidelity-relevant trace data is sufficient when these determine $P_c$; other callback dependencies must also be fixed or included.\hfill$\square$
+
+\textbf{Proposition 5 (conditional representation transfer).}
+Let $B$ map each claimed original source occurrence injectively to its reference UID/edge, preserving the claimed original type and parent relation. For a candidate state $u$ and consumer $C$, let $A_{C,u}$ align the claimed retained reference units injectively with units in $C(r(u))$. Suppose $A_{C,u}$ preserves the claimed edge binding and runtime types, and parents when that property is required. Then an invariant of those retained reference units transfers to the corresponding original-source/consumer units through $B$ and $A_{C,u}$. \emph{Proof.} For each claimed occurrence, injectivity identifies a unique reference unit and a unique decoded consumer unit. Substitute the preserved node/edge, type and, if required, parent relations along these two mappings; each required equality is preserved by composition. No assertion is obtained for units outside the mappings' domains. Duplicate paths, aliases or decoding changes that prevent these premises require abstention. Initial stability alone does not establish $A_{C,u}$ for later candidates; pointwise checks may establish it on the measured candidate instead of assuming all future renderings satisfy it. The source-anchored JSON bridge checks unique CST paths and typed identities but still subjects every emitted candidate to the consumer oracle.\hfill$\square$
+
+\subsection{Resource bounds and implementation costs}
+\label{sup:complexity}
+Let $n$ be source bytes, $v$ reference nodes/edges, $h$ depth, $q$ predicate requests, $a$ constraint attempts, and $T(x)$ consumer cost. A deletion trace is $O(n)$ storage; copying/materializing a candidate is $O(n)$ in the worst case. Whole-process memory additionally includes CSTs, source buffers, caches and transient copies; it is measured separately from trace storage.
+
+Origin construction stores full paths, so its worst-case time and space include $O(vh)$, not just $O(v)$. A canonical immutable tree update/render can visit $O(v+n)$ data. The source-anchored unchanged-subtree comparisons can revisit nested subtrees, up to $O((v+n)h)$ without structural-fingerprint memoization. The baseline eagerly materializes $O(v)$ structural candidates, with up to $O(v^2)$ retained structure/pointers. Hierarchical sorting still materializes its candidate list. A source audit costs grammar parsing plus fragment decoding: with nested overlapping value regions, the total fragment size can reach $O(nh)$, in addition to the parser's own cost. Thus no universal linear-time guarantee is asserted for arbitrary YAML inputs.
+
+A final tree neighborhood contains structural edits plus $O(wL)$ scalar-window candidates for total scalar spelling length $L$ and configured window $w$; each may incur update/render, constraint and consumer work. A concrete byte certificate tests $n'$ neighbors for final length $n'$, potentially $O(n'^2)$ materialization plus the sum of constraint and consumer costs. General ddmin can use quadratic tests in its units; no logarithmic worst-case bound is claimed. Overall accounting therefore reports $q$, $a$, actual invocations, cache hits and verification work separately rather than treating consumer execution costs as constant. Caching up to $u$ distinct byte strings/decoded observations adds their total retained size. Accepted-edit histories and full paths also remain in memory. Section~\mainref{sec:scalability} measures these bounds' practical consequences, including timeouts and incomplete verification.
+
+\section{Representation and discovery protocols}
+For each accepted reference, canonical output is re-decoded and compared using an exact typed representation that distinguishes list/tuple and set/map objects, float bits and key order, and rejects unsupported graphs. A witness pair preserves that tree while changing the multi-consumer signature; the 158-pair count is reference-specific. Baseline and extended configurations search their declared profiles with fixed reference/renderer choices within each reduction. Source anchoring instead validates unique source paths and retains original lexical slices. A source bridge is needed when reference identities support claims about the original source. Reference-only reduction and direct byte-offset witnesses do not require that bridge.
+
+Full-grid timing enumerates all profiles on 180 inputs even after first success. Grids start fresh workers and empty caches; order alternates by input. Timing includes baseline/reference observations, rendering, consumer calls and exact-tree checks, and excludes worker shutdown and reducer search. First-success measurements are separate. Table~\ref{tab:discovery-cost} reports this single paired pass; duplicate rendering attempts and failures remain counted.
+
+\begin{table}[t]\centering\small
+\caption{Full-grid discovery under the same reason/reference contract on 180 inputs. Parser invocations include baseline and validation; profile attempts include duplicate renderings and failures.}
+\label{tab:discovery-cost}
+\begin{tabular}{@{}lrrrrr@{}}\toprule Grid & Applicable & Median ms & Total s & Profile attempts & Parser invocations\\\midrule
+Baseline & 17/180 & 66.44 & 12.32 & 2256 & 2019\\
+Extended & 26/180 & 74.48 & 14.14 & 19944 & 10371\\
+\bottomrule\end{tabular}\end{table}
+
+\subsection{Native-parser features and failure-stage accounting}
+Table~\mainref{tab:format-applicability} separates contract availability from successful shrinking. Native-parser/CST inspection records overlapping source features: there are 12/15/28 error-containing CSTs in JSON/YAML/TOML, respectively; five YAML inputs contain alias events. No duplicate mapping keys are detected in the supported decoded source scans of this fixed disagreement cohort. The later native-parser and feature-traversal check records failures on 18 JSON, 72 YAML and 34 TOML inputs. These 124 failures include one JSON input that decodes successfully but raises a \texttt{RecursionError} during recursive numeric-feature traversal: \path{i_structure_500_nested_arrays.json}. The earlier Python-reference count of 123 rejections comprises 17 JSON, 72 YAML and 34 TOML inputs. The two totals therefore measure different stages; the later record labels both kinds of failure as \texttt{native\_decode\_error}. These counts do not imply that every consumer rejects. The feature traversal detects numeric values in six JSON, seven YAML and one TOML input. Feature co-occurrence does not establish which construct caused the disagreement or rendering failure. The earlier attempt-level status, partition and reference-tree analysis supplies the observable failure-stage evidence. General recovery for aliases, malformed trees and rejected native representations remains unsupported.
+
+\section{Regression witnesses and diagnostic interpretation}
+The supporting catalog identifies six mechanisms in js-yaml and fastjsonschema: extra flow commas (321), tab indentation (80), prototype-key assignment (164), empty-anchor binding (301), trailing numeric underscores (335), and Boolean/number equality in const validation~\cite{jsyamlfixes,fastschemafixes}. Pinned YAML pairs are 3.14.1/4.1.0, except 3.8.2/3.8.3 for underscores; schema versions are 2.21.2/2.22.0. Twenty-eight context/compound inputs exercise these mechanisms; four null-byte candidates fail eligibility and remain excluded in the artifact. Checks use the upstream expected behavior and the specified trigger or pinned loader site.
+
+Two further mechanisms are invalid block mapping in js-yaml issue 418 and empty-schema code generation in fastjsonschema~\cite{jsyaml418,fastschemafixes}; eight YAML and twelve schema inputs include contexts, with the schema constructs sharing one mechanism. Together with the five mechanisms in the main article's three-project panel, the catalog covers thirteen project-specific mechanisms in five projects. Contexts are counted as inputs.
+
+\subsection{Path caps and retained diagnostics}
+The optional path cap limits how many differing paths are recorded; increasing it does not establish causal precision. In the 128-field Boolean-const stress input, a 32-path guard allows deletion of 96 fields while the unlimited guard notices each deletion. Unlimited paths also admit four compound tab-indentation cases contracting to the extra-comma mechanism: partitions and complete paths/types coincide, while reasons and loader sites distinguish these documented triggers. The main article's accepting MarkupSafe counterexample shows why retaining the normalized reason remains a separate observation from preserving a specified mechanism witness.
+
+\subsection{Mutation labels and metrics}
+The 459-candidate panel is generated before reducer selection by all single-byte and adjacent-two-byte deletions plus seeded masks of four documented inputs. Documented trigger criteria and discrepancy observations label 441 candidates; 18 remain unknown. A candidate without the original discrepancy is negative. Positive labels use the opening-CRLF, empty-table or third-release markup witness; ambiguous mechanism classifications remain unknown. Package-level Python coverage excludes native extensions.
+
+Partition already rejects 308/310 negatives, all labeled negative because the original discrepancy is absent. The remaining two negatives retain that signal and are admitted by the path/reason guards; coverage rejects both while losing 85/131 positives. The metrics therefore characterize witness retention and incremental filtering on this panel. Specificity is $1-\mathrm{FPR}$ on negative labels, and recall is $1-\mathrm{FNR}$ on positive labels. Hierarchical intervals resample project, mechanism and candidate groups within the stated two-project/four-mechanism design.
+
+\begin{table}[htbp]\centering\small
+\caption{Diagnostic metrics on known mutation labels. Hierarchical recall intervals resample project, then mechanism, then candidate; only two projects and four mechanisms are available.}
+\begin{tabular}{@{}lrrrrl@{}}\toprule Signal & Specificity & FPR & FNR & Recall & Hierarchical interval\\\midrule
+Partition & 0.994 & 0.006 & 0.000 & 1.000 & [1.000,1.000]\\
+Paths & 0.994 & 0.006 & 0.015 & 0.985 & [0.643,1.000]\\
+Reason & 0.994 & 0.006 & 0.015 & 0.985 & [0.643,1.000]\\
+Site & 0.994 & 0.006 & 0.015 & 0.985 & [0.643,1.000]\\
+Coverage & 1.000 & 0.000 & 0.649 & 0.351 & [0.200,0.878]\\
+Combined & 1.000 & 0.000 & 0.649 & 0.351 & [0.200,0.878]\\
+\bottomrule\end{tabular}\end{table}
+
+\section{Observation-policy sensitivity}
+The fixed 180-input benchmark uses canonical value equality and rejection flags, folding Python exceptions and worker-reported errors/crashes/timeouts into rejection. Integral numeric values use the declared decimal encoding range, other finite floats use bits, mapping keys normalize to sorted strings and temporal objects share one tag. Accepted deeply nested canonical values share the depth sentinel. The source and worker implementations specify the exact limits.
+
+The separate policy sweep uses the detailed worker statuses on all 1,497 inputs. Wire-strict preserves represented numeric tags/bits; semantic normalization can equate integers and integral floats; relaxed normalization also merges some key and temporal representations. Tuple/list and set/map distinctions can already be lost in the wire encoding; exact reference checks use a separate representation. Table~\ref{tab:policies} gives the disagreement and Python-render-stability counts under these declared policies. Across 4,491 input/policy classifications, 43 unexpected Ruby TOML API exceptions and two resource-exhaustion outcomes are retained as explicit statuses. The policies define different observable questions; their cohorts are not substituted for the fixed 180 inputs.
+
+\begin{table}[t]
+\centering\small
+\caption{Policy sensitivity on all 1,497 inputs. Each cell is disagreement count / Python-reference render-stable count. Operational failures are distinguished in every policy.}
+\label{tab:policies}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule Policy & YAML (402) & TOML (777) & JSON (318) & Total disagreements\\\midrule
+
+Wire-strict & 133 / 32 & 181 / 114 & 77 / 48 & 391\\
+Semantic & 109 / 5 & 69 / 4 & 40 / 16 & 218\\
+Relaxed & 107 / 3 & 66 / 1 & 40 / 16 & 213\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Published reducers and constraint-matched controls}
+The equal-budget panel runs Hybrid, CST-K and Picireny 21.8 HDD* on the same 180 inputs with 6,000 predicate requests and empty per-method caches. A lossless Tree-sitter adapter exposes original offsets without changing the published core. Signature and vocabulary are shared; on the 160 fallback inputs, recognized-key-span constraints also match. The 20 reference-tree cases retain their different producer contract. Picireny+bytes uses its remaining budget for byte finishing.
+
+Outputs here are the shortest observed valid candidates, including tested candidates not committed by the search. Final validation is outside every method's budget; a certificate for a different committed state is not transferred. Search timing includes adapter and constraint work; reference discovery is shared setup. All 720 runs return valid outputs without budget exhaustion or tool errors. Table~\ref{tab:equal-tools} retains both the whole cohort and the common-contract fallback comparison.
+
+\begin{table}[t]\centering\small
+\caption{Equal-budget comparison of the best observed outputs. W/T/L is Hybrid's smaller/equal/larger output count. All methods retain the observable predicate; all 160 fallback runs use the same source-key-span constraint.}
+\label{tab:equal-tools}\begin{tabular}{@{}lrrrrr@{}}\toprule Method & Valid / 180 & Median bytes & Median requests & W/T/L all 180 & W/T/L fallback 160\\\midrule
+Hybrid & 180 & 6 & 34 & 0/180/0 & 0/160/0\\
+CST-K & 180 & 6 & 40 & 2/175/3 & 0/160/0\\
+Picireny & 180 & 8 & 51.5 & 91/41/48 & 88/39/33\\
+Picireny+bytes & 180 & 5 & 81.5 & 1/115/64 & 1/113/46\\
+\bottomrule\end{tabular}\end{table}
+
+\subsection{Complete fixed-cohort controls}
+The eight-configuration panel shares the original signature. Flat-K, Flat-KR, CST-K, Hybrid, and Guarded explicitly check vocabulary; Token does not. Tree and HDD-RS retain reference keys through their operators, and their 20 applicable outputs pass the post-hoc vocabulary check. Flat-KR isolates the renderer-image restriction; Tree and HDD-RS share the renderer/scalar engine and differ in structural schedule/hoisting. Results are conditional on applicability. CST-K's recognized-span guarantee remains meaningful with error nodes but leaves unrecognized associations unverified.
+
+\begin{table}[t]
+\centering\small
+\caption{Fixed 180-disagreement cohort. Size and request medians are conditional on applicability. Proxy means the optional diagnostic/path observable, not verified cause. All applicable results preserve the target recorded signature.}
+\label{tab:matched}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule Method & Applicable & Key vocabulary & Median bytes & Median requests & Proxy retained & Certified\\\midrule
+
+Flat-K & 180 & 180 & 7 & 40.5 & 76 & 180\\
+Flat-KR & 20 & 20 & 10 & 6.5 & 19 & 20\\
+Token & 180 & 119 & 5 & 40 & 54 & 180\\
+CST-K & 180 & 180 & 6 & 39 & 82 & 180\\
+Tree & 20 & 20 & 10 & 12 & 18 & 20\\
+HDD-RS & 20 & 20 & 10 & 13.5 & 18 & 20\\
+Hybrid & 180 & 180 & 6 & 33 & 83 & 180\\
+Guarded & 180 & 180 & 12 & 62.5 & 180 & 180\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Perses and GTR path/type integration}
+The 14-task panel uses a common sentinel/path/native-type predicate and 256 requests, with remaining-budget byte finishing. GTR retains internal configuration caches; Perses query, edit and pass caches are disabled. The same native YAML parser evaluates the candidate, but GTR emits YAML-compatible JSON and Perses uses Jackson YAML, so reachable renderings differ. Timings include external process startup where present, and comparable process-tree memory was not collected. This path/type contract is separate from the duplicate-occurrence contract; all outputs satisfy their declared predicate, with caps and byte-certificate counts retained below.
+
+\begin{table}[htbp]\centering\small
+\caption{Fourteen controlled/carrier tasks under the path/type contract, not the occurrence contract. Medians are descriptive; no cross-process algorithm-speed ranking is supported.}
+\begin{tabular}{@{}lrrrrr@{}}\toprule Tool & Valid & Capped & Median bytes & Median s & Byte certificates\\\midrule
+Perses & 14 & 2 & 9 & 1.459 & 12\\
+GTR & 14 & 0 & 12 & 0.174 & 14\\
+CST-path & 14 & 8 & 56 & 0.025 & 6\\
+Picireny & 14 & 3 & 12.5 & 0.011 & 11\\
+Tree & 14 & 2 & 7 & 0.006 & 12\\
+\bottomrule\end{tabular}\end{table}
+
+\section{Cold execution and bounded resources}
+The cold-process study selects 36 size-stratified inputs (12 per format), runs Flat-K, CST-K, and Hybrid twice with rotated order, and uses a 1,000-request budget: 216 valid results with ten capped searches. Timings include interpreter/import startup, workers, discovery, validation, completed shutdown and monitoring. RSS is sampled every 3\,ms over parent and descendants and can double-count shared pages. Repetitions are aggregated within input before paired bootstrap resampling.
+
+Across case medians, Flat-K/CST-K/Hybrid take 116.1/116.0/124.2\,ms with RSS 92.1/92.5/162.4\,MB. The paired Hybrid/CST-K time ratio is 1.071 with interval [1.037,1.090]. This describes the measured cold configuration; size and request differences are assessed separately in the main article.
+
+\subsection{Timeout-aware scalability accounting}
+The main article's 41 carriers and six configurations use three repeats, a 64-request base budget and a five-second process limit. Time/RSS medians condition on completed applicable runs. Restricted mean time charges each hard timeout five seconds and excludes abstentions; it is not uncensored completion time. Parent process timing includes startup where recorded. A budget-capped valid return is process-complete but uncertified. No intermediate best state was recorded before hard termination.
+
+\begin{table}[htbp]\centering\scriptsize
+\caption{Base-budget process results by input-size stratum. Each entry is applicable completed / attempts; timeout count; restricted mean seconds (excluding abstentions).}
+\label{tab:timeout-aware}
+\begin{tabular}{@{}lrrrr@{}}\toprule Mode & $<2$ KiB & 2--32 KiB & 32--256 KiB & $\ge256$ KiB\\\midrule
+CST-K & 96/96; 0; 0.060 & 15/15; 0; 0.176 & 6/6; 0; 0.174 & 6/6; 0; 1.100\\
+Flat-K & 96/96; 0; 0.050 & 15/15; 0; 0.132 & 6/6; 0; 0.143 & 6/6; 0; 0.767\\
+Hybrid & 96/96; 0; 0.113 & 15/15; 0; 0.287 & 6/6; 0; 0.204 & 6/6; 0; 1.314\\
+Picireny-source & 93/96; 3; 0.354 & 12/15; 3; 1.235 & 6/6; 0; 1.516 & 0/6; 6; 5.000\\
+Strict-source & 96/96; 0; 0.305 & 12/15; 3; 1.632 & 3/6; 3; 3.199 & 0/6; 6; 5.000\\
+Tree & 75/96; 0; 0.054 & 15/15; 0; 0.288 & 6/6; 0; 0.209 & 6/6; 0; 1.301\\
+\bottomrule\end{tabular}\end{table}
+
+\subsection{Scalability memory and verification cost}
+RSS medians collapse process repeats within input and condition on applicable completed cases. Verification medians cover completed certified runs, with repeats retained as descriptive observations rather than independent inputs. RSS covers the isolated Python process, not the cold study's summed process tree; timeout RSS samples are lower bounds and are not included as completed-run peaks. Byte verification is included in the end-to-end timing and must not be added to it again. Per-input sizes, distributions and censored runs remain in the artifact.
+\begin{table}[htbp]\centering\small
+\caption{Base-budget scalability memory and final-neighborhood replay time on completed cases. MiB is $2^{20}$ bytes; certificate scope is stated per configuration.}
+\begin{tabular}{@{}lrr@{}}\toprule Configuration & Median RSS MiB & Median verification ms\\\midrule
+Flat-K & 31.12 & 0.005\\
+CST-K & 31.28 & 0.019\\
+Strict-source & 31.39 & 1.831\\
+Tree & 31.11 & 0.237\\
+Hybrid & 31.11 & 0.244\\
+Picireny-source & 41.78 & 0.379\\
+\bottomrule\end{tabular}\end{table}
+
+\section{Certificate replay and operational conditions}
+\label{sup:verification}
+For Table~\mainref{tab:expanded-occurrence}, \path{scripts/verify_provenance_artifact.py} reconstructs 144 outputs from Pair-source, Picireny-source and Picireny-source+bytes and checks 2,508 single-byte neighbors for 96 byte certificates. The separate \path{scripts/verify_reduction_certificates.py} reconstructs 48 ProbDD+bytes (ported) outputs and checks 48 certificates against 1,984 deletions. Thus 48 source tasks yield 192 configuration/task outputs and 144 certificates. Reconstructed traces, retained intervals and the declared predicate are checked for each output.
+
+The finite 24-task verifier enumerates all 32,640 task/state combinations from four byte sources, including empty subsequences. It recomputes global optima and local neighbors without importing either search implementation. General conformance checks separately test corrupted UIDs, bindings, types and traces, 44 final tree neighbors, 79 generated neighbors, context-sensitive cache keys and uncertified cap states. Source association trusts the declared audit; tree replay shares its enabled-neighbor generator.
+
+\subsection{Completed verdicts and execution failures}
+The standard search evaluates a configured Boolean predicate. Concrete certification exhausts single-byte deletions; tree certification retests its final enabled neighborhood. Request/constraint exhaustion or the concrete cooperative deadline raises the budget signal and returns a capped result with \texttt{certified=False}. Unsupported renderer candidates handled by the declared predicate are inadmissible in that configured domain. An uncaught consumer exception interrupts the call rather than completing a certificate.
+
+The fixed benchmark's consumer wrapper instead converts worker errors, crashes and response timeouts into the same rejection value used for parser rejection. A resulting Boolean may therefore affect acceptance or rejection of a neighbor without exposing the operational cause. Its local label is over this coarse configured predicate; interpreting it as the formal deterministic certificate requires reliable, repeatable verdicts. Completion alone does not attest that every underlying consumer call was failure-free. The artifact's in-process source-neighbor replays provide a separate check of those declared source predicates.
+
+\subsection{Repeated-observation mode}
+The optional wrapper repeats uncached evaluations, checks fixed caller context and aborts on reported timeout/memory failures or changed observations. It returns no deterministic certificate, including when repeated observations agree. In 24 nonzero-flip synthetic trials, the unchecked path issues 14 certificates contradicted by fresh 50-observation checks. This supports using observed stability as an operational check while retaining determinism as a formal premise.

@@ -1,0 +1,2606 @@
+[
+  {
+    "name": "empty-if-0",
+    "domain": "schema",
+    "mechanism": "empty-subschema-code-generation",
+    "source": "https://github.com/horejsek/python-fastjsonschema/blob/v2.22.0/CHANGELOG.txt",
+    "original_b64": "eyJzY2hlbWEiOiB7ImlmIjoge30sICJ0aGVuIjogeyJjb25zdCI6IDF9LCAiZWxzZSI6IHsiY29uc3QiOiAyfX0sICJpbnN0YW5jZSI6IDIsICJwYWRkaW5nIjogIiJ9",
+    "initial_outcomes": [
+      {
+        "status": "crash",
+        "error_class": "IndentationError",
+        "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+      },
+      {
+        "status": "reject",
+        "error_class": "JsonSchemaValueException",
+        "message": "data must be same as const definition: 1"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "{\"schema\":{\"if\":{},\"then\":{\"const\":1},\"else\":{\"const\":2}},\"instance\":2,\"padding\":\"\"}",
+        "calls": 441,
+        "seconds": 0.027124332962557673,
+        "capped": false,
+        "certified": true,
+        "chars": 84,
+        "bytes": 84,
+        "constraint_attempts": 721,
+        "fidelity_rejections": 280,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 8,
+          "original_keys": 8
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiaWYiOnt9LCJ0aGVuIjp7ImNvbnN0IjoxfSwiZWxzZSI6eyJjb25zdCI6Mn19LCJpbnN0YW5jZSI6MiwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+          },
+          {
+            "status": "reject",
+            "error_class": "JsonSchemaValueException",
+            "message": "data must be same as const definition: 1"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"schema\":{\"if\":{},\"then\":{\"const\":1},\"else\":{\"const\":2}},\"instance\":2,\"padding\":\"\"}",
+        "calls": 441,
+        "seconds": 0.025223542004823685,
+        "capped": false,
+        "certified": true,
+        "chars": 84,
+        "bytes": 84,
+        "constraint_attempts": 721,
+        "fidelity_rejections": 280,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 8,
+          "original_keys": 8
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiaWYiOnt9LCJ0aGVuIjp7ImNvbnN0IjoxfSwiZWxzZSI6eyJjb25zdCI6Mn19LCJpbnN0YW5jZSI6MiwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+          },
+          {
+            "status": "reject",
+            "error_class": "JsonSchemaValueException",
+            "message": "data must be same as const definition: 1"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"schema\":{\"if\":{},\"then\":{\"const\":1},\"else\":{\"const\":2}},\"instance\":2,\"padding\":\"\"}",
+        "calls": 441,
+        "seconds": 0.023543208022601902,
+        "capped": false,
+        "certified": true,
+        "chars": 84,
+        "bytes": 84,
+        "constraint_attempts": 721,
+        "fidelity_rejections": 280,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 8,
+          "original_keys": 8
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiaWYiOnt9LCJ0aGVuIjp7ImNvbnN0IjoxfSwiZWxzZSI6eyJjb25zdCI6Mn19LCJpbnN0YW5jZSI6MiwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+          },
+          {
+            "status": "reject",
+            "error_class": "JsonSchemaValueException",
+            "message": "data must be same as const definition: 1"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "empty-propertyNames-0",
+    "domain": "schema",
+    "mechanism": "empty-subschema-code-generation",
+    "source": "https://github.com/horejsek/python-fastjsonschema/blob/v2.22.0/CHANGELOG.txt",
+    "original_b64": "eyJzY2hlbWEiOiB7InByb3BlcnR5TmFtZXMiOiB7fX0sICJpbnN0YW5jZSI6IHsiYSI6IDB9LCAicGFkZGluZyI6ICIifQ==",
+    "initial_outcomes": [
+      {
+        "status": "crash",
+        "error_class": "IndentationError",
+        "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+      },
+      {
+        "status": "accept",
+        "value": "{\"a\": 0}"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "{\"schema\":{\"propertyNames\":{}},\"instance\":{\"a\":0},\"padding\":\"\"}",
+        "calls": 253,
+        "seconds": 0.010475791990756989,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 405,
+        "fidelity_rejections": 152,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 5
+        },
+        "result_b64": "eyJzY2hlbWEiOnsicHJvcGVydHlOYW1lcyI6e319LCJpbnN0YW5jZSI6eyJhIjowfSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 0}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"schema\":{\"propertyNames\":{}},\"instance\":{\"a\":0},\"padding\":\"\"}",
+        "calls": 253,
+        "seconds": 0.009009125002194196,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 405,
+        "fidelity_rejections": 152,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 5
+        },
+        "result_b64": "eyJzY2hlbWEiOnsicHJvcGVydHlOYW1lcyI6e319LCJpbnN0YW5jZSI6eyJhIjowfSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 0}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"schema\":{\"propertyNames\":{}},\"instance\":{\"a\":0},\"padding\":\"\"}",
+        "calls": 253,
+        "seconds": 0.008943790977355093,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 405,
+        "fidelity_rejections": 152,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 5
+        },
+        "result_b64": "eyJzY2hlbWEiOnsicHJvcGVydHlOYW1lcyI6e319LCJpbnN0YW5jZSI6eyJhIjowfSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 0}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "empty-dependencies-0",
+    "domain": "schema",
+    "mechanism": "empty-subschema-code-generation",
+    "source": "https://github.com/horejsek/python-fastjsonschema/blob/v2.22.0/CHANGELOG.txt",
+    "original_b64": "eyJzY2hlbWEiOiB7ImRlcGVuZGVuY2llcyI6IHsiYSI6IHt9fX0sICJpbnN0YW5jZSI6IHsiYSI6IDB9LCAicGFkZGluZyI6ICIifQ==",
+    "initial_outcomes": [
+      {
+        "status": "crash",
+        "error_class": "IndentationError",
+        "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+      },
+      {
+        "status": "accept",
+        "value": "{\"a\": 0}"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "{\"schema\":{\"dependencies\":{\"a\":{}}},\"instance\":{},\"padding\":\"\"}",
+        "calls": 260,
+        "seconds": 0.010557917004916817,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 418,
+        "fidelity_rejections": 158,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 6
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiZGVwZW5kZW5jaWVzIjp7ImEiOnt9fX0sImluc3RhbmNlIjp7fSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+          },
+          {
+            "status": "accept",
+            "value": "{}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"schema\":{\"dependencies\":{\"a\":{}}},\"instance\":{\"a\":0},\"padding\":\"\"}",
+        "calls": 323,
+        "seconds": 0.013606083986815065,
+        "capped": false,
+        "certified": true,
+        "chars": 68,
+        "bytes": 68,
+        "constraint_attempts": 496,
+        "fidelity_rejections": 173,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 6,
+          "original_keys": 6
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiZGVwZW5kZW5jaWVzIjp7ImEiOnt9fX0sImluc3RhbmNlIjp7ImEiOjB9LCJwYWRkaW5nIjoiIn0=",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 0}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"schema\":{\"dependencies\":{\"a\":{}}},\"instance\":{\"a\":0},\"padding\":\"\"}",
+        "calls": 323,
+        "seconds": 0.013093584042508155,
+        "capped": false,
+        "certified": true,
+        "chars": 68,
+        "bytes": 68,
+        "constraint_attempts": 496,
+        "fidelity_rejections": 173,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 6,
+          "original_keys": 6
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiZGVwZW5kZW5jaWVzIjp7ImEiOnt9fX0sImluc3RhbmNlIjp7ImEiOjB9LCJwYWRkaW5nIjoiIn0=",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 0}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "mapping-0-17",
+    "domain": "yaml",
+    "mechanism": "invalid-block-mapping",
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0418.js",
+    "original_b64": "IyBjb250ZXh0IDAKZm9vOiAiMSIgYmFyOiAiMiIK",
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":\"1\",\"bar\":\"2\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "reject",
+        "error_class": "YAMLException",
+        "message": "bad indentation of a mapping entry",
+        "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "foo: \"\"bar:",
+        "calls": 42,
+        "seconds": 0.006422957987524569,
+        "capped": false,
+        "certified": true,
+        "chars": 11,
+        "bytes": 11,
+        "constraint_attempts": 78,
+        "fidelity_rejections": 36,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjo=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "foo: \"\"bar: 2\"",
+        "calls": 56,
+        "seconds": 0.004605000023730099,
+        "capped": false,
+        "certified": true,
+        "chars": 14,
+        "bytes": 14,
+        "constraint_attempts": 99,
+        "fidelity_rejections": 43,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogMiI=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"2\\\"\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "foo: \"\"bar: 2\"",
+        "calls": 56,
+        "seconds": 0.0019132079905830324,
+        "capped": false,
+        "certified": true,
+        "chars": 14,
+        "bytes": 14,
+        "constraint_attempts": 99,
+        "fidelity_rejections": 43,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogMiI=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"2\\\"\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "mapping-0-24",
+    "domain": "yaml",
+    "mechanism": "invalid-block-mapping",
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0418.js",
+    "original_b64": "IyBjb250ZXh0IDAKZm9vOiAidGV4dCIgYmFyOiAib3RoZXIiCg==",
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":\"text\",\"bar\":\"other\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "reject",
+        "error_class": "YAMLException",
+        "message": "bad indentation of a mapping entry",
+        "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "foo: \"\"bar:",
+        "calls": 42,
+        "seconds": 0.0017748330137692392,
+        "capped": false,
+        "certified": true,
+        "chars": 11,
+        "bytes": 11,
+        "constraint_attempts": 78,
+        "fidelity_rejections": 36,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjo=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "foo: \"\"bar: h",
+        "calls": 67,
+        "seconds": 0.0060613329987972975,
+        "capped": false,
+        "certified": true,
+        "chars": 13,
+        "bytes": 13,
+        "constraint_attempts": 120,
+        "fidelity_rejections": 53,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogaA==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"h\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "foo: \"\"bar: h",
+        "calls": 67,
+        "seconds": 0.0022365410113707185,
+        "capped": false,
+        "certified": true,
+        "chars": 13,
+        "bytes": 13,
+        "constraint_attempts": 120,
+        "fidelity_rejections": 53,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogaA==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"h\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "empty-if-1",
+    "domain": "schema",
+    "mechanism": "empty-subschema-code-generation",
+    "source": "https://github.com/horejsek/python-fastjsonschema/blob/v2.22.0/CHANGELOG.txt",
+    "original_b64": "eyJzY2hlbWEiOiB7ImlmIjoge30sICJ0aGVuIjogeyJjb25zdCI6IDF9LCAiZWxzZSI6IHsiY29uc3QiOiAyfX0sICJpbnN0YW5jZSI6IDIsICJwYWRkaW5nIjogInh4eHh4eHh4eHgifQ==",
+    "initial_outcomes": [
+      {
+        "status": "crash",
+        "error_class": "IndentationError",
+        "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+      },
+      {
+        "status": "reject",
+        "error_class": "JsonSchemaValueException",
+        "message": "data must be same as const definition: 1"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "{\"schema\":{\"if\":{},\"then\":{\"const\":1},\"else\":{\"const\":2}},\"instance\":2,\"padding\":\"\"}",
+        "calls": 477,
+        "seconds": 0.02911358402343467,
+        "capped": false,
+        "certified": true,
+        "chars": 84,
+        "bytes": 84,
+        "constraint_attempts": 771,
+        "fidelity_rejections": 294,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 8,
+          "original_keys": 8
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiaWYiOnt9LCJ0aGVuIjp7ImNvbnN0IjoxfSwiZWxzZSI6eyJjb25zdCI6Mn19LCJpbnN0YW5jZSI6MiwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+          },
+          {
+            "status": "reject",
+            "error_class": "JsonSchemaValueException",
+            "message": "data must be same as const definition: 1"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"schema\":{\"if\":{},\"then\":{\"const\":1},\"else\":{\"const\":2}},\"instance\":2,\"padding\":\"\"}",
+        "calls": 477,
+        "seconds": 0.026734500017482787,
+        "capped": false,
+        "certified": true,
+        "chars": 84,
+        "bytes": 84,
+        "constraint_attempts": 771,
+        "fidelity_rejections": 294,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 8,
+          "original_keys": 8
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiaWYiOnt9LCJ0aGVuIjp7ImNvbnN0IjoxfSwiZWxzZSI6eyJjb25zdCI6Mn19LCJpbnN0YW5jZSI6MiwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+          },
+          {
+            "status": "reject",
+            "error_class": "JsonSchemaValueException",
+            "message": "data must be same as const definition: 1"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"schema\":{\"if\":{},\"then\":{\"const\":1},\"else\":{\"const\":2}},\"instance\":2,\"padding\":\"\"}",
+        "calls": 477,
+        "seconds": 0.026190000004135072,
+        "capped": false,
+        "certified": true,
+        "chars": 84,
+        "bytes": 84,
+        "constraint_attempts": 771,
+        "fidelity_rejections": 294,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 8,
+          "original_keys": 8
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiaWYiOnt9LCJ0aGVuIjp7ImNvbnN0IjoxfSwiZWxzZSI6eyJjb25zdCI6Mn19LCJpbnN0YW5jZSI6MiwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+          },
+          {
+            "status": "reject",
+            "error_class": "JsonSchemaValueException",
+            "message": "data must be same as const definition: 1"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "empty-propertyNames-1",
+    "domain": "schema",
+    "mechanism": "empty-subschema-code-generation",
+    "source": "https://github.com/horejsek/python-fastjsonschema/blob/v2.22.0/CHANGELOG.txt",
+    "original_b64": "eyJzY2hlbWEiOiB7InByb3BlcnR5TmFtZXMiOiB7fX0sICJpbnN0YW5jZSI6IHsiYSI6IDF9LCAicGFkZGluZyI6ICJ4eHh4eHh4eHh4In0=",
+    "initial_outcomes": [
+      {
+        "status": "crash",
+        "error_class": "IndentationError",
+        "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+      },
+      {
+        "status": "accept",
+        "value": "{\"a\": 1}"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "{\"schema\":{\"propertyNames\":{}},\"instance\":{\"a\":1},\"padding\":\"\"}",
+        "calls": 277,
+        "seconds": 0.011881667014677078,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 437,
+        "fidelity_rejections": 160,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 5
+        },
+        "result_b64": "eyJzY2hlbWEiOnsicHJvcGVydHlOYW1lcyI6e319LCJpbnN0YW5jZSI6eyJhIjoxfSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 1}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"schema\":{\"propertyNames\":{}},\"instance\":{\"a\":1},\"padding\":\"\"}",
+        "calls": 277,
+        "seconds": 0.009746499999891967,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 437,
+        "fidelity_rejections": 160,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 5
+        },
+        "result_b64": "eyJzY2hlbWEiOnsicHJvcGVydHlOYW1lcyI6e319LCJpbnN0YW5jZSI6eyJhIjoxfSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 1}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"schema\":{\"propertyNames\":{}},\"instance\":{\"a\":1},\"padding\":\"\"}",
+        "calls": 277,
+        "seconds": 0.01047745899995789,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 437,
+        "fidelity_rejections": 160,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 5
+        },
+        "result_b64": "eyJzY2hlbWEiOnsicHJvcGVydHlOYW1lcyI6e319LCJpbnN0YW5jZSI6eyJhIjoxfSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 1}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "empty-dependencies-1",
+    "domain": "schema",
+    "mechanism": "empty-subschema-code-generation",
+    "source": "https://github.com/horejsek/python-fastjsonschema/blob/v2.22.0/CHANGELOG.txt",
+    "original_b64": "eyJzY2hlbWEiOiB7ImRlcGVuZGVuY2llcyI6IHsiYSI6IHt9fX0sICJpbnN0YW5jZSI6IHsiYSI6IDF9LCAicGFkZGluZyI6ICJ4eHh4eHh4eHh4In0=",
+    "initial_outcomes": [
+      {
+        "status": "crash",
+        "error_class": "IndentationError",
+        "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+      },
+      {
+        "status": "accept",
+        "value": "{\"a\": 1}"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "{\"schema\":{\"dependencies\":{\"a\":{}}},\"instance\":{},\"padding\":\"\"}",
+        "calls": 285,
+        "seconds": 0.011810583004262298,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 451,
+        "fidelity_rejections": 166,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 6
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiZGVwZW5kZW5jaWVzIjp7ImEiOnt9fX0sImluc3RhbmNlIjp7fSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+          },
+          {
+            "status": "accept",
+            "value": "{}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"schema\":{\"dependencies\":{\"a\":{}}},\"instance\":{\"a\":1},\"padding\":\"\"}",
+        "calls": 352,
+        "seconds": 0.01575266703730449,
+        "capped": false,
+        "certified": true,
+        "chars": 68,
+        "bytes": 68,
+        "constraint_attempts": 534,
+        "fidelity_rejections": 182,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 6,
+          "original_keys": 6
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiZGVwZW5kZW5jaWVzIjp7ImEiOnt9fX0sImluc3RhbmNlIjp7ImEiOjF9LCJwYWRkaW5nIjoiIn0=",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 1}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"schema\":{\"dependencies\":{\"a\":{}}},\"instance\":{\"a\":1},\"padding\":\"\"}",
+        "calls": 352,
+        "seconds": 0.01382137497421354,
+        "capped": false,
+        "certified": true,
+        "chars": 68,
+        "bytes": 68,
+        "constraint_attempts": 534,
+        "fidelity_rejections": 182,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 6,
+          "original_keys": 6
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiZGVwZW5kZW5jaWVzIjp7ImEiOnt9fX0sImluc3RhbmNlIjp7ImEiOjF9LCJwYWRkaW5nIjoiIn0=",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 1}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "mapping-1-17",
+    "domain": "yaml",
+    "mechanism": "invalid-block-mapping",
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0418.js",
+    "original_b64": "IyBjb250ZXh0IDEKZm9vOiAiMSIgYmFyOiAiMiIK",
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":\"1\",\"bar\":\"2\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "reject",
+        "error_class": "YAMLException",
+        "message": "bad indentation of a mapping entry",
+        "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "foo: \"\"bar:",
+        "calls": 42,
+        "seconds": 0.0016126669943332672,
+        "capped": false,
+        "certified": true,
+        "chars": 11,
+        "bytes": 11,
+        "constraint_attempts": 78,
+        "fidelity_rejections": 36,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjo=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "foo: \"\"bar: 2\"",
+        "calls": 56,
+        "seconds": 0.0019222080009058118,
+        "capped": false,
+        "certified": true,
+        "chars": 14,
+        "bytes": 14,
+        "constraint_attempts": 99,
+        "fidelity_rejections": 43,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogMiI=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"2\\\"\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "foo: \"\"bar: 2\"",
+        "calls": 56,
+        "seconds": 0.0019243750139139593,
+        "capped": false,
+        "certified": true,
+        "chars": 14,
+        "bytes": 14,
+        "constraint_attempts": 99,
+        "fidelity_rejections": 43,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogMiI=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"2\\\"\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "mapping-1-24",
+    "domain": "yaml",
+    "mechanism": "invalid-block-mapping",
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0418.js",
+    "original_b64": "IyBjb250ZXh0IDEKZm9vOiAidGV4dCIgYmFyOiAib3RoZXIiCg==",
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":\"text\",\"bar\":\"other\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "reject",
+        "error_class": "YAMLException",
+        "message": "bad indentation of a mapping entry",
+        "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "foo: \"\"bar:",
+        "calls": 42,
+        "seconds": 0.0013260829728096724,
+        "capped": false,
+        "certified": true,
+        "chars": 11,
+        "bytes": 11,
+        "constraint_attempts": 78,
+        "fidelity_rejections": 36,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjo=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "foo: \"\"bar: h",
+        "calls": 67,
+        "seconds": 0.0020146670285612345,
+        "capped": false,
+        "certified": true,
+        "chars": 13,
+        "bytes": 13,
+        "constraint_attempts": 120,
+        "fidelity_rejections": 53,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogaA==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"h\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "foo: \"\"bar: h",
+        "calls": 67,
+        "seconds": 0.0023491670144721866,
+        "capped": false,
+        "certified": true,
+        "chars": 13,
+        "bytes": 13,
+        "constraint_attempts": 120,
+        "fidelity_rejections": 53,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogaA==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"h\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "empty-if-2",
+    "domain": "schema",
+    "mechanism": "empty-subschema-code-generation",
+    "source": "https://github.com/horejsek/python-fastjsonschema/blob/v2.22.0/CHANGELOG.txt",
+    "original_b64": "eyJzY2hlbWEiOiB7ImlmIjoge30sICJ0aGVuIjogeyJjb25zdCI6IDF9LCAiZWxzZSI6IHsiY29uc3QiOiAyfX0sICJpbnN0YW5jZSI6IDIsICJwYWRkaW5nIjogInh4eHh4eHh4eHh4eHh4eHh4eHh4In0=",
+    "initial_outcomes": [
+      {
+        "status": "crash",
+        "error_class": "IndentationError",
+        "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+      },
+      {
+        "status": "reject",
+        "error_class": "JsonSchemaValueException",
+        "message": "data must be same as const definition: 1"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "{\"schema\":{\"if\":{},\"then\":{\"const\":1},\"else\":{\"const\":2}},\"instance\":2,\"padding\":\"\"}",
+        "calls": 477,
+        "seconds": 0.028904334001708776,
+        "capped": false,
+        "certified": true,
+        "chars": 84,
+        "bytes": 84,
+        "constraint_attempts": 771,
+        "fidelity_rejections": 294,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 8,
+          "original_keys": 8
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiaWYiOnt9LCJ0aGVuIjp7ImNvbnN0IjoxfSwiZWxzZSI6eyJjb25zdCI6Mn19LCJpbnN0YW5jZSI6MiwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+          },
+          {
+            "status": "reject",
+            "error_class": "JsonSchemaValueException",
+            "message": "data must be same as const definition: 1"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"schema\":{\"if\":{},\"then\":{\"const\":1},\"else\":{\"const\":2}},\"instance\":2,\"padding\":\"\"}",
+        "calls": 477,
+        "seconds": 0.02615287498338148,
+        "capped": false,
+        "certified": true,
+        "chars": 84,
+        "bytes": 84,
+        "constraint_attempts": 771,
+        "fidelity_rejections": 294,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 8,
+          "original_keys": 8
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiaWYiOnt9LCJ0aGVuIjp7ImNvbnN0IjoxfSwiZWxzZSI6eyJjb25zdCI6Mn19LCJpbnN0YW5jZSI6MiwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+          },
+          {
+            "status": "reject",
+            "error_class": "JsonSchemaValueException",
+            "message": "data must be same as const definition: 1"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"schema\":{\"if\":{},\"then\":{\"const\":1},\"else\":{\"const\":2}},\"instance\":2,\"padding\":\"\"}",
+        "calls": 477,
+        "seconds": 0.028157834021840245,
+        "capped": false,
+        "certified": true,
+        "chars": 84,
+        "bytes": 84,
+        "constraint_attempts": 771,
+        "fidelity_rejections": 294,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 8,
+          "original_keys": 8
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiaWYiOnt9LCJ0aGVuIjp7ImNvbnN0IjoxfSwiZWxzZSI6eyJjb25zdCI6Mn19LCJpbnN0YW5jZSI6MiwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+          },
+          {
+            "status": "reject",
+            "error_class": "JsonSchemaValueException",
+            "message": "data must be same as const definition: 1"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "empty-propertyNames-2",
+    "domain": "schema",
+    "mechanism": "empty-subschema-code-generation",
+    "source": "https://github.com/horejsek/python-fastjsonschema/blob/v2.22.0/CHANGELOG.txt",
+    "original_b64": "eyJzY2hlbWEiOiB7InByb3BlcnR5TmFtZXMiOiB7fX0sICJpbnN0YW5jZSI6IHsiYSI6IDJ9LCAicGFkZGluZyI6ICJ4eHh4eHh4eHh4eHh4eHh4eHh4eCJ9",
+    "initial_outcomes": [
+      {
+        "status": "crash",
+        "error_class": "IndentationError",
+        "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+      },
+      {
+        "status": "accept",
+        "value": "{\"a\": 2}"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "{\"schema\":{\"propertyNames\":{}},\"instance\":{\"a\":2},\"padding\":\"\"}",
+        "calls": 277,
+        "seconds": 0.012040000001434237,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 437,
+        "fidelity_rejections": 160,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 5
+        },
+        "result_b64": "eyJzY2hlbWEiOnsicHJvcGVydHlOYW1lcyI6e319LCJpbnN0YW5jZSI6eyJhIjoyfSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 2}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"schema\":{\"propertyNames\":{}},\"instance\":{\"a\":2},\"padding\":\"\"}",
+        "calls": 277,
+        "seconds": 0.0098425000323914,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 437,
+        "fidelity_rejections": 160,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 5
+        },
+        "result_b64": "eyJzY2hlbWEiOnsicHJvcGVydHlOYW1lcyI6e319LCJpbnN0YW5jZSI6eyJhIjoyfSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 2}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"schema\":{\"propertyNames\":{}},\"instance\":{\"a\":2},\"padding\":\"\"}",
+        "calls": 277,
+        "seconds": 0.010322666028514504,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 437,
+        "fidelity_rejections": 160,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 5
+        },
+        "result_b64": "eyJzY2hlbWEiOnsicHJvcGVydHlOYW1lcyI6e319LCJpbnN0YW5jZSI6eyJhIjoyfSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 2}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "empty-dependencies-2",
+    "domain": "schema",
+    "mechanism": "empty-subschema-code-generation",
+    "source": "https://github.com/horejsek/python-fastjsonschema/blob/v2.22.0/CHANGELOG.txt",
+    "original_b64": "eyJzY2hlbWEiOiB7ImRlcGVuZGVuY2llcyI6IHsiYSI6IHt9fX0sICJpbnN0YW5jZSI6IHsiYSI6IDJ9LCAicGFkZGluZyI6ICJ4eHh4eHh4eHh4eHh4eHh4eHh4eCJ9",
+    "initial_outcomes": [
+      {
+        "status": "crash",
+        "error_class": "IndentationError",
+        "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+      },
+      {
+        "status": "accept",
+        "value": "{\"a\": 2}"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "{\"schema\":{\"dependencies\":{\"a\":{}}},\"instance\":{},\"padding\":\"\"}",
+        "calls": 285,
+        "seconds": 0.011676041991449893,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 451,
+        "fidelity_rejections": 166,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 6
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiZGVwZW5kZW5jaWVzIjp7ImEiOnt9fX0sImluc3RhbmNlIjp7fSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+          },
+          {
+            "status": "accept",
+            "value": "{}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"schema\":{\"dependencies\":{\"a\":{}}},\"instance\":{\"a\":2},\"padding\":\"\"}",
+        "calls": 352,
+        "seconds": 0.01543095801025629,
+        "capped": false,
+        "certified": true,
+        "chars": 68,
+        "bytes": 68,
+        "constraint_attempts": 534,
+        "fidelity_rejections": 182,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 6,
+          "original_keys": 6
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiZGVwZW5kZW5jaWVzIjp7ImEiOnt9fX0sImluc3RhbmNlIjp7ImEiOjJ9LCJwYWRkaW5nIjoiIn0=",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 2}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"schema\":{\"dependencies\":{\"a\":{}}},\"instance\":{\"a\":2},\"padding\":\"\"}",
+        "calls": 352,
+        "seconds": 0.014195708034094423,
+        "capped": false,
+        "certified": true,
+        "chars": 68,
+        "bytes": 68,
+        "constraint_attempts": 534,
+        "fidelity_rejections": 182,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 6,
+          "original_keys": 6
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiZGVwZW5kZW5jaWVzIjp7ImEiOnt9fX0sImluc3RhbmNlIjp7ImEiOjJ9LCJwYWRkaW5nIjoiIn0=",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 2}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "mapping-2-17",
+    "domain": "yaml",
+    "mechanism": "invalid-block-mapping",
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0418.js",
+    "original_b64": "IyBjb250ZXh0IDIKZm9vOiAiMSIgYmFyOiAiMiIK",
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":\"1\",\"bar\":\"2\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "reject",
+        "error_class": "YAMLException",
+        "message": "bad indentation of a mapping entry",
+        "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "foo: \"\"bar:",
+        "calls": 42,
+        "seconds": 0.0017892919713631272,
+        "capped": false,
+        "certified": true,
+        "chars": 11,
+        "bytes": 11,
+        "constraint_attempts": 78,
+        "fidelity_rejections": 36,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjo=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "foo: \"\"bar: 2\"",
+        "calls": 56,
+        "seconds": 0.0020467499853111804,
+        "capped": false,
+        "certified": true,
+        "chars": 14,
+        "bytes": 14,
+        "constraint_attempts": 99,
+        "fidelity_rejections": 43,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogMiI=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"2\\\"\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "foo: \"\"bar: 2\"",
+        "calls": 56,
+        "seconds": 0.0018635829910635948,
+        "capped": false,
+        "certified": true,
+        "chars": 14,
+        "bytes": 14,
+        "constraint_attempts": 99,
+        "fidelity_rejections": 43,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogMiI=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"2\\\"\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "mapping-2-24",
+    "domain": "yaml",
+    "mechanism": "invalid-block-mapping",
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0418.js",
+    "original_b64": "IyBjb250ZXh0IDIKZm9vOiAidGV4dCIgYmFyOiAib3RoZXIiCg==",
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":\"text\",\"bar\":\"other\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "reject",
+        "error_class": "YAMLException",
+        "message": "bad indentation of a mapping entry",
+        "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "foo: \"\"bar:",
+        "calls": 42,
+        "seconds": 0.0013249580515548587,
+        "capped": false,
+        "certified": true,
+        "chars": 11,
+        "bytes": 11,
+        "constraint_attempts": 78,
+        "fidelity_rejections": 36,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjo=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "foo: \"\"bar: h",
+        "calls": 67,
+        "seconds": 0.0020890830201096833,
+        "capped": false,
+        "certified": true,
+        "chars": 13,
+        "bytes": 13,
+        "constraint_attempts": 120,
+        "fidelity_rejections": 53,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogaA==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"h\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "foo: \"\"bar: h",
+        "calls": 67,
+        "seconds": 0.0024414589861407876,
+        "capped": false,
+        "certified": true,
+        "chars": 13,
+        "bytes": 13,
+        "constraint_attempts": 120,
+        "fidelity_rejections": 53,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogaA==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"h\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "empty-if-3",
+    "domain": "schema",
+    "mechanism": "empty-subschema-code-generation",
+    "source": "https://github.com/horejsek/python-fastjsonschema/blob/v2.22.0/CHANGELOG.txt",
+    "original_b64": "eyJzY2hlbWEiOiB7ImlmIjoge30sICJ0aGVuIjogeyJjb25zdCI6IDF9LCAiZWxzZSI6IHsiY29uc3QiOiAyfX0sICJpbnN0YW5jZSI6IDIsICJwYWRkaW5nIjogInh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eCJ9",
+    "initial_outcomes": [
+      {
+        "status": "crash",
+        "error_class": "IndentationError",
+        "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+      },
+      {
+        "status": "reject",
+        "error_class": "JsonSchemaValueException",
+        "message": "data must be same as const definition: 1"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "{\"schema\":{\"if\":{},\"then\":{\"const\":1},\"else\":{\"const\":2}},\"instance\":2,\"padding\":\"\"}",
+        "calls": 477,
+        "seconds": 0.0296003749826923,
+        "capped": false,
+        "certified": true,
+        "chars": 84,
+        "bytes": 84,
+        "constraint_attempts": 771,
+        "fidelity_rejections": 294,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 8,
+          "original_keys": 8
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiaWYiOnt9LCJ0aGVuIjp7ImNvbnN0IjoxfSwiZWxzZSI6eyJjb25zdCI6Mn19LCJpbnN0YW5jZSI6MiwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+          },
+          {
+            "status": "reject",
+            "error_class": "JsonSchemaValueException",
+            "message": "data must be same as const definition: 1"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"schema\":{\"if\":{},\"then\":{\"const\":1},\"else\":{\"const\":2}},\"instance\":2,\"padding\":\"\"}",
+        "calls": 477,
+        "seconds": 0.02674654097063467,
+        "capped": false,
+        "certified": true,
+        "chars": 84,
+        "bytes": 84,
+        "constraint_attempts": 771,
+        "fidelity_rejections": 294,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 8,
+          "original_keys": 8
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiaWYiOnt9LCJ0aGVuIjp7ImNvbnN0IjoxfSwiZWxzZSI6eyJjb25zdCI6Mn19LCJpbnN0YW5jZSI6MiwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+          },
+          {
+            "status": "reject",
+            "error_class": "JsonSchemaValueException",
+            "message": "data must be same as const definition: 1"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"schema\":{\"if\":{},\"then\":{\"const\":1},\"else\":{\"const\":2}},\"instance\":2,\"padding\":\"\"}",
+        "calls": 477,
+        "seconds": 0.026298666023649275,
+        "capped": false,
+        "certified": true,
+        "chars": 84,
+        "bytes": 84,
+        "constraint_attempts": 771,
+        "fidelity_rejections": 294,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 8,
+          "original_keys": 8
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiaWYiOnt9LCJ0aGVuIjp7ImNvbnN0IjoxfSwiZWxzZSI6eyJjb25zdCI6Mn19LCJpbnN0YW5jZSI6MiwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 4 (<string>, line 5)"
+          },
+          {
+            "status": "reject",
+            "error_class": "JsonSchemaValueException",
+            "message": "data must be same as const definition: 1"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "empty-propertyNames-3",
+    "domain": "schema",
+    "mechanism": "empty-subschema-code-generation",
+    "source": "https://github.com/horejsek/python-fastjsonschema/blob/v2.22.0/CHANGELOG.txt",
+    "original_b64": "eyJzY2hlbWEiOiB7InByb3BlcnR5TmFtZXMiOiB7fX0sICJpbnN0YW5jZSI6IHsiYSI6IDN9LCAicGFkZGluZyI6ICJ4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHgifQ==",
+    "initial_outcomes": [
+      {
+        "status": "crash",
+        "error_class": "IndentationError",
+        "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+      },
+      {
+        "status": "accept",
+        "value": "{\"a\": 3}"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "{\"schema\":{\"propertyNames\":{}},\"instance\":{\"a\":3},\"padding\":\"\"}",
+        "calls": 277,
+        "seconds": 0.01198416599072516,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 437,
+        "fidelity_rejections": 160,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 5
+        },
+        "result_b64": "eyJzY2hlbWEiOnsicHJvcGVydHlOYW1lcyI6e319LCJpbnN0YW5jZSI6eyJhIjozfSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 3}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"schema\":{\"propertyNames\":{}},\"instance\":{\"a\":3},\"padding\":\"\"}",
+        "calls": 277,
+        "seconds": 0.010063207999337465,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 437,
+        "fidelity_rejections": 160,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 5
+        },
+        "result_b64": "eyJzY2hlbWEiOnsicHJvcGVydHlOYW1lcyI6e319LCJpbnN0YW5jZSI6eyJhIjozfSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 3}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"schema\":{\"propertyNames\":{}},\"instance\":{\"a\":3},\"padding\":\"\"}",
+        "calls": 277,
+        "seconds": 0.010421584011055529,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 437,
+        "fidelity_rejections": 160,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 5
+        },
+        "result_b64": "eyJzY2hlbWEiOnsicHJvcGVydHlOYW1lcyI6e319LCJpbnN0YW5jZSI6eyJhIjozfSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'try' statement on line 10 (<string>, line 11)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 3}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "empty-dependencies-3",
+    "domain": "schema",
+    "mechanism": "empty-subschema-code-generation",
+    "source": "https://github.com/horejsek/python-fastjsonschema/blob/v2.22.0/CHANGELOG.txt",
+    "original_b64": "eyJzY2hlbWEiOiB7ImRlcGVuZGVuY2llcyI6IHsiYSI6IHt9fX0sICJpbnN0YW5jZSI6IHsiYSI6IDN9LCAicGFkZGluZyI6ICJ4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHgifQ==",
+    "initial_outcomes": [
+      {
+        "status": "crash",
+        "error_class": "IndentationError",
+        "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+      },
+      {
+        "status": "accept",
+        "value": "{\"a\": 3}"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "{\"schema\":{\"dependencies\":{\"a\":{}}},\"instance\":{},\"padding\":\"\"}",
+        "calls": 285,
+        "seconds": 0.01214366703061387,
+        "capped": false,
+        "certified": true,
+        "chars": 63,
+        "bytes": 63,
+        "constraint_attempts": 451,
+        "fidelity_rejections": 166,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 5,
+          "original_keys": 6
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiZGVwZW5kZW5jaWVzIjp7ImEiOnt9fX0sImluc3RhbmNlIjp7fSwicGFkZGluZyI6IiJ9",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+          },
+          {
+            "status": "accept",
+            "value": "{}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "{\"schema\":{\"dependencies\":{\"a\":{}}},\"instance\":{\"a\":3},\"padding\":\"\"}",
+        "calls": 352,
+        "seconds": 0.015423917036969215,
+        "capped": false,
+        "certified": true,
+        "chars": 68,
+        "bytes": 68,
+        "constraint_attempts": 534,
+        "fidelity_rejections": 182,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 6,
+          "original_keys": 6
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiZGVwZW5kZW5jaWVzIjp7ImEiOnt9fX0sImluc3RhbmNlIjp7ImEiOjN9LCJwYWRkaW5nIjoiIn0=",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 3}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "{\"schema\":{\"dependencies\":{\"a\":{}}},\"instance\":{\"a\":3},\"padding\":\"\"}",
+        "calls": 352,
+        "seconds": 0.014349708042573184,
+        "capped": false,
+        "certified": true,
+        "chars": 68,
+        "bytes": 68,
+        "constraint_attempts": 534,
+        "fidelity_rejections": 182,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": true,
+          "hierarchy": true,
+          "original_cst_error": false,
+          "result_cst_error": false,
+          "recognized_keys": 6,
+          "original_keys": 6
+        },
+        "result_b64": "eyJzY2hlbWEiOnsiZGVwZW5kZW5jaWVzIjp7ImEiOnt9fX0sImluc3RhbmNlIjp7ImEiOjN9LCJwYWRkaW5nIjoiIn0=",
+        "final_outcomes": [
+          {
+            "status": "crash",
+            "error_class": "IndentationError",
+            "message": "expected an indented block after 'if' statement on line 6 (<string>, line 7)"
+          },
+          {
+            "status": "accept",
+            "value": "{\"a\": 3}"
+          }
+        ],
+        "verified_mechanism": "empty-subschema-code-generation",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "mapping-3-17",
+    "domain": "yaml",
+    "mechanism": "invalid-block-mapping",
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0418.js",
+    "original_b64": "IyBjb250ZXh0IDMKZm9vOiAiMSIgYmFyOiAiMiIK",
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":\"1\",\"bar\":\"2\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "reject",
+        "error_class": "YAMLException",
+        "message": "bad indentation of a mapping entry",
+        "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "foo: \"\"bar:",
+        "calls": 42,
+        "seconds": 0.001572334032971412,
+        "capped": false,
+        "certified": true,
+        "chars": 11,
+        "bytes": 11,
+        "constraint_attempts": 78,
+        "fidelity_rejections": 36,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjo=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "foo: \"\"bar: 2\"",
+        "calls": 56,
+        "seconds": 0.0018127079820260406,
+        "capped": false,
+        "certified": true,
+        "chars": 14,
+        "bytes": 14,
+        "constraint_attempts": 99,
+        "fidelity_rejections": 43,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogMiI=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"2\\\"\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "foo: \"\"bar: 2\"",
+        "calls": 56,
+        "seconds": 0.0018613330321386456,
+        "capped": false,
+        "certified": true,
+        "chars": 14,
+        "bytes": 14,
+        "constraint_attempts": 99,
+        "fidelity_rejections": 43,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogMiI=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"2\\\"\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      }
+    }
+  },
+  {
+    "name": "mapping-3-24",
+    "domain": "yaml",
+    "mechanism": "invalid-block-mapping",
+    "source": "https://github.com/nodeca/js-yaml/blob/4.1.0/test/issues/0418.js",
+    "original_b64": "IyBjb250ZXh0IDMKZm9vOiAidGV4dCIgYmFyOiAib3RoZXIiCg==",
+    "initial_outcomes": [
+      {
+        "status": "accept",
+        "value": "{\"foo\":\"text\",\"bar\":\"other\"}",
+        "type": "object",
+        "ownProto": false,
+        "inheritedFoo": false
+      },
+      {
+        "status": "reject",
+        "error_class": "YAMLException",
+        "message": "bad indentation of a mapping entry",
+        "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+      }
+    ],
+    "verified": true,
+    "reducers": {
+      "partition": {
+        "text": "foo: \"\"bar:",
+        "calls": 42,
+        "seconds": 0.001400458044372499,
+        "capped": false,
+        "certified": true,
+        "chars": 11,
+        "bytes": 11,
+        "constraint_attempts": 78,
+        "fidelity_rejections": 36,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjo=",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":null}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "paths": {
+        "text": "foo: \"\"bar: h",
+        "calls": 67,
+        "seconds": 0.0019404170452617109,
+        "capped": false,
+        "certified": true,
+        "chars": 13,
+        "bytes": 13,
+        "constraint_attempts": 120,
+        "fidelity_rejections": 53,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogaA==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"h\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      },
+      "reason": {
+        "text": "foo: \"\"bar: h",
+        "calls": 67,
+        "seconds": 0.002298333973158151,
+        "capped": false,
+        "certified": true,
+        "chars": 13,
+        "bytes": 13,
+        "constraint_attempts": 120,
+        "fidelity_rejections": 53,
+        "cst": {
+          "recognized_key_provenance": true,
+          "association": null,
+          "hierarchy": null,
+          "original_cst_error": true,
+          "result_cst_error": true,
+          "recognized_keys": 2,
+          "original_keys": 2
+        },
+        "result_b64": "Zm9vOiAiImJhcjogaA==",
+        "final_outcomes": [
+          {
+            "status": "accept",
+            "value": "{\"foo\":\"\",\"bar\":\"h\"}",
+            "type": "object",
+            "ownProto": false,
+            "inheritedFoo": false
+          },
+          {
+            "status": "reject",
+            "error_class": "YAMLException",
+            "message": "bad indentation of a mapping entry",
+            "site": "at readBlockMapping (/Users/sagarchaudhari/IdeaProjects/conjdd/.tools/revision2-node/node_modules/yaml-fixed/lib/loader.js:1182:7)"
+          }
+        ],
+        "verified_mechanism": "invalid-block-mapping",
+        "mechanism_preserved": true
+      }
+    }
+  }
+]

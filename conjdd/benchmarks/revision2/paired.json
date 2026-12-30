@@ -1,0 +1,146 @@
+{
+  "hybrid/flat-key/bytes": {
+    "n": 180,
+    "first_smaller": 30,
+    "ties": 125,
+    "second_smaller": 25,
+    "median_paired_ratio": 1.0,
+    "ratio_ci95": [
+      1.0,
+      1.0
+    ],
+    "first_smaller_wilson_ci95": [
+      0.1193117992628199,
+      0.2279518660182547
+    ],
+    "bootstrap": "4000 resamples within format, fixed seed 20261211; input-conditional, not causal-family uncertainty"
+  },
+  "hybrid/flat-key/calls": {
+    "n": 180,
+    "first_smaller": 100,
+    "ties": 3,
+    "second_smaller": 77,
+    "median_paired_ratio": 0.8861111111111111,
+    "ratio_ci95": [
+      0.7486312399355877,
+      1.0119617224880382
+    ],
+    "first_smaller_wilson_ci95": [
+      0.4825564749193992,
+      0.6262329142004219
+    ],
+    "bootstrap": "4000 resamples within format, fixed seed 20261211; input-conditional, not causal-family uncertainty"
+  },
+  "hybrid/flat-key/wall_seconds": {
+    "n": 180,
+    "first_smaller": 126,
+    "ties": 0,
+    "second_smaller": 54,
+    "median_paired_ratio": 0.7999629896285865,
+    "ratio_ci95": [
+      0.7130244914967888,
+      0.8514551921203026
+    ],
+    "first_smaller_wilson_ci95": [
+      0.6294468133268581,
+      0.762194987504497
+    ],
+    "bootstrap": "4000 resamples within format, fixed seed 20261211; input-conditional, not causal-family uncertainty"
+  },
+  "hybrid/cst-provenance/bytes": {
+    "n": 180,
+    "first_smaller": 2,
+    "ties": 175,
+    "second_smaller": 3,
+    "median_paired_ratio": 1.0,
+    "ratio_ci95": [
+      1.0,
+      1.0
+    ],
+    "first_smaller_wilson_ci95": [
+      0.003052374845992717,
+      0.03960100089958339
+    ],
+    "bootstrap": "4000 resamples within format, fixed seed 20261211; input-conditional, not causal-family uncertainty"
+  },
+  "hybrid/cst-provenance/calls": {
+    "n": 180,
+    "first_smaller": 15,
+    "ties": 160,
+    "second_smaller": 5,
+    "median_paired_ratio": 1.0,
+    "ratio_ci95": [
+      1.0,
+      1.0
+    ],
+    "first_smaller_wilson_ci95": [
+      0.05114986208169986,
+      0.1329297195196434
+    ],
+    "bootstrap": "4000 resamples within format, fixed seed 20261211; input-conditional, not causal-family uncertainty"
+  },
+  "hybrid/cst-provenance/wall_seconds": {
+    "n": 180,
+    "first_smaller": 126,
+    "ties": 0,
+    "second_smaller": 54,
+    "median_paired_ratio": 0.9752675414381196,
+    "ratio_ci95": [
+      0.9671306746313784,
+      0.9818380772808071
+    ],
+    "first_smaller_wilson_ci95": [
+      0.6294468133268581,
+      0.762194987504497
+    ],
+    "bootstrap": "4000 resamples within format, fixed seed 20261211; input-conditional, not causal-family uncertainty"
+  },
+  "tree-full/hdd-render-scalar/bytes": {
+    "n": 20,
+    "first_smaller": 0,
+    "ties": 20,
+    "second_smaller": 0,
+    "median_paired_ratio": 1.0,
+    "ratio_ci95": [
+      1.0,
+      1.0
+    ],
+    "first_smaller_wilson_ci95": [
+      1.3877787807814457e-17,
+      0.1611251580528119
+    ],
+    "bootstrap": "4000 resamples within format, fixed seed 20261211; input-conditional, not causal-family uncertainty"
+  },
+  "tree-full/hdd-render-scalar/calls": {
+    "n": 20,
+    "first_smaller": 20,
+    "ties": 0,
+    "second_smaller": 0,
+    "median_paired_ratio": 0.875,
+    "ratio_ci95": [
+      0.8461538461538461,
+      0.9124880952380956
+    ],
+    "first_smaller_wilson_ci95": [
+      0.838874841947188,
+      0.9999999999999999
+    ],
+    "bootstrap": "4000 resamples within format, fixed seed 20261211; input-conditional, not causal-family uncertainty"
+  },
+  "tree-full/hdd-render-scalar/wall_seconds": {
+    "n": 20,
+    "first_smaller": 20,
+    "ties": 0,
+    "second_smaller": 0,
+    "median_paired_ratio": 0.4999620540087589,
+    "ratio_ci95": [
+      0.45318592900794724,
+      0.5405748519706366
+    ],
+    "first_smaller_wilson_ci95": [
+      0.838874841947188,
+      0.9999999999999999
+    ],
+    "bootstrap": "4000 resamples within format, fixed seed 20261211; input-conditional, not causal-family uncertainty"
+  }
+}

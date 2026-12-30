@@ -1,0 +1,74 @@
+[
+  {
+    "input_bytes": 1024,
+    "representation": "list",
+    "allocation_peak_bytes": 32912,
+    "construction_seconds": 0.0006505830097012222,
+    "offsets": 1024,
+    "scope": "initial trace allocation only, not whole reducer process RSS"
+  },
+  {
+    "input_bytes": 1024,
+    "representation": "packed",
+    "allocation_peak_bytes": 4352,
+    "construction_seconds": 0.0007802080363035202,
+    "offsets": 1024,
+    "scope": "initial trace allocation only, not whole reducer process RSS"
+  },
+  {
+    "input_bytes": 1024,
+    "representation": "interval",
+    "allocation_peak_bytes": 1023,
+    "construction_seconds": 1.4749995898455381e-05,
+    "offsets": 1024,
+    "scope": "initial trace allocation only, not whole reducer process RSS"
+  },
+  {
+    "input_bytes": 16384,
+    "representation": "list",
+    "allocation_peak_bytes": 647312,
+    "construction_seconds": 0.013723957992624491,
+    "offsets": 16384,
+    "scope": "initial trace allocation only, not whole reducer process RSS"
+  },
+  {
+    "input_bytes": 16384,
+    "representation": "packed",
+    "allocation_peak_bytes": 66080,
+    "construction_seconds": 0.015840292035136372,
+    "offsets": 16384,
+    "scope": "initial trace allocation only, not whole reducer process RSS"
+  },
+  {
+    "input_bytes": 16384,
+    "representation": "interval",
+    "allocation_peak_bytes": 472,
+    "construction_seconds": 2.0333973225206137e-05,
+    "offsets": 16384,
+    "scope": "initial trace allocation only, not whole reducer process RSS"
+  },
+  {
+    "input_bytes": 1048576,
+    "representation": "list",
+    "allocation_peak_bytes": 41935016,
+    "construction_seconds": 0.884462833055295,
+    "offsets": 1048576,
+    "scope": "initial trace allocation only, not whole reducer process RSS"
+  },
+  {
+    "input_bytes": 1048576,
+    "representation": "packed",
+    "allocation_peak_bytes": 4347896,
+    "construction_seconds": 0.9960496670100838,
+    "offsets": 1048576,
+    "scope": "initial trace allocation only, not whole reducer process RSS"
+  },
+  {
+    "input_bytes": 1048576,
+    "representation": "interval",
+    "allocation_peak_bytes": 464,
+    "construction_seconds": 8.9749984908849e-05,
+    "offsets": 1048576,
+    "scope": "initial trace allocation only, not whole reducer process RSS"
+  }
+]

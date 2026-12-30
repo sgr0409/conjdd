@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "constructed_tree_neighbors": 79,
+    "independently_replayed_tree_neighbors": 44,
+    "corrupted_nodes_rejected": 6,
+    "corrupted_edge_binding_rejected": 1,
+    "corrupted_scalar_type_rejected": 1,
+    "unsafe_full_predicate_byte_cache_counterexample": 1,
+    "same_bytes_opposite_trace_decisions": 1,
+    "corrupted_source_traces_rejected": 3,
+    "unmeasurable_alias_association_abstained": 1,
+    "matched_valid_traces": 144,
+    "independently_replayed_single_byte_neighbors": 2508,
+    "independently_replayed_byte_certificates": 96,
+    "uncertified_states_checked": 2
+  },
+  "scope": "finite independent replay and adversarial checks; formal operator arguments are in the manuscript"
+}

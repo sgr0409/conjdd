@@ -1,0 +1,50 @@
+[
+  {
+    "name": "okf-rejection",
+    "classification": "Validator defect",
+    "oracle_verified": true,
+    "calls": 148,
+    "original_chars": 2250,
+    "reduced_chars": 29
+  },
+  {
+    "name": "okf-transport",
+    "classification": "Scalar-resolution interoperability discrepancy",
+    "oracle_verified": true,
+    "calls": 55,
+    "original_chars": 1235,
+    "reduced_chars": 17
+  },
+  {
+    "name": "contextual-decision",
+    "classification": "Expected contextual decision instability; not a software defect",
+    "oracle_verified": true,
+    "calls": 169,
+    "original_chars": 1484,
+    "reduced_chars": 63
+  },
+  {
+    "name": "jsonschema-const",
+    "classification": "Confirmed const implementation bug in pinned release",
+    "oracle_verified": true,
+    "calls": 47,
+    "original_chars": 1161,
+    "reduced_chars": 133
+  },
+  {
+    "name": "jsonschema-draft",
+    "classification": "Draft selection/API error-handling scenario; not an unambiguous schema-specification violation",
+    "oracle_verified": true,
+    "calls": 47,
+    "original_chars": 1089,
+    "reduced_chars": 178
+  },
+  {
+    "name": "toml-range",
+    "classification": "Documented integer-range implementation/configuration limitation",
+    "oracle_verified": true,
+    "calls": 16,
+    "original_chars": 286,
+    "reduced_chars": 37
+  }
+]

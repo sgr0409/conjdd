@@ -1,0 +1,797 @@
+[
+  {
+    "kind": "serial-comma consistency",
+    "old": "published reducers and computational cost studies",
+    "new": "published reducers, and computational cost studies"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "a parsed value, rejection or exception",
+    "new": "a parsed value, rejection, or exception"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "compatible reduction strategies and replayable checks",
+    "new": "compatible reduction strategies, and replayable checks"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "trace-aware caching and verification of the final accepted state",
+    "new": "trace-aware caching, and verification of the final accepted state"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "between search, evidence and verification",
+    "new": "between search, evidence, and verification"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "observable disagreement, structural fidelity and operator-local irreducibility",
+    "new": "observable disagreement, structural fidelity, and operator-local irreducibility"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "typed reference identities, checked bridges and anchored rendering",
+    "new": "typed reference identities, checked bridges, and anchored rendering"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Construction invariants, fidelity audits and final-state replay",
+    "new": "Construction invariants, fidelity audits, and final-state replay"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "rendering, diagnostic and resource studies",
+    "new": "rendering, diagnostic, and resource studies"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "source associations, parents and scalar types",
+    "new": "source associations, parents, and scalar types"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "reduction-quality, verification and resource trade-offs",
+    "new": "reduction-quality, verification, and resource trade-offs"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Language (YAML) and Tom's",
+    "new": "Language (YAML), and Tom's"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "source fixtures, upstream censuses and documented project mechanisms",
+    "new": "source fixtures, upstream censuses, and documented project mechanisms"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "coarse HDD and hoisting",
+    "new": "coarse HDD, and hoisting"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "QuickCheck, Hypothesis and GReduce",
+    "new": "QuickCheck, Hypothesis, and GReduce"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Origins, source reconstruction and representation fidelity",
+    "new": "Origins, source reconstruction, and representation fidelity"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Van Deursen, Klint and Tip",
+    "new": "Van Deursen, Klint, and Tip"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "source deletion, reference editing and consumer decoding",
+    "new": "source deletion, reference editing, and consumer decoding"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Failure observations, execution traces and slicing",
+    "new": "Failure observations, execution traces, and slicing"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "specified assertions, documented trigger witnesses and interoperability",
+    "new": "specified assertions, documented trigger witnesses, and interoperability"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "program, data and domain-specific transformations",
+    "new": "program, data, and domain-specific transformations"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Caching, verification and the remaining gap",
+    "new": "Caching, verification, and the remaining gap"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "timeout, resource exhaustion and unmeasurable canonicalization failure",
+    "new": "timeout, resource exhaustion, and unmeasurable canonicalization failure"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "its current representation, trace and external context",
+    "new": "its current representation, trace, and external context"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Consumer versions, normalization, rendering policy and any environment",
+    "new": "Consumer versions, normalization, rendering policy, and any environment"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Source, reference and rendered-input scopes",
+    "new": "Source, reference, and rendered-input scopes"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "resolved aliases, normalized numeric spelling or erased comments",
+    "new": "resolved aliases, normalized numeric spelling, or erased comments"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "stronger region, parent and type constraints",
+    "new": "stronger region, parent, and type constraints"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "for caching, identity transfer and complete final-neighborhood evaluation",
+    "new": "for caching, identity transfer, and complete final-neighborhood evaluation"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "deletes characters from the canonical Python spelling, reparses using the original numeric type and requires",
+    "new": "deletes characters from the canonical Python spelling, reparses using the original numeric type, and requires"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "a CST adapter, detailed outcome workers and experiment scripts",
+    "new": "a CST adapter, detailed outcome workers, and experiment scripts"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "checks output, occurrence and certificate",
+    "new": "checks output, occurrence, and certificate"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "dependency locks, inputs, exclusions and checksums",
+    "new": "dependency locks, inputs, exclusions, and checksums"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "controlled contract tests, independently sourced regression observations and repeated measurements",
+    "new": "controlled contract tests, independently sourced regression observations, and repeated measurements"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "35/777 TOML and 38/318 JSON",
+    "new": "35/777 TOML, and 38/318 JSON"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "24 exhaustive short-input tasks and 41 scalability carriers",
+    "new": "24 exhaustive short-input tasks, and 41 scalability carriers"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Their eligibility, overlap and experimental units",
+    "new": "Their eligibility, overlap, and experimental units"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "the same renderer, scalar engine and final verification",
+    "new": "the same renderer, scalar engine, and final verification"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "empty per-method search caches and the same target partition",
+    "new": "empty per-method search caches, and the same target partition"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Flat-K, Flat-KR, CST-K, Hybrid and Guarded",
+    "new": "Flat-K, Flat-KR, CST-K, Hybrid, and Guarded"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Pair-source, Picireny-source, Picireny-source+bytes and ProbDD",
+    "new": "Pair-source, Picireny-source, Picireny-source+bytes, and ProbDD"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "assertion, scalability and secondary sensitivity panels",
+    "new": "assertion, scalability, and secondary sensitivity panels"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Unicode code points, encoded bytes and retained structural objects",
+    "new": "Unicode code points, encoded bytes, and retained structural objects"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "mapping keys normalize to sorted strings and temporal values",
+    "new": "mapping keys normalize to sorted strings, and temporal values"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "worker-reported errors, crashes or ten-second response timeouts",
+    "new": "worker-reported errors, crashes, or ten-second response timeouts"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "fixed renderer, consumers and callback context",
+    "new": "fixed renderer, consumers, and callback context"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Source identity, structural fidelity, assertion retention and diagnostic agreement",
+    "new": "Source identity, structural fidelity, assertion retention, and diagnostic agreement"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "developer investigation time, patch quality and causal equivalence",
+    "new": "developer investigation time, patch quality, and causal equivalence"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Fixtures, contexts, mutations and repeats",
+    "new": "Fixtures, contexts, mutations, and repeats"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Error-containing CSTs, aliases and shared graphs",
+    "new": "Error-containing CSTs, aliases, and shared graphs"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Costs depend on input, oracle and worker configuration",
+    "new": "Costs depend on input, oracle, and worker configuration"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "sources, dependencies and tested host/container replay scopes",
+    "new": "sources, dependencies, and tested host/container replay scopes"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "front ends, caches and reachable outputs",
+    "new": "front ends, caches, and reachable outputs"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "preservation scope, budget status and certificate neighborhood",
+    "new": "preservation scope, budget status, and certificate neighborhood"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "Construction invariants, audits and local replay",
+    "new": "Construction invariants, audits, and local replay"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "choose a compatible producer and inspect the resulting guarantee",
+    "new": "choose a compatible producer, and inspect the resulting guarantee"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "generating code, prose and figure layouts",
+    "new": "generating code, prose, and figure layouts"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "API example, protocols and interpretation",
+    "new": "API example, protocols, and interpretation"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "experiment-generation drivers, frozen inputs and recorded results",
+    "new": "experiment-generation drivers, frozen inputs, and recorded results"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "dependency installation, experiment-generation and manuscript-reproduction commands",
+    "new": "dependency installation, experiment-generation, and manuscript-reproduction commands"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "distribution checksums, runtime provenance and a digest-pinned container recipe",
+    "new": "distribution checksums, runtime provenance, and a digest-pinned container recipe"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "documented Node.js, Ruby and Java runtimes",
+    "new": "documented Node.js, Ruby, and Java runtimes"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "node/edge membership, uniqueness, edge binding and scalar type",
+    "new": "node/edge membership, uniqueness, edge binding, and scalar type"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "identifier membership, uniqueness, edge binding and scalar type",
+    "new": "identifier membership, uniqueness, edge binding, and scalar type"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "fixed renderer, consumers, fidelity constraint and external context",
+    "new": "fixed renderer, consumers, fidelity constraint, and external context"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "signatures, types and parents",
+    "new": "signatures, types, and parents"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "inputs, selectors, exclusions, configurations and raw outcomes",
+    "new": "inputs, selectors, exclusions, configurations, and raw outcomes"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "regression witnesses, verification, published-reducer comparisons and cost sensitivity",
+    "new": "regression witnesses, verification, published-reducer comparisons, and cost sensitivity"
+  },
+  {
+    "kind": "serial-comma consistency",
+    "old": "corrupted identities/traces and unsafe caching",
+    "new": "corrupted identities/traces, and unsafe caching"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "candidate bytes alone, however, cannot distinguish",
+    "new": "however, candidate bytes alone cannot distinguish"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "different origins, and treating an internal tree identity",
+    "new": "different origins and treating an internal tree identity"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "generalized tree reduction (GTR) specializes tree transformations",
+    "new": "generalized tree reduction (GTR) specializes in tree transformations"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "Source origins instead identify where retained input came from.",
+    "new": "Source origins instead identify where the retained input came from."
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "Reduction-cache research studies representations and refresh policies",
+    "new": "Research on reduction caching studies representations and refresh policies"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "otherwise the entire candidate is skipped",
+    "new": "otherwise, the entire candidate is skipped"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "It preserves edge identities and key--child bindings, but changes original parents and paths.",
+    "new": "It preserves edge identities and key--child bindings but changes the original parents and paths."
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "without a checked round trip it does not preserve",
+    "new": "without a checked round trip, it does not preserve"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "Each accepted scalar edit restarts structural search.",
+    "new": "Each accepted scalar edit restarts the structural search."
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "An optional JSON pair-deletion prepass preserves original pair and separator offsets",
+    "new": "An optional JSON pair-deletion prepass preserves the original pair and separator offsets"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "In fallback mode the final neighborhood",
+    "new": "In fallback mode, the final neighborhood"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "Thus search without an explicit request budget",
+    "new": "Thus, search without an explicit request budget"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "in Supplementary Methods",
+    "new": "in the Supplementary Methods"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "mapped in Supplementary Methods",
+    "new": "mapped in the Supplementary Methods"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "Intervals condition on the stated cohorts",
+    "new": "Confidence intervals are conditional on the stated cohorts"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "Only 44 final outputs contain any recognized mapping key",
+    "new": "Only 44 final outputs contain at least one recognized mapping key"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "their own neighborhoods",
+    "new": "their declared neighborhoods"
+  },
+  {
+    "kind": "grammar or clarity",
+    "old": "and abstain on unsupported graphs",
+    "new": "and abstain when a graph is unsupported"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "construction, fidelity checking and certification",
+    "new": "construction, fidelity checking, and certification"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "standard subsequence, memoization and local-exhaustion properties",
+    "new": "standard subsequence, memoization, and local-exhaustion properties"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "Implemented pair, token and byte deletions",
+    "new": "Implemented pair, token, and byte deletions"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "out-of-range, unordered or byte-inconsistent offsets",
+    "new": "out-of-range, unordered, or byte-inconsistent offsets"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "its original key, child UID and parent UID",
+    "new": "its original key, child UID, and parent UID"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "edge key--child bindings, node kinds and scalar runtime types",
+    "new": "edge key--child bindings, node kinds, and scalar runtime types"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "none satisfies $\\phi_r(v)$ and no budget expires",
+    "new": "none satisfies $\\phi_r(v)$, and no budget expires"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "producer-state admissibility $P_c$ and cache key $k_c$",
+    "new": "producer-state admissibility $P_c$, and cache key $k_c$"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "the claimed bindings, types and required parents",
+    "new": "the claimed bindings, types, and required parents"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "ambiguous paths, aliases and incompatible decoding",
+    "new": "ambiguous paths, aliases, and incompatible decoding"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "$v$ reference units, $h$ depth and $T(x)$ consumer cost",
+    "new": "$v$ reference units, $h$ depth, and $T(x)$ consumer cost"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "actual invocations, memory and verification separately",
+    "new": "actual invocations, memory, and verification separately"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "Principal findings, scientific interpretation and supporting evidence",
+    "new": "Principal findings, scientific interpretation, and supporting evidence"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "Cohorts overlap and their counts",
+    "new": "Cohorts overlap, and their counts"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "collection-root identity, scalar type and repeated-key association",
+    "new": "collection-root identity, scalar type, and repeated-key association"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "Association, parents and scalar types",
+    "new": "Association, parents, and scalar types"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "the measured associations, parents and scalar types",
+    "new": "the measured associations, parents, and scalar types"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "across Python, Ruby and Node.js",
+    "new": "across Python, Ruby, and Node.js"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "requests, constraint attempts and output bytes",
+    "new": "requests, constraint attempts, and output bytes"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "token/byte search, parsing-and-sentinel predicate and recognized-key-span guard",
+    "new": "token/byte search, parsing-and-sentinel predicate, and recognized-key-span guard"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "Two witnesses are differing-value pairs and eight are diagnostic lines",
+    "new": "Two witnesses are differing-value pairs, and eight are diagnostic lines"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "Tab, comma and indentation witnesses",
+    "new": "Tab, comma, and indentation witnesses"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "selected intervals, release outcomes and exclusions",
+    "new": "selected intervals, release outcomes, and exclusions"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "schema validation, parsing, configuration round-trip serialization and markup processing",
+    "new": "schema validation, parsing, configuration round-trip serialization, and markup processing"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "Unsupported references, fixed-release assertion failures and unavailable source links",
+    "new": "Unsupported references, fixed-release assertion failures, and unavailable source links"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "payload equality, caps and size",
+    "new": "payload equality, caps, and size"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "zero detected association, parent or scalar-type violations",
+    "new": "zero detected association, parent, or scalar-type violations"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "checked bridges, representation support and reusable replay",
+    "new": "checked bridges, representation support, and reusable replay"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "includes setup, observations, rendering and exact-tree checks",
+    "new": "includes setup, observations, rendering, and exact-tree checks"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "preserves original key spelling in changed mappings and renders edited scalars",
+    "new": "preserves original key spelling in changed mappings, and renders edited scalars"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "ambiguous paths, collapsed duplicate fields and unsupported values",
+    "new": "ambiguous paths, collapsed duplicate fields, and unsupported values"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "discovery/search costs, invocations and certificate status",
+    "new": "discovery/search costs, invocations, and certificate status"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "no exception classes and no diagnostic reasons",
+    "new": "no exception classes, and no diagnostic reasons"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "last exception frame's file, function and line",
+    "new": "last exception frame's file, function, and line"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "true negatives (TN) and false negatives (FN)",
+    "new": "true negatives (TN), and false negatives (FN)"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "the two projects, four mechanisms and their candidates",
+    "new": "the two projects, four mechanisms, and their candidates"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "specificity, recall intervals and a separate instability check",
+    "new": "specificity, recall intervals, and a separate instability check"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "RQ4: Reduction quality, verification and bounded cost",
+    "new": "RQ4: Reduction quality, verification, and bounded cost"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "share the signature, vocabulary and original-key-span constraints",
+    "new": "share the signature, vocabulary, and original-key-span constraints"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "ties in 113 and larger outputs in one",
+    "new": "ties in 113, and larger outputs in one"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "runs Flat-K, CST-K and Hybrid twice",
+    "new": "runs Flat-K, CST-K, and Hybrid twice"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "216 valid results and ten capped searches",
+    "new": "216 valid results, and ten capped searches"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "discovery, validation, shutdown and monitoring",
+    "new": "discovery, validation, shutdown, and monitoring"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "list length, duplicate count and required-witness count",
+    "new": "list length, duplicate count, and required-witness count"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "abstentions, timeouts, budget caps and certificates",
+    "new": "abstentions, timeouts, budget caps, and certificates"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "Timeout-aware summaries, memory and instrumentation details",
+    "new": "Timeout-aware summaries, memory, and instrumentation details"
+  },
+  {
+    "kind": "newly checked section: comma consistency",
+    "old": "Source auditing, discovery and the chosen fidelity contract",
+    "new": "Source auditing, discovery, and the chosen fidelity contract"
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "neighborhood of committed state $u$",
+    "new": "neighborhood of the committed state $u$"
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "The certificate identifies irreducibility of that tested state",
+    "new": "The certificate identifies the irreducibility of that tested state"
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "For fixed deterministic context $c$",
+    "new": "For a fixed deterministic context $c$"
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "This checks enforcement of an explicit requirement",
+    "new": "This checks the enforcement of an explicit requirement"
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "Exact same source-occurrence contract on 48 correlated designed tasks.",
+    "new": "Shared source-occurrence contract on 48 correlated designed tasks."
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "The selected interval must survive contiguously with original offsets.",
+    "new": "The selected interval must survive contiguously with the original offsets."
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "All 26 complete tree reduction with valid reason-preserving outputs and local certificates under a 2,000-request budget.",
+    "new": "Tree reduction completes on all 26 inputs, producing valid reason-preserving outputs and local certificates under a 2,000-request budget."
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "These are one paired pass over the 180 inputs, not repeated latency estimates.",
+    "new": "These measurements come from one paired pass over the 180 inputs, not repeated latency estimates."
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "Deleting original characters produces",
+    "new": "Deleting the original characters produces"
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "on three context variants the default searches",
+    "new": "on three context variants, the default searches"
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "Thus the panel measures",
+    "new": "Thus, the panel measures"
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "On all 160 fallback cases their searches and outputs coincide.",
+    "new": "On all 160 fallback cases, their searches and outputs coincide."
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "For the principal paired comparisons we bootstrap",
+    "new": "For the principal paired comparisons, we bootstrap"
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "sampled process-tree RSS medians 92.5",
+    "new": "sampled process-tree RSS medians of 92.5"
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "Time and Python-process RSS summaries condition on completion.",
+    "new": "Time and Python-process RSS summaries are conditional on completion."
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "Medians condition on applicable completed runs.",
+    "new": "Medians are conditional on applicable completed runs."
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "best-observed valid outputs",
+    "new": "best observed valid outputs"
+  },
+  {
+    "kind": "newly checked section: grammar or clarity",
+    "old": "Equal-budget best-observed comparison.",
+    "new": "Equal-budget comparison of the best observed outputs."
+  },
+  {
+    "kind": "final selective language cleanup",
+    "old": "Without hoisting they also preserve immediate parents.",
+    "new": "Without hoisting, they also preserve immediate parents."
+  },
+  {
+    "kind": "final selective language cleanup",
+    "old": "Thus byte keys can cache deterministic consumer observations, but cannot cache",
+    "new": "Thus, byte keys can cache deterministic consumer observations but cannot cache"
+  },
+  {
+    "kind": "final selective language cleanup",
+    "old": "Thus the control measures evidence lost without that callback",
+    "new": "Thus, the control measures evidence lost without that callback"
+  },
+  {
+    "kind": "final selective language cleanup",
+    "old": "a differing accepted value, or the rejecting release's marked nonempty source line",
+    "new": "a differing accepted value or the rejecting release's marked nonempty source line"
+  },
+  {
+    "kind": "final selective language cleanup",
+    "old": "A changed directive can preserve exception class while changing rejection reason",
+    "new": "A changed directive can preserve the exception class while changing the rejection reason"
+  },
+  {
+    "kind": "final selective language cleanup",
+    "old": "now 2.1.1 matches the reference while 2.1.4 leaves trailing whitespace",
+    "new": "now 2.1.1 matches the reference, while 2.1.4 leaves trailing whitespace"
+  },
+  {
+    "kind": "final selective language cleanup",
+    "old": "last exception frame's file, function, and line, when available",
+    "new": "last exception frame's file, function, and line when available"
+  }
+]

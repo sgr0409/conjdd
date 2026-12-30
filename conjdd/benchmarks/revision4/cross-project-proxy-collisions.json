@@ -1,0 +1,10 @@
+[
+  {
+    "left": "multiline-markup",
+    "right": "post-strip-whitespace",
+    "left_pair": "ms211:ms215",
+    "right_pair": "ms214:ms215",
+    "same_full_reason_proxy": true,
+    "scope": "different regression pairs; not an observed drift with fixed consumers"
+  }
+]

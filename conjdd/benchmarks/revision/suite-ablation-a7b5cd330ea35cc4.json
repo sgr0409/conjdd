@@ -1,0 +1,679 @@
+{
+  "case": "JSONTestSuite/test_parsing/i_string_incomplete_surrogate_and_escape_valid.json",
+  "style": "canonical",
+  "results": {
+    "full": {
+      "text": "[\"\\ud800\"]",
+      "calls": 11,
+      "seconds": 0.000559957989025861,
+      "renderer_seconds": 6.041617598384619e-05,
+      "render_calls": 13,
+      "component_calls": {
+        "initial": 1,
+        "structural": 2,
+        "scalar": 4,
+        "verify-neighborhood": 2,
+        "certificate": 2
+      },
+      "events": [
+        {
+          "operation": "scalar",
+          "uid": 1,
+          "source_path": [
+            0
+          ],
+          "before": [
+            2,
+            10,
+            1
+          ],
+          "after": [
+            2,
+            8,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 0,
+        "source_paths": {
+          "0": [],
+          "1": [
+            0
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 2,
+      "chars": 10,
+      "bytes": 10,
+      "initial_chars": 12,
+      "config": {
+        "hoist": true,
+        "reflow": false,
+        "post_window": 4,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "no-hoist": {
+      "text": "[\"\\ud800\"]",
+      "calls": 11,
+      "seconds": 6.387499161064625e-05,
+      "renderer_seconds": 2.4501117877662182e-05,
+      "render_calls": 13,
+      "component_calls": {
+        "initial": 1,
+        "structural": 2,
+        "scalar": 4,
+        "verify-neighborhood": 2,
+        "certificate": 2
+      },
+      "events": [
+        {
+          "operation": "scalar",
+          "uid": 1,
+          "source_path": [
+            0
+          ],
+          "before": [
+            2,
+            10,
+            1
+          ],
+          "after": [
+            2,
+            8,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 0,
+        "source_paths": {
+          "0": [],
+          "1": [
+            0
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 2,
+      "chars": 10,
+      "bytes": 10,
+      "initial_chars": 12,
+      "config": {
+        "hoist": false,
+        "reflow": false,
+        "post_window": 4,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "no-reflow": {
+      "text": "[\"\\ud800\"]",
+      "calls": 11,
+      "seconds": 5.583401070907712e-05,
+      "renderer_seconds": 2.304214285686612e-05,
+      "render_calls": 13,
+      "component_calls": {
+        "initial": 1,
+        "structural": 2,
+        "scalar": 4,
+        "verify-neighborhood": 2,
+        "certificate": 2
+      },
+      "events": [
+        {
+          "operation": "scalar",
+          "uid": 1,
+          "source_path": [
+            0
+          ],
+          "before": [
+            2,
+            10,
+            1
+          ],
+          "after": [
+            2,
+            8,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 0,
+        "source_paths": {
+          "0": [],
+          "1": [
+            0
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 2,
+      "chars": 10,
+      "bytes": 10,
+      "initial_chars": 12,
+      "config": {
+        "hoist": true,
+        "reflow": false,
+        "post_window": 4,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "no-postpass": {
+      "text": "[\"\\ud800\"]",
+      "calls": 7,
+      "seconds": 3.9166014175862074e-05,
+      "renderer_seconds": 1.800194149836898e-05,
+      "render_calls": 9,
+      "component_calls": {
+        "initial": 1,
+        "structural": 2,
+        "scalar": 4
+      },
+      "events": [
+        {
+          "operation": "scalar",
+          "uid": 1,
+          "source_path": [
+            0
+          ],
+          "before": [
+            2,
+            10,
+            1
+          ],
+          "after": [
+            2,
+            8,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 0,
+        "source_paths": {
+          "0": [],
+          "1": [
+            0
+          ]
+        }
+      },
+      "certified": false,
+      "capped": false,
+      "nodes": 2,
+      "chars": 10,
+      "bytes": 10,
+      "initial_chars": 12,
+      "config": {
+        "hoist": true,
+        "reflow": false,
+        "post_window": 0,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "no-scalars": {
+      "text": "[\"\\ud800\\n\"]",
+      "calls": 4,
+      "seconds": 1.575000351294875e-05,
+      "renderer_seconds": 1.0583898983895779e-05,
+      "render_calls": 6,
+      "component_calls": {
+        "initial": 1,
+        "structural": 1,
+        "verify-neighborhood": 1,
+        "certificate": 1
+      },
+      "events": [],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 0,
+        "source_paths": {
+          "0": [],
+          "1": [
+            0
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 2,
+      "chars": 12,
+      "bytes": 12,
+      "initial_chars": 12,
+      "config": {
+        "hoist": true,
+        "reflow": false,
+        "post_window": 4,
+        "scalars": false,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "window-1": {
+      "text": "[\"\\ud800\"]",
+      "calls": 11,
+      "seconds": 5.529198097065091e-05,
+      "renderer_seconds": 2.2876018192619085e-05,
+      "render_calls": 13,
+      "component_calls": {
+        "initial": 1,
+        "structural": 2,
+        "scalar": 4,
+        "verify-neighborhood": 2,
+        "certificate": 2
+      },
+      "events": [
+        {
+          "operation": "scalar",
+          "uid": 1,
+          "source_path": [
+            0
+          ],
+          "before": [
+            2,
+            10,
+            1
+          ],
+          "after": [
+            2,
+            8,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 0,
+        "source_paths": {
+          "0": [],
+          "1": [
+            0
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 2,
+      "chars": 10,
+      "bytes": 10,
+      "initial_chars": 12,
+      "config": {
+        "hoist": true,
+        "reflow": false,
+        "post_window": 1,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "window-2": {
+      "text": "[\"\\ud800\"]",
+      "calls": 11,
+      "seconds": 5.3499999921768904e-05,
+      "renderer_seconds": 2.2622873075306416e-05,
+      "render_calls": 13,
+      "component_calls": {
+        "initial": 1,
+        "structural": 2,
+        "scalar": 4,
+        "verify-neighborhood": 2,
+        "certificate": 2
+      },
+      "events": [
+        {
+          "operation": "scalar",
+          "uid": 1,
+          "source_path": [
+            0
+          ],
+          "before": [
+            2,
+            10,
+            1
+          ],
+          "after": [
+            2,
+            8,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 0,
+        "source_paths": {
+          "0": [],
+          "1": [
+            0
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 2,
+      "chars": 10,
+      "bytes": 10,
+      "initial_chars": 12,
+      "config": {
+        "hoist": true,
+        "reflow": false,
+        "post_window": 2,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "window-8": {
+      "text": "[\"\\ud800\"]",
+      "calls": 11,
+      "seconds": 5.254201823845506e-05,
+      "renderer_seconds": 2.1958141587674618e-05,
+      "render_calls": 13,
+      "component_calls": {
+        "initial": 1,
+        "structural": 2,
+        "scalar": 4,
+        "verify-neighborhood": 2,
+        "certificate": 2
+      },
+      "events": [
+        {
+          "operation": "scalar",
+          "uid": 1,
+          "source_path": [
+            0
+          ],
+          "before": [
+            2,
+            10,
+            1
+          ],
+          "after": [
+            2,
+            8,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 0,
+        "source_paths": {
+          "0": [],
+          "1": [
+            0
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 2,
+      "chars": 10,
+      "bytes": 10,
+      "initial_chars": 12,
+      "config": {
+        "hoist": true,
+        "reflow": false,
+        "post_window": 8,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "probability": {
+      "text": "[\"\\ud800\"]",
+      "calls": 11,
+      "seconds": 0.00045300001511350274,
+      "renderer_seconds": 2.99129169434309e-05,
+      "render_calls": 13,
+      "component_calls": {
+        "initial": 1,
+        "structural": 2,
+        "scalar": 4,
+        "verify-neighborhood": 2,
+        "certificate": 2
+      },
+      "events": [
+        {
+          "operation": "scalar",
+          "uid": 1,
+          "source_path": [
+            0
+          ],
+          "before": [
+            2,
+            10,
+            1
+          ],
+          "after": [
+            2,
+            8,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 0,
+        "source_paths": {
+          "0": [],
+          "1": [
+            0
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 2,
+      "chars": 10,
+      "bytes": 10,
+      "initial_chars": 12,
+      "config": {
+        "hoist": true,
+        "reflow": false,
+        "post_window": 4,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "probability",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "one-at-a-time": {
+      "text": "[\"\\ud800\"]",
+      "calls": 11,
+      "seconds": 6.12910371273756e-05,
+      "renderer_seconds": 2.5042914785444736e-05,
+      "render_calls": 13,
+      "component_calls": {
+        "initial": 1,
+        "structural": 2,
+        "scalar": 4,
+        "verify-neighborhood": 2,
+        "certificate": 2
+      },
+      "events": [
+        {
+          "operation": "scalar",
+          "uid": 1,
+          "source_path": [
+            0
+          ],
+          "before": [
+            2,
+            10,
+            1
+          ],
+          "after": [
+            2,
+            8,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 0,
+        "source_paths": {
+          "0": [],
+          "1": [
+            0
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 2,
+      "chars": 10,
+      "bytes": 10,
+      "initial_chars": 12,
+      "config": {
+        "hoist": true,
+        "reflow": false,
+        "post_window": 4,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "naive",
+        "hierarchical": false,
+        "max_calls": 10000
+      }
+    },
+    "hdd-matched": {
+      "text": "[\"\\ud800\"]",
+      "calls": 13,
+      "seconds": 0.000597250007558614,
+      "renderer_seconds": 7.970916340127587e-05,
+      "render_calls": 15,
+      "component_calls": {
+        "initial": 1,
+        "hdd-level": 2,
+        "structural": 2,
+        "scalar": 4,
+        "verify-neighborhood": 2,
+        "certificate": 2
+      },
+      "events": [
+        {
+          "operation": "scalar",
+          "uid": 1,
+          "source_path": [
+            0
+          ],
+          "before": [
+            2,
+            10,
+            1
+          ],
+          "after": [
+            2,
+            8,
+            1
+          ]
+        }
+      ],
+      "provenance": {
+        "node_provenance": true,
+        "key_value_binding": true,
+        "scalar_type": true,
+        "original_parent": true,
+        "retained_nodes": 2,
+        "retained_edges": 0,
+        "source_paths": {
+          "0": [],
+          "1": [
+            0
+          ]
+        }
+      },
+      "certified": true,
+      "capped": false,
+      "nodes": 2,
+      "chars": 10,
+      "bytes": 10,
+      "initial_chars": 12,
+      "config": {
+        "hoist": false,
+        "reflow": false,
+        "post_window": 4,
+        "scalars": true,
+        "numbers": true,
+        "strategy": "ddmin",
+        "hierarchical": true,
+        "max_calls": 10000
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": {
+    "title": "Shipment tracking record",
+    "type": "object",
+    "required": [
+      "shipmentId",
+      "carrier",
+      "checkpoints"
+    ],
+    "properties": {
+      "shipmentId": {
+        "type": "string",
+        "pattern": "^SHP-[0-9]{6}$"
+      },
+      "carrier": {
+        "type": "string",
+        "minLength": 1
+      },
+      "destination": {
+        "type": "string"
+      },
+      "checkpoints": {
+        "description": "Only the first three checkpoints are format-checked; no more than three are permitted at all.",
+        "items": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "string"
+          },
+          {
+            "type": "string"
+          }
+        ],
+        "additionalItems": false
+      }
+    },
+    "additionalProperties": false
+  },
+  "instance": {
+    "shipmentId": "SHP-482913",
+    "carrier": "FastFreight Logistics",
+    "destination": "Rotterdam",
+    "checkpoints": [
+      "origin-scan",
+      "hub-transfer",
+      "customs-clearance",
+      "final-mile",
+      "delivered"
+    ]
+  }
+}

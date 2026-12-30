@@ -1,8 +1,0 @@
-.idea/
-__pycache__/
-*.pyc
-.venv/
-*.egg-info/
-data/upstream/
-.tools/
-.DS_Store

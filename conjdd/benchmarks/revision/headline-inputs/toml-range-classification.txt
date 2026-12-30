@@ -1,0 +1,1 @@
+Documented integer-range implementation/configuration limitation

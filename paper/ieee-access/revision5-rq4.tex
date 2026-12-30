@@ -1,0 +1,25 @@
+\subsubsection{Bounded scalability and implementation trade-offs}
+\label{sec:scalability}
+We independently vary one logical dimension at a time: target bytes (1\,KiB to 1\,MiB), depth (4, 32, 128), mapping width, collection length, duplicate count and required witness count. Size naturally covaries with width/depth. JSON and YAML generated tasks are complemented by three frozen production configurations with an explicitly injected sentinel task; these are carrier workloads, not naturally occurring defects. The 41 inputs receive six configurations, three fresh-process repeats, a 64-request base budget, 16/128-request sensitivity on size endpoints, and packed-trace trials, totaling 798 executions. The five-second process limit is part of the protocol. Common observable predicates and configuration-specific fidelity scopes are explicit; sizes across different scopes are not a fair superiority metric.
+
+End-to-end times include parsing, producer/trace setup, bounded canonical-profile discovery where used, oracle/constraint work and independent certificate replay. Requests, constraint attempts, byte-cache hits and actual invocations are distinct. Resident-set maxima cover the isolated Python process. Completed byte certificates are independently rechecked against their declared predicate; timed-out, budget-capped or abstaining runs are never certified. Table~\ref{tab:scalability} includes failures in its denominators; time/RSS medians are conditional on completion. Three repeats are first collapsed to case medians, then 2,000 bootstrap draws resample format/axis families or production repositories. This uncertainty is conditional on the designed cohort, not defect-population inference.
+\begin{table*}[t]\centering\small
+\caption{Base-budget scalability: 41 inputs and three repeats per configuration. Medians condition on applicable completed runs. Intervals resample scenario clusters after collapsing repeats; timeouts are censored, not zero-cost results.}
+\label{tab:scalability}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule Configuration & Valid / 123 & Abstain & Timeout & Capped & Certificates & Median s [cluster CI]\\\midrule
+Flat-K & 123 & 0 & 0 & 84 & 39 & 0.006 [0.004,0.012]\\
+CST-K & 123 & 0 & 0 & 72 & 51 & 0.010 [0.008,0.016]\\
+Strict-source & 111 & 0 & 12 & 72 & 39 & 0.085 [0.040,0.181]\\
+Tree & 102 & 21 & 0 & 36 & 66 & 0.010 [0.005,0.021]\\
+Hybrid & 123 & 0 & 0 & 54 & 69 & 0.012 [0.007,0.043]\\
+Picireny-source & 111 & 0 & 12 & 60 & 51 & 0.079 [0.074,0.122]\\
+\bottomrule\end{tabular}\end{table*}
+Figure~\ref{fig:scalability} shows the size series; full depth/width/collection/duplicate/witness breakdowns, memory, verification times and budget sensitivity remain machine-readable. Across all 798 executions, 38 time out. Additional sampled RSS profiles cover unique timeout configurations and are reported as lower bounds, not full-run peaks. This is evidence about bounded cost and failure modes; it does not establish complete scalable reduction of arbitrary megabyte/deep documents.
+\begin{figure*}[t]\centering\includegraphics[width=.93\textwidth]{figures/scalability.pdf}
+\caption{Size-series median end-to-end time over completed repeats. Curves are conditional on completion and enforce different fidelity scopes; missing large-size observations and timeout counts are retained in Table~\ref{tab:scalability} and the artifact. They are not an unconditional performance ranking.}
+\label{fig:scalability}\end{figure*}
+
+The audit repeatedly decoded unchanged original value regions. An opt-in cache memoizes those types by original interval under fixed source/parser context; trace-dependent fidelity remains freshly evaluated. A separate balanced-order repeated comparison measures its effect, including timeouts. Streaming structural candidates is another opt-in schedule with the same output hashes and request counts on paired completed cases. Its median time ratio is 0.996, with cluster interval [0.947,1.002]; this does not establish a clear runtime gain on this cohort. Packed offsets reduce the initial trace's payload estimate from approximately 36 to 4 bytes per source byte, but do not resolve the large strict-audit timeouts in the recorded trials. These optimizations target known allocation/repeated-decoding work without claiming a new reduction algorithm. Existing defaults remain available for historical reproduction.
+
+The earlier 1,008 library/fresh-process timings and the paired Hybrid/CST size comparison remain relevant: Hybrid ties CST-K on 175/180 primary cases and has higher measured cold RSS. Full oracle-cost, worker-reuse, normalization and ablation details are in Supplementary Methods. Stronger guarantees should be selected for the required observation, rather than an assumed size or speed advantage.
+The paired original-type cache study has 246 fresh-process runs: the median completed-case time ratio is 0.772 [0.709,0.994], with timeouts changing from 12 to 9. Output hashes and requests agree on all 37 paired completed inputs; censored runs are not assigned zero time.

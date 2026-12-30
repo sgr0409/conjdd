@@ -1,0 +1,68 @@
+{
+  "original_b64": "eyJodG1sIjogIng8IS0tXG48YnJcbj5cbi0tPiIsICJwYWRkaW5nIjogIiJ9",
+  "candidate_b64": "eyJodG1sIjogInhcbjw+IiwgInBhZGRpbmciOiAiIn0=",
+  "candidate_origins": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    15,
+    16,
+    17,
+    22,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "consumer_pair": [
+    "MarkupSafe 2.1.1",
+    "MarkupSafe 2.1.4"
+  ],
+  "gold_reference": "MarkupSafe 2.1.5",
+  "original_outcomes": [
+    {
+      "status": "accept",
+      "value": "x<!-- <br > -->"
+    },
+    {
+      "status": "accept",
+      "value": "x"
+    }
+  ],
+  "candidate_outcomes": [
+    {
+      "status": "accept",
+      "value": "x"
+    },
+    {
+      "status": "accept",
+      "value": "x "
+    }
+  ],
+  "original_mechanism": "multiline-markup",
+  "candidate_mechanism": "post-strip-whitespace",
+  "same_unlimited_reason_proxy": true,
+  "default_search_selected_candidate": false,
+  "scope": "constructed deletion witness from documented triggers; fixed consumers, independently checked third-release mechanism witness"
+}
