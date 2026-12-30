@@ -1,0 +1,19 @@
+name: Publish fixed IEEE Access release
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/publish-fixed-paper-artifact.yml]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: fa6401b052480ca0359054ab796bffaba20a89ee
+          persist-credentials: false
+      - name: Verify artifact and publish exact fixed tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: GITHUB_REF_NAME=ieee-access-artifact-v1 GITHUB_SHA=fa6401b052480ca0359054ab796bffaba20a89ee python .github/scripts/publish_artifact.py
